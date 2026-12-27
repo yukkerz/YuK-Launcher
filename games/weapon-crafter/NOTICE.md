@@ -1,0 +1,3224 @@
+# Second Hand Arms: what is in it and who made it
+
+Everything in this game was made for it, except what is named here. Thank you to everybody on this list. Nobody on it took part in making this game or stands behind it.
+
+The same list is in the game, under Credits in the menu.
+
+## People and hands
+
+- **Microsoft Rocketbox avatar library: ten people** by Microsoft. MIT License, Copyright (c) 2020 Microsoft (https://opensource.org/license/mit). https://github.com/microsoft/Microsoft-Rocketbox
+  The customers and everybody else who comes to the shop. Their names and stories in the game are made up.
+  Changed for this game: their textures were packed for this game, some layers were left out, and caps, scarves and new colors were added.
+  Full text below: MIT License: Microsoft Rocketbox.
+- **Microsoft Rocketbox avatar library: movements** by Microsoft. MIT License, Copyright (c) 2020 Microsoft (https://opensource.org/license/mit). https://github.com/microsoft/Microsoft-Rocketbox
+  Standing, talking, listening, agreeing, refusing, shrugging, handing over, taking, knocking and walking.
+  Changed for this game: cut and blended.
+  Full text below: MIT License: Microsoft Rocketbox.
+- **The player's hands** by Microsoft, for the hands of one of the Rocketbox people. MIT License, Copyright (c) 2020 Microsoft (https://opensource.org/license/mit). https://github.com/microsoft/Microsoft-Rocketbox
+  The gloves you see all through the game.
+  Changed for this game: reshaped and thickened into work gloves. The leather, the stitching and the sleeves were made for the game.
+  Full text below: MIT License: Microsoft Rocketbox.
+
+## Sounds
+
+Recordings of real things. All of them were changed for this game. Every other sound was made for the game by its own code.
+
+- **The Free Firearm Sound Effects Library** by Still North Media (Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney). CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media
+  73 recordings of real guns: shots, slides, magazines, cylinders and clicks.
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **50 Cal CasingX3** by Ghost Rider. Public domain. https://soundbible.com/1927-50-Cal-CasingX3.html
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Ball Knocking Stuff Off a Table** by stephan (PDSounds). Public domain (https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org). https://dailysounds.org/sounds/7548
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Books Dropped on a Wood Floor** by stilgar (PDSounds). Public domain (https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org). https://dailysounds.org/sounds/7612
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Cutting Board and Silverware Put Down** by thore (PDSounds). Public domain (https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org). https://dailysounds.org/sounds/7739
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Drying Your Face With a Towel** by ezwa (PDSounds). Public domain (https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org). https://dailysounds.org/sounds/7752
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Dull Metal Thump** by stephan (PDSounds). Public domain (https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org). https://dailysounds.org/sounds/7635
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Ruger 357 Magnum Gun Cock** by Mike Koenig. Creative Commons Attribution 3.0 (CC BY 3.0) (https://creativecommons.org/licenses/by/3.0/). https://soundbible.com/416-Ruger-357-Magnum-Gun-Cock.html
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Footsteps** by Mike Koenig. Creative Commons Attribution 3.0 (CC BY 3.0) (https://creativecommons.org/licenses/by/3.0/). https://soundbible.com/911-Footsteps.html
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Footsteps On Cement** by Tim Fryer. Public domain. https://soundbible.com/2057-Footsteps-On-Cement.html
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Hanging Up Laundry** by ezwa (PDSounds). Public domain (https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org). https://dailysounds.org/sounds/7609
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Little Flashlight Click** by stephan (PDSounds). Public domain (https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org). https://dailysounds.org/sounds/7842
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Little Mechanical Tack** by stephan (PDSounds). Public domain (https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org). https://dailysounds.org/sounds/7995
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Metal Legs Clicking into Place** by stephan (PDSounds). Public domain (https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org). https://dailysounds.org/sounds/7906
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Oven Knob Clicking** by stephan (PDSounds). Public domain (https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org). https://dailysounds.org/sounds/7636
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Quiet Brushing Back and Forth** by stephan (PDSounds). Public domain (https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org). https://dailysounds.org/sounds/7700
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Scrubbing With a Wire Brush** by stephan (PDSounds). Public domain (https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org). https://dailysounds.org/sounds/7699
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Shell Falling** by Marcel. Creative Commons Attribution 3.0 (CC BY 3.0) (https://creativecommons.org/licenses/by/3.0/). https://soundbible.com/2072-Shell-Falling.html
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Thin Piece of Wood Dropping** by stephan (PDSounds). Public domain (https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org). https://dailysounds.org/sounds/7714
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Tin Lid Put Down on a Table** by stephan (PDSounds). Public domain (https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org). https://dailysounds.org/sounds/7681
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Tools Ratchet** by CapsLok. CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://commons.wikimedia.org/wiki/File:Tools_Ratchet.ogg
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Two Tiny Clicks** by stephan (PDSounds). Public domain (https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org). https://dailysounds.org/sounds/7818
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Walking on asphalt 8** by Daniel D. Teoli Jr. Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). https://archive.org/details/walking-on-asphalt-8-d.-d.-teoli-jr.
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Watch Clasp Snapping Shut** by ezwa (PDSounds). Public domain (https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org). https://dailysounds.org/sounds/7951
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Wooden Desk Drawer Closing** by hugh (PDSounds). Public domain (https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org). https://dailysounds.org/sounds/7741
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **Wooden Desk Drawer Opening** by hugh (PDSounds). Public domain (https://commons.wikimedia.org/wiki/Template:PD-pdsounds.org). https://dailysounds.org/sounds/7740
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+- **WWS Finishing of the join with sandpaper (lutherie)** by Work With Sounds / La Fonderie. Creative Commons Attribution 4.0 (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/). https://commons.wikimedia.org/wiki/File:WWS_Finishingofthejoinwithsandpaperlutherie.ogg
+  Changed for this game: cut, cleaned, pitched a little and given the echo of the room.
+
+## Fonts
+
+- **Barlow** by The Barlow Project Authors. SIL Open Font License 1.1, Copyright 2017 The Barlow Project Authors (https://openfontlicense.org). https://github.com/jpt/barlow
+  The text in the menus and on the papers.
+  Full text below: SIL Open Font License 1.1: Barlow.
+- **Barlow Condensed** by The Barlow Project Authors. SIL Open Font License 1.1, Copyright 2017 The Barlow Project Authors (https://openfontlicense.org). https://github.com/jpt/barlow
+  Headlines and signs.
+  Full text below: SIL Open Font License 1.1: Barlow Condensed.
+- **Georgia** by Matthew Carter, for Microsoft. Comes with Windows. The font itself isn't in the game. https://learn.microsoft.com/en-us/typography/font-list/georgia
+  The small made-up lettering on the guns was drawn with it.
+
+## Engine and software
+
+Unity's player and renderer, and what other makers have in them.
+
+- **Unity 6 (6000.7.1f1)** by Unity Technologies. Unity Editor Software Terms, Unity Personal (https://unity.com/legal/editor-terms-of-service/software). https://unity.com
+  The engine this game runs on.
+- **Unity packages** by Unity Technologies. Unity Companion License (https://unity.com/legal/licenses/unity-companion-license). https://docs.unity3d.com/6000.7/Documentation/Manual/PackagesList.html
+  High Definition Render Pipeline and its core, Shader Graph, Visual Effect Graph, Input System, Unity UI with TextMesh Pro, Burst, Collections and Profiling Core.
+- **Free and open software inside the Unity player** by many makers, each named in the notices. Each under its own license; the notices have them all. https://unity.com/releases/editor/whats-new/6000.7.1f1
+  Boehm-Demers-Weiser Garbage Collector, Boost, Box2D, brotli, cityhash, clipper, crc32, Creating efficient triangle strips, Crunch, CubeMapGen AMD, curl, DirectX-Graphics-Samples, DirectXTex texture processing library, double-conversion, emoji-segmenter, FLAC, fmt, google-sparsehash, HarfBuzz, HLSLcc, ICU for C/C++ (ICU4C), Intel VTune, jgt-code, Json.NET, libjpeg-turbo, libpng, libtess2, LibTessDotNet, libvpx, libwebm, lz4, LZMA SDK, mbed TLS, MD5, meshoptimizer, Microsoft.AI.DirectML, Microsoft.Direct3D.D3D12, Microsoft.Direct3D.DirectStorage, mimalloc, MiniJSON in C#, Mono, musl, nghttp2, NiceIO, Ogg, RadixRedux, rapidjson, recastnavigation, renderdoc, Ryan Jucketts Dragon4, simple-json, smhasher, smol-v, SpookyHash, SQLite, StackWalker, stb, Tetgen, The FreeType Project, tinyexr, TLSF, udis86, UIforETW, UnitTest++, utfcpp, videoInput, voronoi, VRPN, Vulkan-Headers, Win32 process suspend/resume tool, xxHash, yoga-layout, zlib.
+  Portions of this software are copyright (c) The FreeType Project (www.freetype.org). All rights reserved. This software is based in part on the work of the Independent JPEG Group.
+  Full text below: Third-party notices of the Unity Player 6000.7.1f1.
+- **Mono and the .NET class libraries** by Ximian, Novell, Xamarin, Microsoft, the .NET Foundation and contributors. MIT License (https://opensource.org/license/mit). https://github.com/Unity-Technologies/mono
+  They run the game's own code.
+  Full text below: MIT License: .NET libraries.
+- **NVIDIA DLSS** by NVIDIA Corporation. NVIDIA RTX SDKs License (https://github.com/NVIDIA/DLSS/blob/main/LICENSE.txt). https://github.com/NVIDIA/DLSS
+  Upscaling and DLAA on NVIDIA GeForce RTX™ cards, an NVIDIA RTX™ technology. © 2018-2024 NVIDIA Corporation.
+- **AMD FSR™ Upscaling** by Advanced Micro Devices, Inc. AMD's license for the FidelityFX SDK, and the MIT License (https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK/blob/main/docs/license.md). https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK
+  Upscaling (AMD FidelityFX™ Super Resolution) on any card, and by itself where NVIDIA DLSS can't run. © Advanced Micro Devices, Inc.
+  Full text below: License of the AMD FidelityFX libraries.
+- **DirectX 12 Agility SDK 1.619.5** by Microsoft Corporation. Microsoft Software License Terms (https://www.nuget.org/packages/Microsoft.Direct3D.D3D12/1.619.5/License). https://www.nuget.org/packages/Microsoft.Direct3D.D3D12/
+  Draws the picture. © Microsoft Corporation.
+- **DirectStorage 1.3.0** by Microsoft Corporation. Microsoft Software License Terms (https://www.nuget.org/packages/Microsoft.Direct3D.DirectStorage/1.3.0/License). https://www.nuget.org/packages/Microsoft.Direct3D.DirectStorage/1.3.0
+  Comes with Unity's player, for loading files. This game has it turned off. © Microsoft Corporation.
+  Full text below: Microsoft Software License Terms: DirectStorage.
+- **GDeflate, inside DirectStorage** by NVIDIA Corporation & affiliates, and Microsoft Corporation. Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0). https://github.com/microsoft/DirectStorage
+  A way to pack files. © 2020, 2021, 2022 NVIDIA Corporation & affiliates. © Microsoft Corporation.
+  Full text below: Apache License 2.0: GDeflate.
+- **Visual C++ runtime** by Microsoft Corporation. Microsoft Visual Studio license terms, for files that may go along with a program (https://visualstudio.microsoft.com/license-terms/). https://visualstudio.microsoft.com
+- **AMD FidelityFX shaders (FSR 1, CAS, LPM)** by Advanced Micro Devices, Inc., and Michal Drobot. MIT License (https://opensource.org/license/mit). https://github.com/GPUOpen-Effects/FidelityFX-FSR
+  In Unity's renderer: sharpening, upscaling and display brightness.
+  Full text below: License of the AMD FidelityFX shaders.
+- **RadeonRays 4.1** by Advanced Micro Devices, Inc. MIT License (https://opensource.org/license/mit). https://github.com/GPUOpen-LibrariesAndSDKs/RadeonRays_SDK
+  In Unity's renderer: ray tracing.
+  Full text below: Notices of RadeonRays, Bullet and Sobol.
+- **Bullet Physics SDK** by Erwin Coumans. zlib License (https://opensource.org/license/zlib). https://github.com/bulletphysics/bullet3
+  In Unity's renderer: a part of the ray tracing.
+  Full text below: Notices of RadeonRays, Bullet and Sobol.
+- **Sobol sampler** by Leonhard Gruenschloss. MIT License (https://opensource.org/license/mit). https://github.com/lgruen/sobol
+  In Unity's renderer: even spread of light samples.
+  Full text below: Notices of RadeonRays, Bullet and Sobol.
+- **SMAA, enhanced subpixel morphological antialiasing** by Jorge Jimenez, Jose I. Echevarria, Belen Masia, Fernando Navarro and Diego Gutierrez. MIT License (https://opensource.org/license/mit). https://github.com/iryoku/smaa
+  In Unity's renderer: smooth edges.
+  Full text below: License of SMAA.
+- **Academy Color Encoding System (ACES)** by Academy of Motion Picture Arts and Sciences. ACES license. https://github.com/ampas/aces-dev
+  In Unity's renderer: film colors. Copyright 2015 Academy of Motion Picture Arts and Sciences (A.M.P.A.S.).
+  Full text below: License of ACES.
+- **Fast Fourier Transform for Image Processing in DirectX 11** by Intel Corporation. Intel's own free license.
+  In Unity's renderer: water. Copyright 2014 Intel Corporation.
+  Full text below: License of the Intel FFT shader.
+- **Real-Time Polygonal-Light Shading with Linearly Transformed Cosines** by Eric Heitz, Jonathan Dupuy, Stephen Hill and David Neubelt. The authors' own free license. https://eheitzresearch.wordpress.com/415-2/
+  In Unity's renderer: light from lamps with a shape.
+  Full text below: License of Linearly Transformed Cosines.
+- **MiniEngine** by Microsoft; James Stanard. MIT License (https://opensource.org/license/mit). https://github.com/Microsoft/DirectX-Graphics-Samples
+  In Unity's renderer: blur and corner shading.
+  Full text below: License of MiniEngine.
+- **Coverage masks** by Kleber Garcia. MIT License (https://opensource.org/license/mit).
+  In Unity's renderer. Copyright (c) 2022 Kleber Garcia.
+  Full text below: License of the coverage code.
+
+## Made with
+
+Free tools that made the models, pictures and sounds. Nothing of them is in the game.
+
+- **Blender** by The Blender Foundation and its community. https://www.blender.org
+- **Python** by The Python Software Foundation and its community. https://www.python.org
+- **NumPy** by The NumPy developers. https://numpy.org
+- **SciPy** by The SciPy developers. https://scipy.org
+- **Pillow** by Jeffrey A. Clark and contributors. https://python-pillow.github.io
+
+## Photos
+
+Photos looked at while the guns, the rounds and the hands were modeled. None of them is in the game or in its pictures. Thank you to:
+
+Self Loader, Askild Antonsen, Hmaag, U.S. Army, Ordnance Department, Sam Lisker, Curiosandrelics, Auckland Museum Collections from Auckland, Aotearoa New Zealand, Stephen Z, U.S. Army Ordnance Department, Rama, Ministerie van Defensie, Gerald Zehetner, Thornfield Hall, Bruce C. Cooper (digital image), Nathan W, Vitaly V. Kuzmin, User:Bukvoed, Verein der Freunde und Förderer der Wehrtechnischen Studiensammlung Koblenz e. V., Ralf Dillenburger, Morten Edvars, Bouillant Achille, Armurerie-roussel, Feamane, Narodni muzej Pančevo, MOs810, Archiv WTS-Koblenz, Tim Dobbelaere, Tim Dobbelaere from Ieper, Belgium, Rototom at German Wikipedia, Kevin Stanchfield from Pasadena, CA., America, U.S. Bureau of Alcohol, Tobacco, Firearms and Explosives, Picanox, Prnrm, Users Ferkelparade, TehVice on en.wikipedia, Stas Kozlovskiy, Iceman7840, Ken, Martin1998cz, Grasyl, Marchall, Rjordan1628, Malis, Votesmall, N2, Allan Akbar, Rude at Slovenian Wikipedia, Mattes, KEN, Erika B. Meyer, DeepThunder, Girder2139, U.S. Army USAREND by Sgt. Lukas Sparks, Harvey Henkelmann, Mkronsteiner, Cuzuco, Derek280, Aida, Simon Bigot, ReconTanto, frankieleon, 3006Springfieldlover, The space boy, DrunkDriver, Wiki Phantoms, U.S. Naval Forces Central Command/U.S. Fifth Fleet, U.S. Department of Defense Current Photos MC2 Andrew Schneider/Navy Media Content Services, Cpl. Corey Dabney, Trevorhirst at English Wikipedia, Creator(s): Palmer, Alfred T., photographer, Pierre-Etienne Courtejoie, Peretz Partensky, Headquarters Department of the Army // PETER J. SCHOOMAKER Major General, United States Army Chief of Staff, LCPL JOSEPH A. STEPHENS, USMC, Staff Sgt. Timothy Koster, Sandra1983, https://www.flickr.com/photos/143258095@N08/, Sgt. Bobby Yarbrough, Federal Bureau of Investigation, Headquarters United States Marine Corps, Noah Wulf, Lance Cpl. Richard Blumenstein, Staff Sgt. Blake Gonzales, Ji-Elle, Zyc64, Roger Rössing / Renate Rössing, Discover Lehigh Valley, PA from Lehigh Valley, PA, USA, Fawzi Demmane, Jacopo188, FischerFotos, AlejandroLinaresGarcia, Mforns (WMF), Sgt. Austin Hazard, Spc. Erica Isaacson, Petty Officer 3rd Class Joshua Nistas, Lance Cpl. Elizabeth Case, TacticalGuy, United States Air Force, Georgia National Guard, SurfaceWarriors, 416thTEC, S.C. Air National Guard, South Carolina National Guard, CNE CNA C6F, Joint Base San Antonio, Joint Base Elmendorf-Richardson, US War Department.
+
+## Names and brands
+
+Unity and its logos are trademarks or registered trademarks of Unity Technologies or its affiliates in the U.S. and elsewhere. Second Hand Arms is not sponsored by or affiliated with Unity Technologies or its affiliates.
+
+NVIDIA, NVIDIA RTX, GeForce RTX and DLSS are trademarks or registered trademarks of NVIDIA Corporation in the U.S. and other countries. AMD, FidelityFX and FSR are trademarks of Advanced Micro Devices, Inc. Microsoft, Windows and DirectX are trademarks of the Microsoft group of companies.
+
+Microsoft's files that come with this game (dstorage.dll, dstoragecore.dll and D3D12Core.dll) are for use with this game only. By using the game you agree to Microsoft's license terms for them, linked or printed in this list. You may not take them apart, change them or share them by themselves.
+
+NVIDIA's file that comes with this game (nvngx_dlss.dll) is for use with this game only. By using the game you agree to NVIDIA's license terms for it, linked in this list. You may not take it apart, change it, remove its notices or share it by itself. NVIDIA does not sponsor or endorse this game.
+
+The game can show your day and your money in the Discord app. It does that with its own code, and nothing made by Discord is in the game. Discord is a trademark of Discord Inc.
+
+Real gun names are only used to say which historical gun is meant. They belong to their owners. The brands on boxes, papers and posters in the game are made up.
+
+Nobody named here sponsors or approves this game.
+
+## MIT License: Microsoft Rocketbox
+
+~~~~
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+~~~~
+
+## SIL Open Font License 1.1: Barlow
+
+~~~~
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+~~~~
+
+## SIL Open Font License 1.1: Barlow Condensed
+
+~~~~
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+~~~~
+
+## MIT License: .NET libraries
+
+~~~~
+The MIT License (MIT)
+
+Copyright (c) .NET Foundation and Contributors
+
+All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+~~~~
+
+## License of the AMD FidelityFX libraries
+
+~~~~
+The following license applies to all files except as noted below.
+
+Copyright (C) Advanced Micro Devices, Inc.
+
+REDISTRIBUTION: Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to install, reproduce, copy and distribute copies of the Software, in binary form only, and to permit persons to whom the Software is provided to do the same, provided that the following conditions are met:
+
+No reverse engineering, decompilation, or disassembly of this Software is permitted.
+
+Redistributions must reproduce the above copyright notice, this permission notice, and the following disclaimers and notices in the Software documentation and/or other materials provided with the Software.
+
+DISCLAIMER: THE USE OF THE SOFTWARE IS AT YOUR SOLE RISK.  THE SOFTWARE IS PROVIDED “AS IS” AND WITHOUT WARRANTY OF ANY KIND AND COPYRIGHT HOLDER AND ITS LICENSORS EXPRESSLY DISCLAIM ALL WARRANTIES, EXPRESS AND IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. COPYRIGHT HOLDER AND ITS LICENSORS DO NOT WARRANT THAT THE SOFTWARE WILL MEET YOUR REQUIREMENTS, OR THAT THE OPERATION OF THE SOFTWARE WILL BE UNINTERRUPTED OR ERROR-FREE.  THE ENTIRE RISK ASSOCIATED WITH THE USE OF THE SOFTWARE IS ASSUMED BY YOU.  FURTHERMORE, COPYRIGHT HOLDER AND ITS LICENSORS DO NOT WARRANT OR MAKE ANY REPRESENTATIONS REGARDING THE USE OR THE RESULTS OF THE USE OF THE SOFTWARE IN TERMS OF ITS CORRECTNESS, ACCURACY, RELIABILITY, CURRENTNESS, OR OTHERWISE.
+
+DISCLAIMER: UNDER NO CIRCUMSTANCES INCLUDING NEGLIGENCE, SHALL COPYRIGHT HOLDER AND ITS LICENSORS OR ITS DIRECTORS, OFFICERS, EMPLOYEES OR AGENTS (“AUTHORIZED REPRESENTATIVES”) BE LIABLE FOR ANY INCIDENTAL, INDIRECT, SPECIAL OR CONSEQUENTIAL DAMAGES (INCLUDING DAMAGES FOR LOSS OF BUSINESS PROFITS, BUSINESS INTERRUPTION, LOSS OF BUSINESS INFORMATION, AND THE LIKE) ARISING OUT OF THE USE, MISUSE OR INABILITY TO USE THE SOFTWARE, BREACH OR DEFAULT, INCLUDING THOSE ARISING FROM INFRINGEMENT OR ALLEGED INFRINGEMENT OF ANY PATENT, TRADEMARK, COPYRIGHT OR OTHER INTELLECTUAL PROPERTY RIGHT EVEN IF COPYRIGHT HOLDER AND ITS AUTHORIZED REPRESENTATIVES HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.  IN NO EVENT SHALL COPYRIGHT HOLDER OR ITS AUTHORIZED REPRESENTATIVES TOTAL LIABILITY FOR ALL DAMAGES, LOSSES, AND CAUSES OF ACTION (WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE) OR OTHERWISE) EXCEED THE AMOUNT OF US$10.
+
+These files (AMD's list names more than 900, amd_fidelityfx_loader_dx12.dll and amd_fidelityfx_upscaler_dx12.dll among them)
+
+are subject to the following license:
+
+Copyright (C) Advanced Micro Devices, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+~~~~
+
+## Microsoft Software License Terms: DirectStorage
+
+~~~~
+MICROSOFT SOFTWARE LICENSE TERMS
+
+MICROSOFT DIRECTSTORAGE SDK
+
+These license terms are an agreement between you and Microsoft Corporation (or one of its affiliates). They
+apply to the software named above and any Microsoft services or software updates (except to the extent such
+services or updates are accompanied by new or additional terms, in which case those different terms apply
+prospectively and do not alter your or Microsoft's rights relating to pre-updated software or services). IF YOU
+COMPLY WITH THESE LICENSE TERMS, YOU HAVE THE RIGHTS BELOW.  BY USING THE SOFTWARE, YOU
+ACCEPT THESE TERMS.
+
+1.  INSTALLATION AND USE RIGHTS.
+    a)  General. You may install and use any number of copies of the software to develop and test your
+        applications.
+    b)  Third Party Components. The software may include third party components with separate legal
+        notices or governed by other agreements, as may be described in the ThirdPartyNotices file(s)
+        accompanying the software.
+
+2.  DISTRIBUTABLE CODE. The software may contain code you are permitted to distribute (i.e. make
+    available for third parties) in applications you develop, as described in this Section.
+    a)  Distribution Rights. The code and test files described below are distributable if included with the
+        software.
+        i.  Distributables. You may copy and distribute the object code form of the software listed in the
+            distributables file list in the software; and
+        ii. Third Party Distribution. You may permit distributors of your applications to copy and distribute
+            any of this distributable code you elect to distribute with your applications.
+    b)  Distribution Requirements. For any code you distribute, you must:
+        i.  add significant primary functionality to it in your applications;
+        ii. require distributors and external end users to agree to terms that protect it and Microsoft at least
+            as much as this agreement; and
+        iii.    indemnify, defend, and hold harmless Microsoft from any claims, including attorneys' fees, related
+                to the distribution or use of your applications, except to the extent that any claim is based solely
+                on the unmodified distributable code.
+    c)  Distribution Restrictions. You may not:
+        i.  use Microsoft's trademarks or trade dress in your application in any way that suggests your
+            application comes from or is endorsed by Microsoft; or
+        ii. modify or distribute the source code of any distributable code so that any part of it becomes
+            subject to any license that requires that the distributable code, any other part of the software, or
+            any of Microsoft's other intellectual property be disclosed or distributed in source code form, or
+            that others have the right to modify it.
+
+3.  SCOPE OF LICENSE. The software is licensed, not sold. Microsoft reserves all other rights. Unless
+    applicable law gives you more rights despite this limitation, you will not (and have no right to):
+    a)  work around any technical limitations in the software that only allow you to use it in certain ways;
+    b)  reverse engineer, decompile or disassemble the software, or otherwise attempt to derive the source
+        code for the software, except and to the extent required by third party licensing terms governing use
+        of certain open source components that may be included in the software;
+    c)  remove, minimize, block, or modify any notices of Microsoft or its suppliers in the software;
+    d)  use the software in any way that is against the law or to create or propagate malware; or
+    e)  share, publish, distribute, or lease the software (except for any distributable code, subject to the
+        terms above), provide the software as a stand-alone offering for others to use, or transfer the
+        software or this agreement to any third party.
+
+4.  DATA.
+    a)  Data Collection. The software may collect information about you and your use of the software, and
+        send that to Microsoft. Microsoft may use this information to provide services and improve our
+        products and services. You may opt-out of many of these scenarios, but not all, as described in the
+        product documentation.  There are also some features in the software that may enable you to collect
+        data from users of your applications. If you use these features to enable data collection in your
+        applications, you must comply with applicable law, including providing appropriate notices to users of
+        your applications. You can learn more about data collection and use in the help documentation and
+        the privacy statement at https://aka.ms/privacy. Your use of the software operates as your consent to
+        these practices.
+    b)  Processing of Personal Data. To the extent Microsoft is a processor or subprocessor of personal
+        data in connection with the software, Microsoft makes the commitments in the European Union
+        General Data Protection Regulation Terms of the Online Services Terms to all customers effective May
+        25, 2018, at https://docs.microsoft.com/en-us/legal/gdpr.
+
+5.  EXPORT RESTRICTIONS. You must comply with all domestic and international export laws and
+    regulations that apply to the software, which include restrictions on destinations, end users, and end use.
+    For further information on export restrictions, visit https://aka.ms/exporting.
+
+6.  SUPPORT SERVICES. Microsoft is not obligated under this agreement to provide any support services for
+    the software. Any support provided is "as is", "with all faults", and without warranty of any kind.
+
+7.  UPDATES. The software may periodically check for updates, and download and install them for you. You
+    may obtain updates only from Microsoft or authorized sources. Microsoft may need to update your system
+    to provide you with updates. You agree to receive these automatic updates without any additional notice.
+    Updates may not include or support all existing software features, services, or peripheral devices.
+
+8.  ENTIRE AGREEMENT. This agreement, and any other terms Microsoft may provide for supplements,
+    updates, or third-party applications, is the entire agreement for the software.
+
+9.  APPLICABLE LAW AND PLACE TO RESOLVE DISPUTES. If you acquired the software in the United
+    States or Canada, the laws of the state or province where you live (or, if a business, where your principal
+    place of business is located) govern the interpretation of this agreement, claims for its breach, and all
+    other claims (including consumer protection, unfair competition, and tort claims), regardless of conflict of
+    laws principles. If you acquired the software in any other country, its laws apply. If U.S. federal jurisdiction
+    exists, you and Microsoft consent to exclusive jurisdiction and venue in the federal court in King County,
+    Washington for all disputes heard in court. If not, you and Microsoft consent to exclusive jurisdiction and
+    venue in the Superior Court of King County, Washington for all disputes heard in court.
+
+10. CONSUMER RIGHTS; REGIONAL VARIATIONS. This agreement describes certain legal rights. You
+    may have other rights, including consumer rights, under the laws of your state or country. Separate and
+    apart from your relationship with Microsoft, you may also have rights with respect to the party from which
+    you acquired the software. This agreement does not change those other rights if the laws of your state or
+    country do not permit it to do so. For example, if you acquired the software in one of the below regions, or
+    mandatory country law applies, then the following provisions apply to you:
+    a)  Australia. You have statutory guarantees under the Australian Consumer Law and nothing in this
+        agreement is intended to affect those rights.
+    b)  Canada. If you acquired this software in Canada, you may stop receiving updates by turning off the
+        automatic update feature, disconnecting your device from the Internet (if and when you re-connect to
+        the Internet, however, the software will resume checking for and installing updates), or uninstalling
+        the software. The product documentation, if any, may also specify how to turn off updates for your
+        specific device or software.
+    c)  Germany and Austria.
+        i.  Warranty. The properly licensed software will perform substantially as described in any Microsoft
+            materials that accompany the software. However, Microsoft gives no contractual guarantee in
+            relation to the licensed software.
+        ii. Limitation of Liability. In case of intentional conduct, gross negligence, claims based on the
+            Product Liability Act, as well as, in case of death or personal or physical injury, Microsoft is liable
+            according to the statutory law.
+            Subject to the foregoing clause ii., Microsoft will only be liable for slight negligence if Microsoft is in
+            breach of such material contractual obligations, the fulfillment of which facilitate the due performance
+            of this agreement, the breach of which would endanger the purpose of this agreement and the
+            compliance with which a party may constantly trust in (so-called "cardinal obligations"). In other cases
+            of slight negligence, Microsoft will not be liable for slight negligence.
+
+11. DISCLAIMER OF WARRANTY. THE SOFTWARE IS LICENSED "AS IS." YOU BEAR THE RISK OF
+    USING IT. MICROSOFT GIVES NO EXPRESS WARRANTIES, GUARANTEES, OR CONDITIONS.
+    TO THE EXTENT PERMITTED UNDER APPLICABLE LAWS, MICROSOFT EXCLUDES ALL IMPLIED
+    WARRANTIES, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+    NON-INFRINGEMENT.
+
+12. LIMITATION ON AND EXCLUSION OF DAMAGES. IF YOU HAVE ANY BASIS FOR RECOVERING
+    DAMAGES DESPITE THE PRECEDING DISCLAIMER OF WARRANTY, YOU CAN RECOVER FROM
+    MICROSOFT AND ITS SUPPLIERS ONLY DIRECT DAMAGES UP TO U.S. $5.00. YOU CANNOT
+    RECOVER ANY OTHER DAMAGES, INCLUDING CONSEQUENTIAL, LOST PROFITS, SPECIAL,
+    INDIRECT, OR INCIDENTAL DAMAGES.
+    This limitation applies to (a) anything related to the software, services, content (including
+    code) on third party Internet sites, or third party applications; and (b) claims for breach of
+    contract, warranty, guarantee, or condition; strict liability, negligence, or other tort; or any
+    other claim; in each case to the extent permitted by applicable law.
+    It also applies even if Microsoft knew or should have known about the possibility of the
+    damages. The above limitation or exclusion may not apply to you because your state,
+    province, or country may not allow the exclusion or limitation of incidental, consequential, or
+    other damages.
+
+Please note: As this software is distributed in Canada, some of the clauses in this agreement are
+provided below in French.
+Remarque: Ce logiciel étant distribué au Canada, certaines des clauses dans ce contrat sont
+fournies ci-dessous en français.
+EXONÉRATION DE GARANTIE. Le logiciel visé par une licence est offert " tel quel ". Toute
+utilisation de ce logiciel est à votre seule risque et péril. Microsoft n'accorde aucune autre
+garantie expresse. Vous pouvez bénéficier de droits additionnels en vertu du droit local sur la
+protection des consommateurs, que ce contrat ne peut modifier. La ou elles sont permises par le
+droit locale, les garanties implicites de qualité marchande, d'adéquation à un usage particulier et
+d'absence de contrefaçon sont exclues.
+LIMITATION DES DOMMAGES-INTÉRÊTS ET EXCLUSION DE RESPONSABILITÉ POUR LES
+DOMMAGES. Vous pouvez obtenir de Microsoft et de ses fournisseurs une indemnisation en cas de
+dommages directs uniquement à hauteur de 5,00 $ US. Vous ne pouvez prétendre à aucune
+indemnisation pour les autres dommages, y compris les dommages spéciaux, indirects ou
+accessoires et pertes de bénéfices.
+Cette limitation concerne:
+•    tout ce qui est relié au logiciel, aux services ou au contenu (y compris le code) figurant sur
+des sites Internet tiers ou dans des programmes tiers; et
+•    les réclamations au titre de violation de contrat ou de garantie, ou au titre de responsabilité
+stricte, de négligence ou d'une autre faute dans la limite autorisée par la loi en vigueur.
+Elle s'applique également, même si Microsoft connaissait ou devrait connaître l'éventualité d'un
+tel dommage. Si votre pays n'autorise pas l'exclusion ou la limitation de responsabilité pour les
+dommages indirects, accessoires ou de quelque nature que ce soit, il se peut que la limitation ou
+l'exclusion ci-dessus ne s'appliquera pas à votre égard.
+EFFET JURIDIQUE. Le présent contrat décrit certains droits juridiques. Vous pourriez avoir
+d'autres droits prévus par les lois de votre pays. Le présent contrat ne modifie pas les droits que
+vous confèrent les lois de votre pays si celles-ci ne le permettent pas.
+~~~~
+
+## Apache License 2.0: GDeflate
+
+~~~~
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+~~~~
+
+## Notices of RadeonRays, Bullet and Sobol
+
+~~~~
+This package contains third-party software components governed by the license(s) indicated below:
+---------
+
+Component Name: RadeonRays 4.1
+
+License Type: MIT License
+
+https://github.com/GPUOpen-LibrariesAndSDKs/RadeonRays_SDK
+
+Copyright (c) 2021 Advanced Micro Devices, Inc. All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+---------
+
+Component Name: Bullet Physics SDK
+
+License Type: zlib License
+
+The files in this repository are licensed under the zlib license, except for the files under 'Extras' and examples/ThirdPartyLibs.
+
+Bullet Continuous Collision Detection and Physics Library
+http://bulletphysics.org
+
+This software is provided 'as-is', without any express or implied warranty.
+In no event will the authors be held liable for any damages arising from the use of this software.
+Permission is granted to anyone to use this software for any purpose,
+including commercial applications, and to alter it and redistribute it freely,
+subject to the following restrictions:
+
+1. The origin of this software must not be misrepresented; you must not claim that you wrote the original software. If you use this software in a product, an acknowledgment in the product documentation would be appreciated but is not required.
+2. Altered source versions must be plainly marked as such, and must not be misrepresented as being the original software.
+3. This notice may not be removed or altered from any source distribution.
+
+---------
+
+Component Name: Sobol sampler
+
+License Type: MIT License
+
+https://github.com/lgruen/sobol
+
+Copyright (c) 2023 Leonhard Gruenschloss
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+~~~~
+
+## License of the AMD FidelityFX shaders
+
+~~~~
+Copyright (c) 2021 Advanced Micro Devices, Inc. All rights reserved.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files(the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and / or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions :
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+------------------------------------------------------------------------------------------------------------------------------
+
+Copyright (c) 2014 Michal Drobot (for concepts used in "FLOAT APPROXIMATIONS").
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+~~~~
+
+## License of SMAA
+
+~~~~
+Copyright (C) 2013 Jorge Jimenez (jorge@iryoku.com)
+Copyright (C) 2013 Jose I. Echevarria (joseignacioechevarria@gmail.com)
+Copyright (C) 2013 Belen Masia (bmasia@unizar.es)
+Copyright (C) 2013 Fernando Navarro (fernandn@microsoft.com)
+Copyright (C) 2013 Diego Gutierrez (diegog@unizar.es)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to
+do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software. As clarification, there
+is no requirement that the copyright notice and permission be included in
+binary distributions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+~~~~
+
+## License of ACES
+
+~~~~
+Academy Color Encoding System (ACES) software and tools are provided by the
+Academy under the following terms and conditions: A worldwide, royalty-free,
+non-exclusive right to copy, modify, create derivatives, and use, in source and
+binary forms, is hereby granted, subject to acceptance of this license.
+
+Copyright 2015 Academy of Motion Picture Arts and Sciences (A.M.P.A.S.).
+Portions contributed by others as indicated. All rights reserved.
+
+Performance of any of the aforementioned acts indicates acceptance to be bound
+by the following terms and conditions:
+
+* Copies of source code, in whole or in part, must retain the above copyright
+notice, this list of conditions and the Disclaimer of Warranty.
+
+* Use in binary form must retain the above copyright notice, this list of
+conditions and the Disclaimer of Warranty in the documentation and/or other
+materials provided with the distribution.
+
+* Nothing in this license shall be deemed to grant any rights to trademarks,
+copyrights, patents, trade secrets or any other intellectual property of
+A.M.P.A.S. or any contributors, except as expressly stated herein.
+
+* Neither the name "A.M.P.A.S." nor the name of any other contributors to this
+software may be used to endorse or promote products derivative of or based on
+this software without express prior written permission of A.M.P.A.S. or the
+contributors, as appropriate.
+
+This license shall be construed pursuant to the laws of the State of
+California, and any disputes related thereto shall be subject to the
+jurisdiction of the courts therein.
+
+Disclaimer of Warranty: THIS SOFTWARE IS PROVIDED BY A.M.P.A.S. AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO,
+THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NON-INFRINGEMENT ARE DISCLAIMED. IN NO EVENT SHALL A.M.P.A.S., OR ANY
+CONTRIBUTORS OR DISTRIBUTORS, BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, RESITUTIONARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE
+OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF
+ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+WITHOUT LIMITING THE GENERALITY OF THE FOREGOING, THE ACADEMY SPECIFICALLY
+DISCLAIMS ANY REPRESENTATIONS OR WARRANTIES WHATSOEVER RELATED TO PATENT OR
+OTHER INTELLECTUAL PROPERTY RIGHTS IN THE ACADEMY COLOR ENCODING SYSTEM, OR
+APPLICATIONS THEREOF, HELD BY PARTIES OTHER THAN A.M.P.A.S.,WHETHER DISCLOSED OR
+UNDISCLOSED.
+~~~~
+
+## License of the Intel FFT shader
+
+~~~~
+Copyright 2014 Intel Corporation
+All Rights Reserved
+
+Permission is granted to use, copy, distribute and prepare derivative works of this
+software for any purpose and without fee, provided, that the above copyright notice
+and this statement appear in all copies.  Intel makes no representations about the
+suitability of this software for any purpose.  THIS SOFTWARE IS PROVIDED "AS IS."
+INTEL SPECIFICALLY DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, AND ALL LIABILITY,
+INCLUDING CONSEQUENTIAL AND OTHER INDIRECT DAMAGES, FOR THE USE OF THIS SOFTWARE,
+INCLUDING LIABILITY FOR INFRINGEMENT OF ANY PROPRIETARY RIGHTS, AND INCLUDING THE
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.  Intel does not
+assume any responsibility for any errors which may appear in this software nor any
+responsibility to update it.
+~~~~
+
+## License of Linearly Transformed Cosines
+
+~~~~
+Copyright(c) 2017, Eric Heitz, Jonathan Dupuy, Stephen Hill and David Neubelt.
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* If you use(or adapt) the source code in your own work, please include a
+ reference to the paper:
+
+  Real-Time Polygonal-Light Shading with Linearly Transformed Cosines.
+  Eric Heitz, Jonathan Dupuy, Stephen Hill and David Neubelt.
+  ACM Transactions on Graphics (Proceedings of ACM SIGGRAPH 2016) 35(4), 2016.
+  Project page: https://eheitzresearch.wordpress.com/415-2/
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED.IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+~~~~
+
+## License of the coverage code
+
+~~~~
+MIT License
+
+Copyright (c) 2022 Kleber Garcia
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+~~~~
+
+## License of MiniEngine
+
+~~~~
+Copyright (c) Microsoft. All rights reserved.
+This code is licensed under the MIT License (MIT).
+THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF
+ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY
+IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR
+PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.
+
+The MIT License (MIT)
+
+Copyright (c) 2015 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+~~~~
+
+## Third-party notices of the Unity Player 6000.7.1f1
+
+~~~~
+ THIRD PARTY NOTICES
+
+Product:      Player
+
+Platform:     Windows
+
+Scripting Backend: Mono
+
+Version:      6000.7.1f1
+
+Commit:       d6f3d73be958
+
+Created:      Fri, 18 Dec 2026 11:19:47 GMT
+
+Internal Reference: SUS-14276
+
+This Third Party Notices report provides notices and license information about the third party code or other
+materials listed below ("Third Party Software") which are distributed with the Product. Any urls to Third Party
+Software identified in this report are provided "as is" without warranty of any kind, either express or implied
+and the Third Party Software license terms govern your use of the Third Party Software. You agree that you
+have reviewed and accepted all applicable Third Party Software terms and that your use of the Product will be
+deemed acceptance of such Third Party Software terms. The full wording for the applicable licenses is found at
+the end of this file.
+
+ COMMERCIAL COMPONENTS
+
+ Tetgen, 1.4 | Tetgen Proprietary License
+
+  Component Link: http://wias-berlin.de/software/index.jsp?id=TetGen&lang=1
+
+  Copyright (c) WEIERSTRASS INSTITUTE FOR APPLIED ANALYSIS AND STOCHASTICS
+
+ OPEN SOURCE COMPONENTS
+
+ A portable, fast, and free implementation of the MD5 Message-Digest Algorithm
+ (RFC 1321), master | Public Domain
+
+  Component Link: https://openwall.info/wiki/people/solar/software/public-domain-source-code/md5
+
+  Copyright (C) 1991-2, RSA Data Security, Inc. Created 1991. All rights reserved.
+
+ Boehm-Demers-Weiser Garbage Collector,
+ adbb5d9f63daa742274e67a9c95db3c91d39b1f3 | Boehm-GC
+
+  Component Link: https://github.com/Unity-Technologies/bdwgc/blob/unity-master/README.md#copyright
+
+  Copyright (c) 1988, 1989 Hans-J. Boehm, Alan J. Demers Copyright (c) 1991-1996 by Xerox Corporation. All rights
+  reserved. Copyright (c) 1996-1999 by Silicon Graphics. All rights reserved. Copyright (c) 1999-2011 by Hewlett-
+  Packard Development Company. The files pthread_stop_world.c and pthread_support.c are also Copyright (c)
+  1998 by Fergus Henderson. All rights reserved. The files Makefile.am, and configure.in are Copyright (c) 2001 by
+  Red Hat Inc. All rights reserved.
+
+ Boost C++ Libraries - boost, 1.64.0 | BSL-1.0
+
+  Component Link: https://www.boost.org/
+
+  (C) Copyright Chuck Allison and Jeremy Siek 2001, 2002. (C) Copyright Rani Sharoni 2003.
+
+ Box2D, v2.4.0 | MIT
+
+  Component Link: https://code.google.com/archive/p/box2d/downloads
+
+  Copyright (c) 2019 Erin Catto
+
+ Box2D, v3.1.1 | MIT
+
+  Component Link: https://code.google.com/archive/p/box2d/downloads
+
+  Copyright (c) 2022 Erin Catto
+
+ brotli, 1.0.9 | MIT
+
+  Component Link: https://github.com/google/brotli
+  Copyright (c) 2009, 2010, 2013-2016 by the Brotli Authors.
+
+ cityhash, 1.0.3 | MIT
+
+  Component Link: https://github.com/google/cityhash/blob/00b9287e8c1255b5922ef90e304d5287361b2c2a/
+  NEWS
+  Copyright (c) 2011 Google, Inc.
+
+ clipper, 6.4.2 | BSL-1.0
+
+  Component Link: https://sourceforge.net/projects/polyclipping/files/
+  Copyright : Angus Johnson 2010-2017
+
+ Clipper, 6.2.1 | BSL-1.0
+
+  Component Link: https://www.nuget.org/packages/Clipper/
+  Copyright © 2010-2014 Angus Johnson
+
+ Code Project - Win32 process suspend/resume tool, 1.0 | CPOL-1.02
+
+  Component Link: http://www.codeproject.com/KB/threads/pausep.aspx
+  Copyright © CodeProject, 1999-2022
+
+ Creating efficient triangle strips, 2.0 | License for Creating efficient triangle strips
+
+  Component Link: https://github.com/Pierre-Terdiman/CoderCorner/tree/main/Code/Strips
+  (C) 2000, Pierre Terdiman (p.terdiman@wanadoo.fr)
+
+ Crunch, 104 | Zlib
+
+  Component Link: https://github.com/cedricpinson/crunch
+
+  Copyright (C) 2010-2012 Rich Geldreich and Tenacious Software LLC
+
+ CubeMapGen AMD, 1.66 | BSD-3-Clause
+
+  Component Link: https://code.google.com/archive/p/cubemapgen/
+  (C) 2005 ATI Research, Inc., All rights reserved.
+
+ curl, 8.23.0 | curl
+
+  Component Link: https://curl.se/
+  Copyright (C) Daniel Stenberg, <daniel@haxx.se>, et al.
+
+ Cyan4973/xxHash, 0.8.0 | BSD-2-Clause
+
+  Component Link: https://cyan4973.github.io/xxHash
+  Copyright (c) 2012-2020 Yann Collet
+
+ DirectXTex texture processing library, feb2020 | MIT
+
+  Component Link: https://github.com/microsoft/DirectXTex
+  Copyright (c) Microsoft Corporation.
+
+ double-conversion, 2.0.1 | BSD-3-Clause
+
+  Component Link: https://github.com/google/double-conversion
+  Copyright 2006-2012, the V8 project authors. All rights reserved
+
+ erich666/jgt-code, 20201105-snapshot-b4e004b9 | MIT
+
+  Component Link: https://github.com/erich666/jgt-code
+  Copyright (c) 2015 Eric Haines
+
+ FLAC - Free Lossless Audio Codec, 1.3.4 | XIPH License (BSD)
+
+  Component Link: http://flac.sourceforge.net
+
+  Copyright (C) 2001-2009 Josh Coalson Copyright (C) 2011-2016 Xiph.Org Foundation
+
+fmtlib/fmt, 12.1.0 | MIT AND fmt-exception
+
+Component Link: https://github.com/fmtlib/fmt
+
+Copyright (c) 2012 - present, Victor Zverovich and {fmt} contributors
+
+gitlab.xiph.org/xiph/ogg, v1.1.1 | BSD-3-Clause
+
+Component Link: https://gitlab.xiph.org/xiph/ogg.git
+
+THE OggVorbis SOURCE CODE IS COPYRIGHT (C) 1994-2019 by the Xiph.Org Foundation https://www.xiph.org/
+
+google-sparsehash, 1.2 | BSD-3-Clause
+
+Component Link: https://github.com/sparsehash/sparsehash
+
+Copyright (c) 1998 - 2007, Google Inc. * All rights reserved
+
+google/emoji-segmenter, 0.4.0 | Apache-2.0
+
+Component Link: https://github.com/google/emoji-segmenter
+
+Copyright 2019 Google LLC
+
+google/UIforETW, v1.05 | Apache-2.0
+
+Component Link: https://randomascii.wordpress.com/2015/04/14/uiforetw-windows-performance-made-
+easier/
+
+Copyright 2015 Google Inc. All Rights Reserved
+
+HarfBuzz, 14.6.0 | HarfBuzz Old-MIT License
+
+Component Link: https://github.com/harfbuzz/harfbuzz
+
+Copyright © 2010-2022 Google, Inc. Copyright © 2015-2020 Ebrahim Byagowi Copyright © 2019,2020
+Facebook, Inc. Copyright © 2012,2015 Mozilla Foundation Copyright © 2011 Codethink Limited Copyright ©
+2008,2010 Nokia Corporation and/or its subsidiary(-ies) Copyright © 2009 Keith Stribley Copyright © 2011
+Martin Hosken and SIL International Copyright © 2007 Chris Wilson Copyright ©
+2005,2006,2020,2021,2022,2023 Behdad Esfahbod Copyright ©
+2004,2007,2008,2009,2010,2013,2021,2022,2023 Red Hat, Inc. Copyright © 1998-2005 David Turner and Werner
+Lemberg Copyright © 2016 Igalia S.L. Copyright © 2022 Matthias Clasen Copyright © 2018,2021 Khaled Hosny
+Copyright © 2018,2019,2020 Adobe, Inc Copyright © 2013-2015 Alexei Podtelezhnikov
+
+ ICU for C/C++ (ICU4C), 73.2 | ICU4C License
+
+  Component Link: https://github.com/unicode-org/icu/
+  Copyright © 1991-2023 Unicode, Inc. All rights reserved.
+
+ intel:vtune_profiler, 2019-update_5 | BSD-3-Clause
+
+  Component Link: https://www.intel.com/content/www/us/en/developer/tools/oneapi/vtune-profiler
+  Copyright (c) 2005-2014 Intel Corporation. All rights reserved
+
+ JCash/voronoi, v0.10.0 | MIT
+
+  Component Link: https://github.com/JCash/voronoi#readme
+  Copyright (c) 2015 Mathias Westerdahl
+
+ JochenKalmbach/StackWalker, 1.20 | BSD-3-Clause
+
+  Component Link: https://github.com/JochenKalmbach/StackWalker.git
+  Copyright (c) 2005 - 2017, Jochen Kalmbach All rights reserved.
+
+ Json.NET, 13.0.3 | MIT
+
+  Component Link: https://github.com/JamesNK/Newtonsoft.Json
+  Copyright (c) 2007 James Newton-King
+
+ libjpeg-turbo, 2.1.2 | Zlib AND IJG AND BSD-3-Clause
+
+  Component Link: http://libjpeg-turbo.virtualgl.org/
+  Copyright (C) 2010, Thomas G. Lane, Guido Vollbeding Copyright (C) 2009-2024 D. R. Commander. All Rights
+  Reserved. Copyright (C) 2015 Viktor Szathmáry. All Rights Reserved.
+
+ libpng, v1.6.58 | libpng-2.0
+
+  Component Link: http://www.libpng.org/pub/png/libpng.html
+
+  Copyright (c) 1995-2026 The PNG Reference Library Authors. Copyright (c) 2018-2026 Cosmin Truta. Copyright
+  (c) 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson. Copyright (c) 1996-1997 Andreas Dilger. Copyright (c)
+  1995-1996 Guy Eric Schalnat, Group 42, Inc.
+
+ LibTessDotNet, v1.0.68 | SGI-B-2.0
+
+  Component Link: https://github.com/speps/LibTessDotNet
+  Copyright (C) 2011 Silicon Graphics, Inc. ** All Rights Reserved.
+
+ libvpx, 1.3.0 | libvpx BSD-3-Clause License with Additional IP Rights Grant (Patents)
+
+  Component Link: https://github.com/webmproject/libvpx
+  Copyright (c) 2010, The WebM Project authors. All rights reserved.
+
+ libwebm, libwebm-1.0.0.26 | libwebm BSD-3-Clause License with Additional IP
+ Rights Grant (Patents)
+
+  Component Link: https://github.com/webmproject/libwebm
+  Copyright (c) 2010, Google Inc. All rights reserved.
+
+ lucasmeijer/NiceIO, 20230922-snapshot-c8aace1a | MIT
+
+  Component Link: https://github.com/lucasmeijer/NiceIO
+  Copyright © 2015-2017 Lucas Meijer
+
+ lz4, 1.9.4 | BSD-2-Clause
+
+  Component Link: http://www.lz4.org
+  Copyright (C) 2011-2020, Yann Collet.
+
+ LZMA SDK, 19.00 | Public Domain
+
+  Component Link: https://www.7-zip.org/sdk.html
+  Author 2015-04-12 : Igor Pavlov
+
+ mbed TLS, 3.6.6 | Apache-2.0
+
+  Component Link: https://github.com/Mbed-TLS/mbedtls
+  Copyright The Mbed TLS Contributors
+
+ memononen/libtess2, v1.0.2 | SGI-B-2.0
+
+  Component Link: https://github.com/memononen/libtess2
+  Copyright (C) [dates of first publication] Silicon Graphics, Inc.
+
+ meshoptimizer, v0.9 | MIT
+
+  Component Link: https://github.com/zeux/meshoptimizer
+  Copyright (c) 2016-2018 Arseny Kapoulkine
+
+ Microsoft.AI.DirectML, 1.13.1 | MIT
+
+  Component Link: https://learn.microsoft.com/en-us/windows/ai/directml/dml-version-history#version-table
+  Copyright (c) Microsoft Corporation.
+
+ Microsoft.Direct3D.D3D12, 1.619.5 | MIT
+
+  Component Link: https://www.nuget.org/packages/Microsoft.Direct3D.D3D12/
+  Copyright (c) Microsoft Corporation.
+
+ Microsoft.Direct3D.DirectStorage, 1.3.0 | MIT
+
+  Component Link: https://aka.ms/directstorage/
+  Copyright (c) Microsoft Corporation.
+
+ Microsoft/DirectX-Graphics-Samples, v1.5-dxr | MIT
+
+  Component Link: https://github.com/Microsoft/DirectX-Graphics-Samples
+  Copyright (c) 2015 Microsoft
+
+ mimalloc, v3.2.8 | MIT
+
+  Component Link: https://github.com/microsoft/mimalloc
+  Copyright (c) 2018-2025 Microsoft Corporation, Daan Leijen
+
+ MiniJSON in C#, 20130602 | MIT
+
+  Component Link: https://gist.github.com/darktable/1411710/
+  Copyright (c) 2013 Calvin Rien
+
+ Mono (Unity Fork), 6000.7.1f1 | MIT
+
+  Component Link: https://github.com/Unity-Technologies/mono
+  Copyright © 2001-2003 Ximian, Inc. Copyright © 2003-2010 Novell, Inc. Copyright © 2012 Xamarin Inc
+
+ musl, 1.1.22 | MIT
+
+  Component Link: https://musl.libc.org/
+  Copyright © 2005-2014 Rich Felker, et al.
+
+ nemtrif/utfcpp, v3.2.3 | BSL-1.0
+
+  Component Link: https://github.com/nemtrif/utfcpp
+  Copyright 2006 Nemanja Trifunovic
+
+ nghttp2, v1.69.0 | MIT
+
+  Component Link: https://nghttp2.org
+  Copyright (c) 2012, 2014, 2015, 2016 Tatsuhiro Tsujikawa Copyright (c) 2012, 2014, 2015, 2016 nghttp2
+  contributors
+
+ nothings / stb , b42009b3b9d4ca35bc703f5310eedc74f584be58 | Public Domain
+
+  Component Link: https://github.com/nothings/stb
+  Copyright (c) 2017 Sean Barrett
+
+ RadixRedux, 3806219d03fb6abc4f6c99744b55b0d1d161fc73 | Zlib
+
+  Component Link: https://github.com/Pierre-Terdiman/RadixRedux
+  Copyright (c) 2018 Pierre Terdiman - http://www.codercorner.com/blog
+
+ rapidjson, version0.1 | MIT
+
+  Component Link: https://code.google.com/archive/p/rapidjson/downloads
+  Copyright (C) 2015 THL A29 Limited, a Tencent company, and Milo Yip
+
+ recastnavigation, 1.4 | Zlib
+
+  Component Link: https://code.google.com/archive/p/recastnavigation/downloads
+  Copyright (c) 2009 Mikko Mononen memon@inside.org
+
+ renderdoc, v0.26 | MIT
+
+  Component Link: https://github.com/baldurk/renderdoc
+  Copyright (c) 2015 Baldur Karlsson
+
+ Ryan Jucketts Dragon4, 2014-03-05 | Zlib
+
+  Component Link: https://www.ryanjuckett.com/printing-floating-point-numbers/
+  Copyright (c) 2014 Ryan Juckett
+
+ simple-json, 0.25.0 | MIT
+
+  Component Link: https://github.com/facebook-csharp-sdk/simple-json
+  Copyright (c) 2011, The Outercurve Foundation.
+
+ smhasher, 20160109-snapshot-61a0530f | Public Domain
+
+  Component Link: https://github.com/aappleby/smhasher
+  Author Austin Appleby
+
+ smol-v, 4b52c165c13763051a18e80ffbc2ee436314ceb2 | Public Domain
+
+  Component Link: https://github.com/aras-p/smol-v
+  Authored 2016-2020 by Aras Pranckevicius
+
+ SpookyHash, August 5th 2012 | Public Domain
+
+  Component Link: http://burtleburtle.net/bob/hash/spooky.html
+  Author Bob Jenkins
+
+ SQLite, 3.50.0 | blessing
+
+  Component Link: http://sqlite.org/
+  SQLite code authors
+
+ stbrumme/crc32, crc32_v5 | Zlib
+
+  Component Link: https://github.com/stbrumme/crc32
+  Copyright (c) 2011-2015 Stephan Brumme. All rights reserved.
+
+ The FreeType Project, 2.15.0 | FTL
+
+  Component Link: https://download.savannah.gnu.org/releases/freetype/
+  Copyright (C) 2006-2026 by David Turner, Robert Wilhelm, and Werner Lemberg.
+
+ tinyexr, v1.0.0 | BSD-3-Clause
+
+  Component Link: https://github.com/syoyo/tinyexr
+  Copyright (c) 2014 - 2016, Syoyo Fujita Copyright (c) 2002, Industrial Light & Magic, a division of Lucas Digital
+  Ltd. LLC
+
+ TLSF, 3.1 | BSD-3-Clause
+
+  Component Link: https://github.com/mattconte/tlsf/blob/master/tlsf.h
+  Copyright (c) 2006-2016, Matthew Conte
+
+ udis86, v1.7.2 | BSD-2-Clause
+
+  Component Link: http://sourceforge.net/projects/udis86
+  Copyright (c) 2002-2012, Vivek Thampi <vivek.mt@gmail.com>
+
+ UnitTest++, 1.4 | MIT
+
+  Component Link: https://github.com/unittest-cpp/unittest-cpp
+  Copyright (c) 2006 Noel Llopis and Charles Nicholson
+
+ Unity-Technologies/HLSLcc, 20200923-snapshot-3ea1fcd6 | MIT AND BSD-3-Clause
+
+  Component Link: https://github.com/Unity-Technologies/HLSLcc
+  Copyright (c) 2012 James Jones Copyright (c) 2014-2016 Unity Technologies, All Rights Reserved Copyright (c)
+  2002-2008 Paul Hsieh, All rights reserved
+
+ videoInput, Legacy-0.1995 | Public Domain
+
+  Component Link: https://github.com/ofTheo/videoInput
+  Author Theodore Watson theo.watson@gmail.com
+
+ VRPN, version_07.31 | BSL-1.0
+
+  Component Link: https://github.com/vrpn/vrpn
+  Copyright Iowa State University 2013. Copyright University of North Carolina at Chapel Hill 2011
+
+ Vulkan-Headers, 1.4.325 | MIT AND Apache-2.0
+
+  Component Link: https://github.com/KhronosGroup/vulkan-headers.git
+  Copyright (c) 2015-2023 The Khronos Group Inc.
+
+ yoga-layout, 1.8.0 | MIT
+
+  Component Link: https://github.com/facebook/yoga
+  Copyright (c) 2014-present, Facebook, Inc.
+
+zlib, 1.3.1 | Zlib
+
+Component Link: http://www.zlib.net/
+
+Copyright (C) 1995-2024 Jean-loup Gailly and Mark Adler
+
+LICENSE DETAILS
+
+Apache-2.0
+
+Apache License
+Version 2.0, January 2004
+=========================
+
+http://www.apache.org/licenses/
+
+TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+1. Definitions.
+
+License shall mean the terms and conditions for use, reproduction, and
+distribution as defined by Sections 1 through 9 of this document.
+
+Licensor shall mean the copyright owner or entity authorized by the copyright
+owner that is granting the License.
+
+Legal Entity shall mean the union of the acting entity and all other entities
+that control, are controlled by, or are under common control with that entity.
+For the purposes of this definition, control means (i) the power, direct or
+indirect, to cause the direction or management of such entity, whether by
+contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the
+outstanding shares, or (iii) beneficial ownership of such entity.
+
+You (or Your) shall mean an individual or Legal Entity exercising permissions
+granted by this License.
+
+Source form shall mean the preferred form for making modifications, including
+but not limited to software source code, documentation source, and configuration
+files.
+
+Object form shall mean any form resulting from mechanical transformation or
+translation of a Source form, including but not limited to compiled object code,
+generated documentation, and conversions to other media types.
+
+Work shall mean the work of authorship, whether in Source or Object form, made
+available under the License, as indicated by a copyright notice that is included
+in or attached to the work (an example is provided in the Appendix below).
+
+Derivative Works shall mean any work, whether in Source or Object form, that is
+based on (or derived from) the Work and for which the editorial revisions,
+annotations, elaborations, or other modifications represent, as a whole, an
+original work of authorship. For the purposes of this License, Derivative Works
+shall not include works that remain separable from, or merely link (or bind by
+name) to the interfaces of, the Work and Derivative Works thereof.
+
+Contribution shall mean any work of authorship, including the original version
+of the Work and any modifications or additions to that Work or Derivative Works
+thereof, that is intentionally submitted to Licensor for inclusion in the Work by
+the copyright owner or by an individual or Legal Entity authorized to submit on
+behalf of the copyright owner. For the purposes of this definition, submitted
+means any form of electronic, verbal, or written communication sent to the
+Licensor or its representatives, including but not limited to communication on
+electronic mailing lists, source code control systems, and issue tracking systems
+that are managed by, or on behalf of, the Licensor for the purpose of discussing
+and improving the Work, but excluding communication that is conspicuously marked
+
+or otherwise designated in writing by the copyright owner as Not a
+Contribution.
+
+Contributor shall mean Licensor and any individual or Legal Entity on behalf of
+whom a Contribution has been received by Licensor and subsequently incorporated
+within the Work.
+
+2. Grant of Copyright License. Subject to the terms and conditions of this
+License, each Contributor hereby grants to You a perpetual, worldwide,
+non-exclusive, no-charge, royalty-free, irrevocable copyright license to
+reproduce, prepare Derivative Works of, publicly display, publicly perform,
+sublicense, and distribute the Work and such Derivative Works in Source or Object
+form.
+
+3. Grant of Patent License. Subject to the terms and conditions of this License,
+each Contributor hereby grants to You a perpetual, worldwide, non-exclusive,
+no-charge, royalty-free, irrevocable (except as stated in this section) patent
+license to make, have made, use, offer to sell, sell, import, and otherwise
+transfer the Work, where such license applies only to those patent claims
+licensable by such Contributor that are necessarily infringed by their
+Contribution(s) alone or by combination of their Contribution(s) with the Work to
+which such Contribution(s) was submitted. If You institute patent litigation
+against any entity (including a cross-claim or counterclaim in a lawsuit)
+alleging that the Work or a Contribution incorporated within the Work constitutes
+direct or contributory patent infringement, then any patent licenses granted to
+You under this License for that Work shall terminate as of the date such
+litigation is filed.
+
+4. Redistribution. You may reproduce and distribute copies of the Work or
+Derivative Works thereof in any medium, with or without modifications, and in
+Source or Object form, provided that You meet the following conditions:
+
+   a. You must give any other recipients of the Work or Derivative Works a copy of
+       this License; and
+
+   b. You must cause any modified files to carry prominent notices stating that
+       You changed the files; and
+
+   c. You must retain, in the Source form of any Derivative Works that You
+       distribute, all copyright, patent, trademark, and attribution notices from
+       the Source form of the Work, excluding those notices that do not pertain to
+       any part of the Derivative Works; and
+
+   d. If the Work includes a NOTICE text file as part of its distribution, then
+       any Derivative Works that You distribute must include a readable copy of the
+       attribution notices contained within such NOTICE file, excluding those
+       notices that do not pertain to any part of the Derivative Works, in at least
+       one of the following places: within a NOTICE text file distributed as part of
+       the Derivative Works; within the Source form or documentation, if provided
+       along with the Derivative Works; or, within a display generated by the
+       Derivative Works, if and wherever such third-party notices normally appear.
+       The contents of the NOTICE file are for informational purposes only and do
+       not modify the License. You may add Your own attribution notices within
+       Derivative Works that You distribute, alongside or as an addendum to the
+       NOTICE text from the Work, provided that such additional attribution notices
+       cannot be construed as modifying the License.
+
+You may add Your own copyright statement to Your modifications and may provide
+additional or different license terms and conditions for use, reproduction, or
+distribution of Your modifications, or for any such Derivative Works as a whole,
+provided Your use, reproduction, and distribution of the Work otherwise complies
+with the conditions stated in this License.
+
+5. Submission of Contributions. Unless You explicitly state otherwise, any
+Contribution intentionally submitted for inclusion in the Work by You to the
+Licensor shall be under the terms and conditions of this License, without any
+additional terms or conditions. Notwithstanding the above, nothing herein shall
+supersede or modify the terms of any separate license agreement you may have
+executed with Licensor regarding such Contributions.
+
+6. Trademarks. This License does not grant permission to use the trade names,
+trademarks, service marks, or product names of the Licensor, except as required
+
+  for reasonable and customary use in describing the origin of the Work and
+  reproducing the content of the NOTICE file.
+
+  7. Disclaimer of Warranty. Unless required by applicable law or agreed to in
+  writing, Licensor provides the Work (and each Contributor provides its
+  Contributions) on an AS IS BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND,
+  either express or implied, including, without limitation, any warranties or
+  conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+  PARTICULAR PURPOSE. You are solely responsible for determining the
+  appropriateness of using or redistributing the Work and assume any risks
+  associated with Your exercise of permissions under this License.
+
+  8. Limitation of Liability. In no event and under no legal theory, whether in
+  tort (including negligence), contract, or otherwise, unless required by
+  applicable law (such as deliberate and grossly negligent acts) or agreed to in
+  writing, shall any Contributor be liable to You for damages, including any
+  direct, indirect, special, incidental, or consequential damages of any character
+  arising as a result of this License or out of the use or inability to use the
+  Work (including but not limited to damages for loss of goodwill, work stoppage,
+  computer failure or malfunction, or any and all other commercial damages or
+  losses), even if such Contributor has been advised of the possibility of such
+  damages.
+
+  9. Accepting Warranty or Additional Liability. While redistributing the Work or
+  Derivative Works thereof, You may choose to offer, and charge a fee for,
+  acceptance of support, warranty, indemnity, or other liability obligations and/or
+  rights consistent with this License. However, in accepting such obligations, You
+  may act only on Your own behalf and on Your sole responsibility, not on behalf of
+  any other Contributor, and only if You agree to indemnify, defend, and hold each
+  Contributor harmless for any liability incurred by, or claims asserted against,
+  such Contributor by reason of your accepting any such warranty or additional
+  liability.
+
+  END OF TERMS AND CONDITIONS
+
+  APPENDIX: How to apply the Apache License to your work
+
+  To apply the Apache License to your work, attach the following boilerplate
+  notice, with the fields enclosed by brackets [] replaced with your own
+  identifying information. (Dont include the brackets!) The text should be
+  enclosed in the appropriate comment syntax for the file format. We also recommend
+  that a file or class name and description of purpose be included on the same
+  printed page as the copyright notice for easier identification within
+  third-party archives.
+
+     Copyright [yyyy] [name of copyright owner] Licensed under the Apache License,
+     Version 2.0 (the License); you may not use this file except in compliance
+     with the License. You may obtain a copy of the License at
+     http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law
+     or agreed to in writing, software distributed under the License is
+     distributed on an AS IS BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+     KIND, either express or implied. See the License for the specific language
+     governing permissions and limitations under the License.
+
+ blessing
+
+  SQLite Blessing
+  ===============
+
+  The author disclaims copyright to this source code. In place of a legal notice,
+  here is a blessing:
+
+     * May you do good and not evil.
+
+     * May you find forgiveness for yourself and forgive others.
+
+     * May you share freely, never taking more than you give.
+
+Boehm-GC
+
+Boehm-Demers-Weiser GC License
+==============================
+
+Copyright (c) ...
+
+THIS MATERIAL IS PROVIDED AS IS, WITH ABSOLUTELY NO WARRANTY EXPRESSED
+OR IMPLIED. ANY USE IS AT YOUR OWN RISK.
+
+Permission is hereby granted to use or copy this program
+for any purpose, provided the above notices are retained on all copies.
+Permission to modify the code and to distribute modified code is granted,
+provided the above notices are retained, and a notice that the code was
+modified is included with the above copyright notice.
+
+BSD-2-Clause
+
+BSD Two Clause License
+======================
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+   1. Redistributions of source code must retain the above copyright notice, this
+       list of conditions and the following disclaimer.
+
+   2. Redistributions in binary form must reproduce the above copyright notice,
+       this list of conditions and the following disclaimer in the documentation
+       and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR AS IS AND ANY EXPRESS OR IMPLIED
+WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT
+SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT
+OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT,
+STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
+OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGE.
+
+BSD-2-Clause, Cyan4973/xxHash, 0.8.0
+
+Copyright (c) 2012-2020 Yann Collet
+All rights reserved.
+
+BSD 2-Clause License (https://www.opensource.org/licenses/bsd-license.php)
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice, this
+   list of conditions and the following disclaimer in the documentation and/or
+   other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS AS IS AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE
+
+BSD-2-Clause, udis86, v1.7.2
+
+Copyright (c) 2002-2012, Vivek Thampi <vivek.mt@gmail.com>
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice,
+     this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+     this list of conditions and the following disclaimer in the documentation
+     and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS AS IS AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE
+
+BSD-3-Clause
+
+Copyright (c) <YEAR>, <OWNER>
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+   * Redistributions of source code must retain the above copyright notice, this
+       list of conditions and the following disclaimer.
+
+   * Redistributions in binary form must reproduce the above copyright notice,
+       this list of conditions and the following disclaimer in the documentation
+       and/or other materials provided with the distribution.
+
+   * Neither the name of the <ORGANIZATION> nor the names of its contributors may
+       be used to endorse or promote products derived from this software without
+       specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS AS IS AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS
+OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN
+IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+BSD-3-Clause, double-conversion, 2.0.1
+
+Copyright 2006-2011, the V8 project authors. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+       * Redistributions of source code must retain the above copyright
+          notice, this list of conditions and the following disclaimer.
+
+       * Redistributions in binary form must reproduce the above
+
+            copyright notice, this list of conditions and the following
+            disclaimer in the documentation and/or other materials provided
+            with the distribution.
+         * Neither the name of Google Inc. nor the names of its
+            contributors may be used to endorse or promote products derived
+            from this software without specific prior written permission.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+  AS IS AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+  LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+  A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+  OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+  SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+  LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE
+
+ BSD-3-Clause, google-sparsehash, 1.2
+
+  Copyright (c) 2005, Google Inc.
+  All rights reserved.
+
+  Redistribution and use in source and binary forms, with or without
+  modification, are permitted provided that the following conditions are
+  met:
+
+         * Redistributions of source code must retain the above copyright
+  notice, this list of conditions and the following disclaimer.
+
+         * Redistributions in binary form must reproduce the above
+  copyright notice, this list of conditions and the following disclaimer
+  in the documentation and/or other materials provided with the
+  distribution.
+
+         * Neither the name of Google Inc. nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+  AS IS AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+  LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+  A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+  OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+  SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+  LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE
+
+ BSD-3-Clause, JochenKalmbach/StackWalker, 1.20
+
+  BSD 3-Clause License
+
+  Copyright (c) 2005 - 2017, Jochen Kalmbach
+  All rights reserved.
+
+  Redistribution and use in source and binary forms, with or without
+  modification, are permitted provided that the following conditions are met:
+
+  * Redistributions of source code must retain the above copyright notice, this
+     list of conditions and the following disclaimer.
+
+  * Redistributions in binary form must reproduce the above copyright notice,
+     this list of conditions and the following disclaimer in the documentation
+     and/or other materials provided with the distribution.
+
+  * Neither the name of the copyright holder nor the names of its
+     contributors may be used to endorse or promote products derived from
+
+     this software without specific prior written permission.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS AS IS
+  AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+  IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+  DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+  FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+  DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+  SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+  CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+  OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE
+
+ BSD-3-Clause, libjpeg-turbo, 2.1.2
+
+  The Modified (3-clause) BSD License
+  ===================================
+
+  Copyright (C)2009-2021 D. R. Commander. All Rights Reserved.<br>
+  Copyright (C)2015 Viktor Szathmáry. All Rights Reserved.
+
+  Redistribution and use in source and binary forms, with or without
+  modification, are permitted provided that the following conditions are met:
+
+  - Redistributions of source code must retain the above copyright notice,
+     this list of conditions and the following disclaimer.
+
+  - Redistributions in binary form must reproduce the above copyright notice,
+     this list of conditions and the following disclaimer in the documentation
+     and/or other materials provided with the distribution.
+
+  - Neither the name of the libjpeg-turbo Project nor the names of its
+     contributors may be used to endorse or promote products derived from this
+     software without specific prior written permission.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS AS IS,
+  AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+  IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+  ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR CONTRIBUTORS BE
+  LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+  CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+  SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+  INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+  CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+  ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+  POSSIBILITY OF SUCH DAMAGE
+
+ BSD-3-Clause, tinyexr, v1.0.0
+
+  Files: debian/*
+  Copyright: 2020, Timo Röhling <timo@gaussglocke.de>
+  License: BSD-3-Clause
+
+  License: BSD-3-Clause
+
+  Redistribution and use in source and binary forms, with or without
+   modification, are permitted provided that the following conditions
+   are met:
+   1. Redistributions of source code must retain the above copyright
+         notice, this list of conditions and the following disclaimer.
+   2. Redistributions in binary form must reproduce the above copyright
+         notice, this list of conditions and the following disclaimer in the
+         documentation and/or other materials provided with the distribution.
+   3. Neither the name of the copyright holder nor the names of its contributors
+         may be used to endorse or promote products derived from this software
+         without specific prior written permission.
+   .
+   THIS SOFTWARE IS PROVIDED BY THE AUTHORS AND CONTRIBUTORS ``AS IS AND
+   ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+   IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+   ARE DISCLAIMED. IN NO EVENT SHALL THE REGENTS OR CONTRIBUTORS BE LIABLE
+
+   FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+   DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS
+   OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
+   HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+   LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
+   OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
+   SUCH DAMAGE
+
+ BSL-1.0
+
+  Boost Software License - Version 1.0
+  ====================================
+
+  August 17th, 2003
+  -----------------
+
+  Permission is hereby granted, free of charge, to any person or organization
+  obtaining a copy of the software and accompanying documentation covered by this
+  license (the Software) to use, reproduce, display, distribute, execute, and
+  transmit the Software, and to prepare derivative works of the Software, and to
+  permit third-parties to whom the Software is furnished to do so, all subject to
+  the following:
+  The copyright notices in the Software and this entire statement, including the
+  above license grant, this restriction and the following disclaimer, must be
+  included in all copies of the Software, in whole or in part, and all derivative
+  works of the Software, unless such copies or derivative works are solely in the
+  form of machine-executable object code generated by a source language processor.
+  THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+  FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
+  COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE FOR ANY DAMAGES
+  OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF
+  OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+ CPOL-1.02
+
+  The Code Project Open License (CPOL) 1.02
+  =========================================
+
+  Preamble
+  --------
+
+  This License governs Your use of the Work. This License is intended to allow
+  developers to use the Source Code and Executable Files provided as part of the
+  Work in any application in any form.
+
+  The main points subject to the terms of the License are:
+
+     * Source Code and Executable Files can be used in commercial applications;
+
+     * Source Code and Executable Files can be redistributed; and
+
+     * Source Code can be modified to create derivative works.
+
+     * No claim of suitability, guarantee, or any warranty whatsoever is provided.
+         The software is provided as-is.
+
+     * The Article accompanying the Work may not be distributed or republished
+         without the Authors consent
+
+  This License is entered between You, the individual or other entity reading or
+  otherwise making use of the Work licensed pursuant to this License and the
+  individual or other entity which offers the Work under the terms of this License
+  (Author).
+
+  License
+
+-------
+
+THE WORK (AS DEFINED BELOW) IS PROVIDED UNDER THE TERMS OF THIS CODE PROJECT OPEN
+LICENSE (LICENSE). THE WORK IS PROTECTED BY COPYRIGHT AND/OR OTHER APPLICABLE
+LAW. ANY USE OF THE WORK OTHER THAN AS AUTHORIZED UNDER THIS LICENSE OR COPYRIGHT
+LAW IS PROHIBITED.
+
+BY EXERCISING ANY RIGHTS TO THE WORK PROVIDED HEREIN, YOU ACCEPT AND AGREE TO BE
+BOUND BY THE TERMS OF THIS LICENSE. THE AUTHOR GRANTS YOU THE RIGHTS CONTAINED
+HEREIN IN CONSIDERATION OF YOUR ACCEPTANCE OF SUCH TERMS AND CONDITIONS. IF YOU
+DO NOT AGREE TO ACCEPT AND BE BOUND BY THE TERMS OF THIS LICENSE, YOU CANNOT MAKE
+ANY USE OF THE WORK.
+
+   1. Definitions.
+
+          a. Articles means, collectively, all articles written by Author which
+              describes how the Source Code and Executable Files for the Work may be
+              used by a user.
+
+          b. Author means the individual or entity that offers the Work under the
+              terms of this License.
+
+          c. Derivative Work means a work based upon the Work or upon the Work and
+              other pre-existing works.
+
+          d. Executable Files refer to the executables, binary files, configuration
+              and any required data files included in the Work.
+
+          e. Publisher means the provider of the website, magazine, CD-ROM, DVD or
+              other medium from or by which the Work is obtained by You.
+
+          f. Source Code refers to the collection of source code and configuration
+              files used to create the Executable Files.
+
+          g. Standard Version refers to such a Work if it has not been modified, or
+              has been modified in accordance with the consent of the Author, such
+              consent being in the full discretion of the Author.
+
+          h. Work refers to the collection of files distributed by the Publisher,
+              including the Source Code, Executable Files, binaries, data files,
+              documentation, whitepapers and the Articles.
+
+          i. You is you, an individual or entity wishing to use the Work and
+              exercise your rights under this License.
+
+   2. Fair Use/Fair Use Rights. Nothing in this License is intended to reduce,
+       limit, or restrict any rights arising from fair use, fair dealing, first sale
+       or other limitations on the exclusive rights of the copyright owner under
+       copyright law or other applicable laws.
+
+   3. License Grant. Subject to the terms and conditions of this License, the
+       Author hereby grants You a worldwide, royalty-free, non-exclusive, perpetual
+       (for the duration of the applicable copyright) license to exercise the rights
+       in the Work as stated below:
+
+          a. You may use the standard version of the Source Code or Executable Files
+              in Your own applications.
+
+          b. You may apply bug fixes, portability fixes and other modifications
+              obtained from the Public Domain or from the Author. A Work modified in
+              such a way shall still be considered the standard version and will be
+              subject to this License.
+
+          c. You may otherwise modify Your copy of this Work (excluding the Articles)
+              in any way to create a Derivative Work, provided that You insert a
+              prominent notice in each changed file stating how, when and where You
+              changed that file.
+
+          d. You may distribute the standard version of the Executable Files and
+              Source Code or Derivative Work in aggregate with other (possibly
+              commercial) programs as part of a larger (possibly commercial) software
+              distribution.
+
+       e. The Articles discussing the Work published in any form by the author may
+          not be distributed or republished without the Authors consent. The
+          author retains copyright to any such Articles. You may use the Executable
+          Files and Source Code pursuant to this License but you may not repost or
+          republish or otherwise distribute or make available the Articles, without
+          the prior written consent of the Author.
+
+   Any subroutines or modules supplied by You and linked into the Source Code or
+   Executable Files this Work shall not be considered part of this Work and will
+   not be subject to the terms of this License.
+
+4. Patent License. Subject to the terms and conditions of this License, each
+   Author hereby grants to You a perpetual, worldwide, non-exclusive, no-charge,
+   royalty-free, irrevocable (except as stated in this section) patent license
+   to make, have made, use, import, and otherwise transfer the Work.
+
+5. Restrictions. The license granted in Section 3 above is expressly made
+   subject to and limited by the following restrictions:
+
+       a. You agree not to remove any of the original copyright, patent,
+          trademark, and attribution notices and associated disclaimers that may
+          appear in the Source Code or Executable Files.
+
+       b. You agree not to advertise or in any way imply that this Work is a
+          product of Your own.
+
+       c. The name of the Author may not be used to endorse or promote products
+          derived from the Work without the prior written consent of the Author.
+
+       d. You agree not to sell, lease, or rent any part of the Work. This does
+          not restrict you from including the Work or any part of the Work inside a
+          larger software distribution that itself is being sold. The Work by
+          itself, though, cannot be sold, leased or rented.
+
+       e. You may distribute the Executable Files and Source Code only under the
+          terms of this License, and You must include a copy of, or the Uniform
+          Resource Identifier for, this License with every copy of the Executable
+          Files or Source Code You distribute and ensure that anyone receiving such
+          Executable Files and Source Code agrees that the terms of this License
+          apply to such Executable Files and/or Source Code. You may not offer or
+          impose any terms on the Work that alter or restrict the terms of this
+          License or the recipients exercise of the rights granted hereunder. You
+          may not sublicense the Work. You must keep intact all notices that refer
+          to this License and to the disclaimer of warranties. You may not
+          distribute the Executable Files or Source Code with any technological
+          measures that control access or use of the Work in a manner inconsistent
+          with the terms of this License.
+
+       f. You agree not to use the Work for illegal, immoral or improper purposes,
+          or on pages containing illegal, immoral or improper material. The Work is
+          subject to applicable export laws. You agree to comply with all such laws
+          and regulations that may apply to the Work after Your receipt of the
+          Work.
+
+6. Representations, Warranties and Disclaimer. THIS WORK IS PROVIDED AS IS,
+   WHERE IS AND AS AVAILABLE, WITHOUT ANY EXPRESS OR IMPLIED WARRANTIES OR
+   CONDITIONS OR GUARANTEES. YOU, THE USER, ASSUME ALL RISK IN ITS USE,
+   INCLUDING COPYRIGHT INFRINGEMENT, PATENT INFRINGEMENT, SUITABILITY, ETC.
+   AUTHOR EXPRESSLY DISCLAIMS ALL EXPRESS, IMPLIED OR STATUTORY WARRANTIES OR
+   CONDITIONS, INCLUDING WITHOUT LIMITATION, WARRANTIES OR CONDITIONS OF
+   MERCHANTABILITY, MERCHANTABLE QUALITY OR FITNESS FOR A PARTICULAR PURPOSE, OR
+   ANY WARRANTY OF TITLE OR NON-INFRINGEMENT, OR THAT THE WORK (OR ANY PORTION
+   THEREOF) IS CORRECT, USEFUL, BUG-FREE OR FREE OF VIRUSES. YOU MUST PASS THIS
+   DISCLAIMER ON WHENEVER YOU DISTRIBUTE THE WORK OR DERIVATIVE WORKS.
+
+7. Indemnity. You agree to defend, indemnify and hold harmless the Author and
+   the Publisher from and against any claims, suits, losses, damages,
+   liabilities, costs, and expenses (including reasonable legal or attorneys
+   fees) resulting from or relating to any use of the Work by You.
+
+8. Limitation on Liability. EXCEPT TO THE EXTENT REQUIRED BY APPLICABLE LAW,
+
+         IN NO EVENT WILL THE AUTHOR OR THE PUBLISHER BE LIABLE TO YOU ON ANY LEGAL
+         THEORY FOR ANY SPECIAL, INCIDENTAL, CONSEQUENTIAL, PUNITIVE OR EXEMPLARY
+         DAMAGES ARISING OUT OF THIS LICENSE OR THE USE OF THE WORK OR OTHERWISE, EVEN
+         IF THE AUTHOR OR THE PUBLISHER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
+         DAMAGES.
+
+     9. Termination.
+
+            a. This License and the rights granted hereunder will terminate
+                automatically upon any breach by You of any term of this License.
+                Individuals or entities who have received Derivative Works from You under
+                this License, however, will not have their licenses terminated provided
+                such individuals or entities remain in full compliance with those
+                licenses. Sections 1, 2, 6, 7, 8, 9, 10 and 11 will survive any
+                termination of this License.
+
+            b. If You bring a copyright, trademark, patent or any other infringement
+                claim against any contributor over infringements You claim are made by
+                the Work, your License from such contributor to the Work ends
+                automatically.
+
+            c. Subject to the above terms and conditions, this License is perpetual
+                (for the duration of the applicable copyright in the Work).
+                Notwithstanding the above, the Author reserves the right to release the
+                Work under different license terms or to stop distributing the Work at
+                any time; provided, however that any such election will not serve to
+                withdraw this License (or any other license that has been, or is required
+                to be, granted under the terms of this License), and this License will
+                continue in full force and effect unless terminated as stated above.
+
+     10. Publisher. The parties hereby confirm that the Publisher shall not, under
+         any circumstances, be responsible for and shall not have any liability in
+         respect of the subject matter of this License. The Publisher makes no
+         warranty whatsoever in connection with the Work and shall not be liable to
+         You or any party on any legal theory for any damages whatsoever, including
+         without limitation any general, special, incidental or consequential damages
+         arising in connection to this license. The Publisher reserves the right to
+         cease making the Work available to You at any time without notice
+
+     11. Miscellaneous
+
+            a. This License shall be governed by the laws of the location of the head
+                office of the Author or if the Author is an individual, the laws of
+                location of the principal place of residence of the Author.
+
+            b. If any provision of this License is invalid or unenforceable under
+                applicable law, it shall not affect the validity or enforceability of the
+                remainder of the terms of this License, and without further action by the
+                parties to this License, such provision shall be reformed to the minimum
+                extent necessary to make such provision valid and enforceable.
+
+            c. No term or provision of this License shall be deemed waived and no
+                breach consented to unless such waiver or consent shall be in writing and
+                signed by the party to be charged with such waiver or consent.
+
+            d. This License constitutes the entire agreement between the parties with
+                respect to the Work licensed herein. There are no understandings,
+                agreements or representations with respect to the Work not specified
+                herein. The Author shall not be bound by any additional provisions that
+                may appear in any communication from You. This License may not be
+                modified without the mutual written agreement of the Author and You.
+
+ curl
+
+  Curl License
+  ============
+
+  Copyright (c) 1996 - 2015, Daniel Stenberg, <daniel@haxx.se>.
+
+  All rights reserved.
+
+Permission to use, copy, modify, and distribute this software for any purpose
+with or without fee is hereby granted, provided that the above copyright notice
+and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF THIRD PARTY RIGHTS. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT
+OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Except as contained in this notice, the name of a copyright holder shall not be
+used in advertising or otherwise to promote the sale, use or other dealings in
+this Software without prior written authorization of the copyright holder.
+
+fmt-exception
+
+fmt exception
+=============
+
+--- Optional exception to the license ---
+
+As an exception, if, as a result of your compiling your source code, portions of
+this Software are embedded into a machine-executable object form of such source
+code, you may redistribute such embedded portions in such object form without
+including the above copyright and permission notices.
+
+FTL
+
+The FreeType Project LICENSE
+----------------------------
+============================
+
+2006-Jan-27
+
+Copyright 1996-2002, 2006 by
+David Turner, Robert Wilhelm, and Werner Lemberg
+
+Introduction
+============
+
+The FreeType Project is distributed in several archive packages; some of them may
+contain, in addition to the FreeType font engine, various tools and contributions
+which rely on, or relate to, the FreeType Project.
+
+This license applies to all files found in such packages, and which do not fall
+under their own explicit license. The license affects thus the FreeType font
+engine, the test programs, documentation and makefiles, at the very least.
+
+This license was inspired by the BSD, Artistic, and IJG (Independent JPEG Group)
+licenses, which all encourage inclusion and use of free software in commercial
+and freeware products alike. As a consequence, its main points are that:
+
+   * We dont promise that this software works. However, we will be interested in
+       any kind of bug reports. (`as is distribution)
+
+   * You can use this software for whatever you want, in parts or full form,
+       without having to pay us. (`royalty-free usage)
+
+   * You may not pretend that you wrote this software. If you use it, or only
+       parts of it, in a program, you must acknowledge somewhere in your
+       documentation that you have used the FreeType code. (`credits)
+
+We specifically permit and encourage the inclusion of this software, with or
+without modifications, in commercial products. We disclaim all warranties
+covering The FreeType Project and assume no liability related to The FreeType
+Project.
+
+Finally, many people asked us for a preferred form for a credit/disclaimer to use
+in compliance with this license. We thus encourage you to use the following text:
+
+Portions of this software are copyright © 1996-2002, 2006 The FreeType Project
+(www.freetype.org). All rights reserved.
+
+Legal Terms
+
+===========
+
+   1. Definitions
+       --------------
+
+       Throughout this license, the terms `package, `FreeType Project, and
+       `FreeType archive refer to the set of files originally distributed by the
+       authors (David Turner, Robert Wilhelm, and Werner Lemberg) as the `FreeType
+       Project, be they named as alpha, beta or final release.
+
+       `You refers to the licensee, or person using the project, where `using is a
+       generic term including compiling the projects source code as well as linking
+       it to form a `program or `executable. This program is referred to as `a
+       program using the FreeType engine.
+
+       This license applies to all files distributed in the original FreeType
+       Project, including all source code, binaries and documentation, unless
+       otherwise stated in the file in its original, unmodified form as distributed
+       in the original archive. If you are unsure whether or not a particular file
+       is covered by this license, you must contact us to verify this.
+
+       The FreeType Project is copyright (C) 1996-2000, 2006 by David Turner, Robert
+       Wilhelm, and Werner Lemberg. All rights reserved except as specified below.
+
+   2. No Warranty
+       --------------
+
+       THE FREETYPE PROJECT IS PROVIDED `AS IS WITHOUT WARRANTY OF ANY KIND, EITHER
+       EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, WARRANTIES OF
+       MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. IN NO EVENT WILL ANY OF
+       THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY DAMAGES CAUSED BY THE USE
+       OR THE INABILITY TO USE, OF THE FREETYPE PROJECT.
+
+   3. Redistribution
+       -----------------
+
+       This license grants a worldwide, royalty-free, perpetual and irrevocable
+       right and license to use, execute, perform, compile, display, copy, create
+       derivative works of, distribute and sublicense the FreeType Project (in both
+       source and object code forms) and derivative works thereof for any purpose;
+       and to authorize others to exercise some or all of the rights granted herein,
+       subject to the following conditions:
+
+          * Redistribution of source code must retain this license file (`FTL.TXT)
+              unaltered; any additions, deletions or changes to the original files must
+              be clearly indicated in accompanying documentation. The copyright notices
+              of the unaltered, original files must be preserved in all copies of
+              source files.
+
+          * Redistribution in binary form must provide a disclaimer that states that
+              the software is based in part of the work of the FreeType Team, in the
+              distribution documentation. We also encourage you to put an URL to the
+              FreeType web page in your documentation, though this isnt mandatory.
+
+       These conditions apply to any software derived from or based on the FreeType
+       Project, not just the unmodified files. If you use our work, you must
+       acknowledge us. However, no fee need be paid to us.
+
+   4. Advertising
+       --------------
+
+       Neither the FreeType authors and contributors nor you shall use the name of
+
+         the other for commercial, advertising, or promotional purposes without
+         specific prior written permission.
+
+         We suggest, but do not require, that you use one or more of the following
+         phrases to refer to this software in your documentation or advertising
+         materials: `FreeType Project, `FreeType Engine, `FreeType library, or
+         `FreeType Distribution.
+
+         As you have not signed this license, you are not required to accept it.
+         However, as the FreeType Project is copyrighted material, only this license,
+         or another one contracted with the authors, grants you the right to use,
+         distribute, and modify it. Therefore, by using, distributing, or modifying
+         the FreeType Project, you indicate that you understand and accept all the
+         terms of this license.
+
+     5. Contacts
+         -----------
+
+         There are two mailing lists related to FreeType:
+
+            * freetype@nongnu.org
+
+                Discusses general use and applications of FreeType, as well as future and
+                wanted additions to the library and distribution. If you are looking for
+                support, start in this list if you havent found anything to help you in
+                the documentation.
+
+            * devel@nongnu.org
+
+                Discusses bugs, as well as engine internals, design issues, specific
+                licenses, porting, etc.
+
+         Our home page can be found at
+
+         http://www.freetype.org
+
+  --- end of FTL.TXT ---
+
+ HarfBuzz Old-MIT License
+
+  Permission is hereby granted, without written agreement and without
+  license or royalty fees, to use, copy, modify, and distribute this
+  software and its documentation for any purpose, provided that the
+  above copyright notice and the following two paragraphs appear in
+  all copies of this software.
+
+  IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE TO ANY PARTY FOR
+  DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES
+  ARISING OUT OF THE USE OF THIS SOFTWARE AND ITS DOCUMENTATION, EVEN
+  IF THE COPYRIGHT HOLDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
+  DAMAGE.
+
+  THE COPYRIGHT HOLDER SPECIFICALLY DISCLAIMS ANY WARRANTIES, INCLUDING,
+  BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
+  FITNESS FOR A PARTICULAR PURPOSE. THE SOFTWARE PROVIDED HEREUNDER IS
+  ON AN AS IS BASIS, AND THE COPYRIGHT HOLDER HAS NO OBLIGATION TO
+  PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS.
+
+ ICU4C License
+
+  UNICODE, INC. LICENSE AGREEMENT - DATA FILES AND SOFTWARE
+
+  See Terms of Use <https://www.unicode.org/copyright.html>
+  for definitions of Unicode Inc.'s Data Files and Software.
+
+  NOTICE TO USER: Carefully read the following legal agreement.
+  BY DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING UNICODE INC.S
+  DATA FILES (DATA FILES), AND/OR SOFTWARE (SOFTWARE),
+  YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE
+
+  TERMS AND CONDITIONS OF THIS AGREEMENT.
+  IF YOU DO NOT AGREE, DO NOT DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE
+  THE DATA FILES OR SOFTWARE.
+
+  COPYRIGHT AND PERMISSION NOTICE
+
+  Copyright © 1991-2023 Unicode, Inc. All rights reserved.
+  Distributed under the Terms of Use in https://www.unicode.org/copyright.html.
+
+  Permission is hereby granted, free of charge, to any person obtaining
+  a copy of the Unicode data files and any associated documentation
+  (the Data Files) or Unicode software and any associated documentation
+  (the Software) to deal in the Data Files or Software
+  without restriction, including without limitation the rights to use,
+  copy, modify, merge, publish, distribute, and/or sell copies of
+  the Data Files or Software, and to permit persons to whom the Data Files
+  or Software are furnished to do so, provided that either
+  (a) this copyright and permission notice appear with all copies
+  of the Data Files or Software, or
+  (b) this copyright and permission notice appear in associated
+  Documentation.
+
+  THE DATA FILES AND SOFTWARE ARE PROVIDED AS IS, WITHOUT WARRANTY OF
+  ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+  WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+  NONINFRINGEMENT OF THIRD PARTY RIGHTS.
+  IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS
+  NOTICE BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL
+  DAMAGES, OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE,
+  DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
+  TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+  PERFORMANCE OF THE DATA FILES OR SOFTWARE.
+
+  Except as contained in this notice, the name of a copyright holder
+  shall not be used in advertising or otherwise to promote the sale,
+  use or other dealings in these Data Files or Software without prior
+  written authorization of the copyright holder.
+
+ IJG
+
+  The Independent JPEG Groups JPEG software
+  ==========================================
+
+  README for release 6b of 27-Mar-1998
+  ====================================
+
+  This distribution contains the sixth public release of the Independent JPEG
+  Groups free JPEG software. You are welcome to redistribute this software and to
+  use it for any purpose, subject to the conditions under LEGAL ISSUES, below.
+
+  Serious users of this software (particularly those incorporating it into larger
+  programs) should contact IJG at jpeg-info@uunet.uu.net to be added to our
+  electronic mailing list. Mailing list members are notified of updates and have a
+  chance to participate in technical discussions, etc.
+
+  This software is the work of Tom Lane, Philip Gladstone, Jim Boucher, Lee
+  Crocker, Julian Minguillon, Luis Ortiz, George Phillips, Davide Rossi, Guido
+  Vollbeding, Ge Weijers, and other members of the Independent JPEG Group.
+
+  IJG is not affiliated with the official ISO JPEG standards committee.
+
+  LEGAL ISSUES
+  ============
+
+  In plain English:
+
+     1. We dont promise that this software works. (But if you find any bugs, please
+         let us know!)
+
+     2. You can use this software for whatever you want. You dont have to pay us.
+
+   3. You may not pretend that you wrote this software. If you use it in a
+       program, you must acknowledge somewhere in your documentation that youve
+       used the IJG code.
+
+In legalese:
+
+The authors make NO WARRANTY or representation, either express or implied, with
+respect to this software, its quality, accuracy, merchantability, or fitness for
+a particular purpose. This software is provided AS IS, and you, its user,
+assume the entire risk as to its quality and accuracy.
+
+This software is copyright (C) 1991-1998, Thomas G. Lane. All Rights Reserved
+except as specified below.
+
+Permission is hereby granted to use, copy, modify, and distribute this software
+(or portions thereof) for any purpose, without fee, subject to these conditions:
+
+(1) If any part of the source code for this software is distributed, then this
+README file must be included, with this copyright and no-warranty notice
+unaltered; and any additions, deletions, or changes to the original files must be
+clearly indicated in accompanying documentation.
+
+(2) If only executable code is distributed, then the accompanying documentation
+must state that this software is based in part on the work of the Independent
+JPEG Group.
+
+(3) Permission for use of this software is granted only if the user accepts full
+responsibility for any undesirable consequences; the authors accept NO LIABILITY
+for damages of any kind.
+
+These conditions apply to any software derived from or based on the IJG code, not
+just to the unmodified library. If you use our work, you ought to acknowledge us.
+
+Permission is NOT granted for the use of any IJG authors name or company name in
+advertising or publicity relating to this software or products derived from it.
+This software may be referred to only as the Independent JPEG Groups software.
+
+We specifically permit and encourage the use of this software as the basis of
+commercial products, provided that all warranty or liability claims are assumed
+by the product vendor.
+
+ansi2knr.c is included in this distribution by permission of L. Peter Deutsch,
+sole proprietor of its copyright holder, Aladdin Enterprises of Menlo Park, CA.
+ansi2knr.c is NOT covered by the above copyright and conditions, but instead by
+the usual distribution terms of the Free Software Foundation; principally, that
+you must include source code if you redistribute it. (See the file ansi2knr.c for
+full details.) However, since ansi2knr.c is not needed as part of any program
+generated from the IJG code, this does not limit you more than the foregoing
+paragraphs do.
+
+The Unix configuration script configure was produced with GNU Autoconf. It is
+copyright by the Free Software Foundation but is freely distributable. The same
+holds for its supporting scripts (config.guess, config.sub, ltconfig, ltmain.sh).
+Another support script, install-sh, is copyright by M.I.T. but is also freely
+distributable.
+
+It appears that the arithmetic coding option of the JPEG spec is covered by
+patents owned by IBM, AT&T, and Mitsubishi. Hence arithmetic coding cannot
+legally be used without obtaining one or more licenses. For this reason, support
+for arithmetic coding has been removed from the free JPEG software. (Since
+arithmetic coding provides only a marginal gain over the unpatented Huffman mode,
+it is unlikely that very many implementations will support it.) So far as we are
+aware, there are no patent restrictions on the remaining code.
+
+The IJG distribution formerly included code to read and write GIF files. To avoid
+entanglement with the Unisys LZW patent, GIF reading support has been removed
+altogether, and the GIF writer has been simplified to produce uncompressed
+GIFs. This technique does not use the LZW algorithm; the resulting GIF files are
+larger than usual, but are readable by all standard GIF decoders.
+
+We are required to state that
+
+   The Graphics Interchange Format(c) is the Copyright property of CompuServe
+   Incorporated. GIF(sm) is a Service Mark property of CompuServe Incorporated.
+
+libpng-2.0
+
+PNG Reference Library License version 2
+
+---------------------------------------
+
+   * Copyright (c) 1995-2019 The PNG Reference Library Authors.
+
+   * Copyright (c) 2018-2019 Cosmin Truta.
+
+   * Copyright (c) 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson.
+
+   * Copyright (c) 1996-1997 Andreas Dilger.
+
+   * Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc.
+
+The software is supplied as is, without warranty of any kind, express or
+implied, including, without limitation, the warranties of merchantability,
+fitness for a particular purpose, title, and non-infringement. In no event shall
+the Copyright owners, or anyone distributing the software, be liable for any
+damages or other liability, whether in contract, tort or otherwise, arising from,
+out of, or in connection with the software, or the use or other dealings in the
+software, even if advised of the possibility of such damage.
+
+Permission is hereby granted to use, copy, modify, and distribute this software,
+or portions hereof, for any purpose, without fee, subject to the following
+restrictions:
+
+   1. The origin of this software must not be misrepresented; you must not claim
+       that you wrote the original software. If you use this software in a product,
+       an acknowledgment in the product documentation would be appreciated, but is
+       not required.
+
+   2. Altered source versions must be plainly marked as such, and must not be
+       misrepresented as being the original software.
+
+   3. This Copyright notice may not be removed or altered from any source or
+       altered source distribution.
+
+libvpx BSD-3-Clause License with Additional IP Rights Grant (Patents)
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+   * Redistributions of source code must retain the above copyright
+       notice, this list of conditions and the following disclaimer.
+
+   * Redistributions in binary form must reproduce the above copyright
+       notice, this list of conditions and the following disclaimer in
+       the documentation and/or other materials provided with the
+       distribution.
+
+   * Neither the name of Google, nor the WebM Project, nor the names
+       of its contributors may be used to endorse or promote products
+       derived from this software without specific prior written
+       permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+AS IS AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+
+  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+  Additional IP Rights Grant (Patents)
+
+  This implementation means the copyrightable works distributed by
+  Google as part of the WebM Project.
+
+  Google hereby grants to you a perpetual, worldwide, non-exclusive,
+  no-charge, royalty-free, irrevocable (except as stated in this section)
+  patent license to make, have made, use, offer to sell, sell, import,
+  transfer, and otherwise run, modify and propagate the contents of this
+  implementation of VP8, where such license applies only to those patent
+  claims, both currently owned by Google and acquired in the future,
+  licensable by Google that are necessarily infringed by this
+  implementation of VP8. This grant does not include claims that would be
+  infringed only as a consequence of further modification of this
+  implementation. If you or your agent or exclusive licensee institute or
+  order or agree to the institution of patent litigation against any
+  entity (including a cross-claim or counterclaim in a lawsuit) alleging
+  that this implementation of VP8 or any code incorporated within this
+  implementation of VP8 constitutes direct or contributory patent
+  infringement, or inducement of patent infringement, then any patent
+  rights granted to you under this License for this implementation of VP8
+  shall terminate as of the date such litigation is filed.
+
+ libwebm BSD-3-Clause License with Additional IP Rights Grant (Patents)
+
+  Redistribution and use in source and binary forms, with or without
+  modification, are permitted provided that the following conditions are
+  met:
+
+     * Redistributions of source code must retain the above copyright
+         notice, this list of conditions and the following disclaimer.
+
+     * Redistributions in binary form must reproduce the above copyright
+         notice, this list of conditions and the following disclaimer in
+         the documentation and/or other materials provided with the
+         distribution.
+
+     * Neither the name of Google nor the names of its contributors may
+         be used to endorse or promote products derived from this software
+         without specific prior written permission.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+  AS IS AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+  LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+  A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+  HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+  SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+  LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+  Additional IP Rights Grant (Patents)
+
+  This implementation means the copyrightable works distributed by
+  Google as part of the WebM Project.
+
+  Google hereby grants to you a perpetual, worldwide, non-exclusive,
+  no-charge, royalty-free, irrevocable (except as stated in this section)
+  patent license to make, have made, use, offer to sell, sell, import,
+  transfer, and otherwise run, modify and propagate the contents of this
+  implementation of VP8, where such license applies only to those patent
+  claims, both currently owned by Google and acquired in the future,
+
+  licensable by Google that are necessarily infringed by this
+  implementation of VP8. This grant does not include claims that would be
+  infringed only as a consequence of further modification of this
+  implementation. If you or your agent or exclusive licensee institute or
+  order or agree to the institution of patent litigation against any
+  entity (including a cross-claim or counterclaim in a lawsuit) alleging
+  that this implementation of VP8 or any code incorporated within this
+  implementation of VP8 constitutes direct or contributory patent
+  infringement, or inducement of patent infringement, then any patent
+  rights granted to you under this License for this implementation of VP8
+  shall terminate as of the date such litigation is filed.
+
+ License for Creating efficient triangle strips
+
+  All the features discussed in this article have been implemented in the companion
+  source code. You're free to include it in your own commercial or non-commercial
+  products, as long as you send me a mail for notification. Feedback is welcome as well.
+
+ MIT
+
+  The MIT License
+  ===============
+
+  Copyright (c) <year> <copyright holders>
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy of
+  this software and associated documentation files (the Software), to deal in the
+  Software without restriction, including without limitation the rights to use,
+  copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the
+  Software, and to permit persons to whom the Software is furnished to do so,
+  subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+  FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+  COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN
+  AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+  WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+ MIT, Box2D, v2.4.0
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy of
+  this software and associated documentation files (the Software), to deal in the
+  Software without restriction, including without limitation the rights to use,
+  copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the
+  Software, and to permit persons to whom the Software is furnished to do so,
+  subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+  FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+  COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN
+  AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+  WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE
+
+ MIT, brotli, 1.0.9
+
+  Source: https://github.com/google/brotli
+
+  Files: *
+
+  Copyright: 2009, 2010, 2013-2015 by the Brotli Authors
+  License: MIT
+
+  Files: debian/*
+  Copyright: 2015 Tomasz Buchert <tomasz@debian.org>
+  License: MIT
+
+  License: MIT
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the Software), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+   .
+   The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+   .
+   THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+   THE SOFTWARE
+
+ MIT, DirectXTex texture processing library, feb2020
+
+  The MIT License (MIT)
+
+  Copyright (c) 2011-2020 Microsoft Corp
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy of this
+  software and associated documentation files (the Software), to deal in the Software
+  without restriction, including without limitation the rights to use, copy, modify,
+  merge, publish, distribute, sublicense, and/or sell copies of the Software, and to
+  permit persons to whom the Software is furnished to do so, subject to the following
+  conditions:
+
+  The above copyright notice and this permission notice shall be included in all copies
+  or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+  INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+  PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+  HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+  CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE
+  OR THE USE OR OTHER DEALINGS IN THE SOFTWARE
+
+ MIT, meshoptimizer, v0.9
+
+  MIT License
+
+  Copyright (c) 2016-2018 Arseny Kapoulkine
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the Software), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE
+
+MIT, Microsoft/DirectX-Graphics-Samples, v1.5-dxr
+
+The MIT License (MIT)
+
+Copyright (c) 2015 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the Software), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE
+
+MIT, musl, 1.1.22
+
+License: MIT
+
+Permission is hereby granted, free of charge, to any person obtaining a
+ copy of this software and associated documentation files (the Software),
+ to deal in the Software without restriction, including without limitation
+ the rights to use, copy, modify, merge, publish, distribute, sublicense,
+ and/or sell copies of the Software, and to permit persons to whom the
+ Software is furnished to do so, subject to the following conditions:
+ .
+ The above copyright notice and this permission notice shall be included
+ in all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS
+ OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+ IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE
+
+MIT, rapidjson, version0.1
+
+Copyright (C) 2011 Milo Yip
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the Software), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE
+
+MIT, renderdoc, v0.26
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+> of this software and associated documentation files (the Software), to deal
+> in the Software without restriction, including without limitation the rights
+> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+> copies of the Software, and to permit persons to whom the Software is
+> furnished to do so, subject to the following conditions:
+>
+> The above copyright notice and this permission notice shall be included in
+> all copies or substantial portions of the Software.
+>
+> THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+> THE SOFTWARE
+
+MIT, simple-json, 0.25.0
+
+Copyright (c) 2011, The Outercurve Foundation
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+Software), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE
+
+MIT, UnitTest++, 1.4
+
+Copyright (c) 2006 Noel Llopis and Charles Nicholson
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+Software), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+
+  TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+  SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE
+
+ MIT, yoga-layout, 1.8.0
+
+  MIT License
+
+  Copyright (c) 2014-present, Facebook, Inc.
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the Software), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE
+
+ Public Domain
+
+  Public domain code is not subject to any license.
+
+ SGI-B-2.0
+
+  SGI FREE SOFTWARE LICENSE B (Version 2.0, Sept. 18, 2008)
+  =========================================================
+
+  Copyright (C) [dates of first publication] Silicon Graphics, Inc. All Rights
+  Reserved.
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy of
+  this software and associated documentation files (the Software), to deal in the
+  Software without restriction, including without limitation the rights to use,
+  copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the
+  Software, and to permit persons to whom the Software is furnished to do so,
+  subject to the following conditions:
+
+  The above copyright notice including the dates of first publication and either
+  this permission notice or a reference to http://oss.sgi.com/projects/FreeB/ shall
+  be included in all copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+  FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL SILICON GRAPHICS,
+  INC. BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+  CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+  SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+  Except as contained in this notice, the name of Silicon Graphics, Inc. shall not
+  be used in advertising or otherwise to promote the sale, use or other dealings in
+  this Software without prior written authorization from Silicon Graphics, Inc.
+
+ Tetgen Proprietary License
+
+  TetGen Version 1.4.x Copyright (c) WEIERSTRASS INSTITUTE FOR APPLIED ANALYSIS AND
+  STOCHASTICS
+  Licensed under negotiated license 2012.
+
+ XIPH License (BSD)
+
+  XIPH License
+  ============
+
+  Copyright (c) 2002, Xiph.Org Foundation
+
+  Redistribution and use in source and binary forms, with or without modification,
+  are permitted provided that the following conditions are met:
+
+  - Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+  - Redistributions in binary form must reproduce the above copyright notice, this
+  list of conditions and the following disclaimer in the documentation and/or other
+  materials provided with the distribution.
+
+  - Neither the name of the Xiph.Org Foundation nor the names of its contributors
+  may be used to endorse or promote products derived from this software without
+  specific prior written permission.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS ``AS IS AND
+  ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+  WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+  DISCLAIMED. IN NO EVENT SHALL THE REGENTS OR CONTRIBUTORS BE LIABLE FOR ANY
+  DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+  (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS
+  OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+  NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN
+  IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+ Zlib
+
+  The zlib/libpng License
+  =======================
+
+  Copyright (c) <year> <copyright holders>
+
+  This software is provided as-is, without any express or implied warranty. In no
+  event will the authors be held liable for any damages arising from the use of
+  this software.
+
+  Permission is granted to anyone to use this software for any purpose, including
+  commercial applications, and to alter it and redistribute it freely, subject to
+  the following restrictions:
+
+            1. The origin of this software must not be misrepresented; you must not
+            claim that you wrote the original software. If you use this software in a
+            product, an acknowledgment in the product documentation would be
+            appreciated but is not required.
+
+            2. Altered source versions must be plainly marked as such, and must not be
+            misrepresented as being the original software.
+
+            3. This notice may not be removed or altered from any source distribution.
+~~~~
