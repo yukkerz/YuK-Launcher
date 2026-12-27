@@ -5,7 +5,7 @@ Last changed: 27 December 2026
 YuK Launcher has no account and no server of its own. It has no ads and no tracking, and nothing about you is sent to its maker.
 
 ## What stays on your PC
-Your settings, play time, notes and the list of games you installed are saved in `%APPDATA%\YuK Launcher`. A key you enter for a locked game is saved there too, encrypted for your Windows account.
+Your settings, play time, notes and the list of games you installed are saved in `%APPDATA%\YuK Launcher`. The key you enter to open the launcher is saved there too, encrypted for your Windows account. It is checked on your PC and never sent anywhere.
 
 ## GitHub
 The launcher gets its list of games, its updates and the games from GitHub. Like any website, GitHub sees your IP address when it does. [GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement) covers that.
