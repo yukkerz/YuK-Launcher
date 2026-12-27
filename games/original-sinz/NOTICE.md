@@ -1,4 +1,4 @@
-# Original Sinz: license and credits
+# Hellstrung: license and credits
 
 Copyright (c) 2026 Yukkerz. All rights reserved.
 
