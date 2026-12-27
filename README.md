@@ -2,11 +2,7 @@
 
 One place to download, play and update Yukkerz's games. For Windows 10 and 11, free.
 
-**[Download YuK Launcher](https://github.com/yukkerz/YuK-Launcher/raw/main/YuK-Launcher.exe)**
-
-1. Put `YuK-Launcher.exe` where you want to keep it, then open it.
-2. Windows may show "Windows protected your PC", because the launcher has no paid signature. If you downloaded it from this page, click **More info**, then **Run anyway**.
-3. Pick a game and click **Download**. New versions of the games and of the launcher show up by themselves.
+**The download is being checked and will be back soon.** Please don't use an earlier copy.
 
 Games marked **Locked** need a key from Yukkerz.
 

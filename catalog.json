@@ -1,13 +1,4 @@
 {
  "format": 1,
- "games": [],
- "launcher": {
-  "version": "5.14",
-  "url": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/9cbf50942348632d90775aa53580dcf837b858e3/YuK-Launcher.exe",
-  "size": 5123584,
-  "sha256": "2e7d7bdfc4411bb7e12d0828a6e526660a53ca15c3cd9d95fe544d1a655cd8a8",
-  "notes": [
-   "First public version"
-  ]
- }
+ "games": []
 }
