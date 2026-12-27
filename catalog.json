@@ -1,118 +1,76 @@
-{
- "format": 1,
- "games": [
-  {
-   "id": "shred-happens",
-   "name": "Shred Happens",
-   "about": "The RAM shredding game, for you and a friend.",
-   "color": "#F2604F",
-   "order": 8,
-   "version": "1.0.201",
-   "date": "2026-12-27T14:42:44Z",
-   "exe": "Shred Happens.exe",
-   "size": 735923944,
-   "installed": 909341462,
-   "files": [
-    {
-     "url": "https://github.com/yukkerz/YuK-Launcher/releases/download/shred-happens-1.0.201-locked-20261227144153/shred-happens-1.0.201.yuk",
-     "size": 735923944,
-     "sha256": "e364ed42be1aa9887bd07c728876ea7d5c2d23d8f53d191c9596c40c266085ea"
-    }
-   ],
-   "notes": [
-    "Press E at a machine to drop off your RAM, on foot or from a vehicle. Nothing pours in by itself any more.",
-    "Metal comes out of the machines by itself again.",
-    "There is no limit on how much metal you can carry.",
-    "Ten new shredders take the place of the old joke machines, and the rooms have shredders of their own.",
-    "Two shredders you can drive: the Munch Mower and the RAM Harvester.",
-    "Vehicles are parked in the hall now. Press E to get on and off. Each player has their own, and nothing drives through a machine."
-   ],
-   "locked": true,
-   "page": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/shred-happens/page.yuk?v=20261227144153",
-   "poster": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/shred-happens/poster.jpg?v=1.0.201b",
-   "wide": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/shred-happens/wide.jpg?v=1.0.201b",
-   "icon": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/shred-happens/icon.png?v=1.0.201b",
-   "history": [
-    {
-     "version": "1.0.201",
-     "title": "Drop it off",
-     "date": "2026-12-26T12:00:00Z",
-     "notes": [
-      "Press E at a machine to drop off your RAM, on foot or from a vehicle. Nothing pours in by itself any more.",
-      "Metal comes out of the machines by itself again.",
-      "There is no limit on how much metal you can carry."
-     ]
-    },
-    {
-     "version": "1.0.195",
-     "title": "New shredders, day and night",
-     "date": "2026-12-25T12:00:00Z",
-     "notes": [
-      "Ten new shredders take the place of the old joke machines, and the rooms have shredders of their own.",
-      "Two shredders you can drive: the Munch Mower and the RAM Harvester.",
-      "Vehicles are parked in the hall now. Press E to get on and off. Each player has their own, and nothing drives through a machine.",
-      "Every tool keeps its own load when you switch.",
-      "Selling has its own room: metal goes on a scale, and a lever sells it.",
-      "Day and night, big drifting clouds, and ceiling lamps that work.",
-      "A break room with a sofa, TV, jukebox, snacks and an arcade game.",
-      "The vault opens when every other room is clean, and the Safe Cracker stands ready inside.",
-      "Discord can show your room, how clean it is, your sticks, your money and who you play with.",
-      "An Extra sharp picture setting.",
-      "Fixed: many machines moved the wrong way in the packed game.",
-      "Fixed: a friend's game goes back in when the next shift starts, and stays in."
-     ]
-    },
-    {
-     "version": "1.0.159",
-     "title": "Controllers",
-     "date": "2026-12-25T12:00:00Z",
-     "notes": [
-      "Controller support: walking, looking, tools, menus, button names, settings and vibration."
-     ]
-    },
-    {
-     "version": "1.0.155",
-     "title": "Setup file",
-     "date": "2026-12-25T12:00:00Z",
-     "notes": [
-      "The game comes with a setup file and has its own icon."
-     ]
-    },
-    {
-     "version": "1.0.154",
-     "title": "Whistle fix",
-     "date": "2026-12-25T12:00:00Z",
-     "notes": [
-      "Fixed: a whistle hits the drone you aim at, also for the second player."
-     ]
-    },
-    {
-     "version": "1.0.149",
-     "title": "The Shop and the glass tube",
-     "date": "2026-12-24T12:00:00Z",
-     "notes": [
-      "Two new rooms: The Shop, with a bench for everything there is to buy, and Sell & Destroy, with the big machines.",
-      "Eight ways to carry RAM, from small to large, with upgrades that bolt on to them.",
-      "Sold metal falls into a giant glass tube and piles up there.",
-      "RAM Tubes carry sticks to the machines from other rooms.",
-      "Eight new heavy machines.",
-      "Twelve tool keys.",
-      "Throwing RAM is gone.",
-      "Nobody gets stuck in the RAM at a wall any more."
-     ]
-    }
-   ]
-  }
- ],
- "unlock": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/unlock.json",
- "launcher": {
-  "version": "5.29",
-  "url": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/57a6e3106803e5a76dfa6b17af09d1de1ef08cc1/YuK-Launcher.zip",
-  "size": 4908737,
-  "sha256": "93d3fa5b1c4ccf49d72adf69018e635179421f45c7e27cab47a07c772b13b47d",
-  "archive": true,
-  "notes": [
-   "A key from Yukkerz opens the launcher and the games shared with you."
-  ]
- }
-}
+{"format":1,
+"games":[{"id":"shred-happens",
+"name":"Shred Happens",
+"about":"The RAM shredding game, for you and a friend.",
+"color":"#F2604F",
+"order":8,
+"version":"1.0.201",
+"date":"2026-12-27T14:42:44Z",
+"exe":"Shred Happens.exe",
+"size":735923944,
+"installed":909341462,
+"files":[{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/shred-happens-1.0.201-locked-20261227144153/shred-happens-1.0.201.yuk",
+"size":735923944,
+"sha256":"e364ed42be1aa9887bd07c728876ea7d5c2d23d8f53d191c9596c40c266085ea"}],
+"notes":["Press E at a machine to drop off your RAM, on foot or from a vehicle. Nothing pours in by itself any more.","Metal comes out of the machines by itself again.","There is no limit on how much metal you can carry.","Ten new shredders take the place of the old joke machines, and the rooms have shredders of their own.","Two shredders you can drive: the Munch Mower and the RAM Harvester.","Vehicles are parked in the hall now. Press E to get on and off. Each player has their own, and nothing drives through a machine."],
+"locked":true,
+"page":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/shred-happens/page.yuk?v=20261227144153",
+"poster":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/shred-happens/poster.jpg?v=1.0.201b",
+"wide":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/shred-happens/wide.jpg?v=1.0.201b",
+"icon":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/shred-happens/icon.png?v=1.0.201b",
+"history":[{"version":"1.0.201",
+"title":"Drop it off",
+"date":"2026-12-26T12:00:00Z",
+"notes":["Press E at a machine to drop off your RAM, on foot or from a vehicle. Nothing pours in by itself any more.","Metal comes out of the machines by itself again.","There is no limit on how much metal you can carry."]},{"version":"1.0.195",
+"title":"New shredders, day and night",
+"date":"2026-12-25T12:00:00Z",
+"notes":["Ten new shredders take the place of the old joke machines, and the rooms have shredders of their own.","Two shredders you can drive: the Munch Mower and the RAM Harvester.","Vehicles are parked in the hall now. Press E to get on and off. Each player has their own, and nothing drives through a machine.","Every tool keeps its own load when you switch.","Selling has its own room: metal goes on a scale, and a lever sells it.","Day and night, big drifting clouds, and ceiling lamps that work.","A break room with a sofa, TV, jukebox, snacks and an arcade game.","The vault opens when every other room is clean, and the Safe Cracker stands ready inside.","Discord can show your room, how clean it is, your sticks, your money and who you play with.","An Extra sharp picture setting.","Fixed: many machines moved the wrong way in the packed game.","Fixed: a friend's game goes back in when the next shift starts, and stays in."]},{"version":"1.0.159",
+"title":"Controllers",
+"date":"2026-12-25T12:00:00Z",
+"notes":["Controller support: walking, looking, tools, menus, button names, settings and vibration."]},{"version":"1.0.155",
+"title":"Setup file",
+"date":"2026-12-25T12:00:00Z",
+"notes":["The game comes with a setup file and has its own icon."]},{"version":"1.0.154",
+"title":"Whistle fix",
+"date":"2026-12-25T12:00:00Z",
+"notes":["Fixed: a whistle hits the drone you aim at, also for the second player."]},{"version":"1.0.149",
+"title":"The Shop and the glass tube",
+"date":"2026-12-24T12:00:00Z",
+"notes":["Two new rooms: The Shop, with a bench for everything there is to buy, and Sell & Destroy, with the big machines.","Eight ways to carry RAM, from small to large, with upgrades that bolt on to them.","Sold metal falls into a giant glass tube and piles up there.","RAM Tubes carry sticks to the machines from other rooms.","Eight new heavy machines.","Twelve tool keys.","Throwing RAM is gone.","Nobody gets stuck in the RAM at a wall any more."]}]},{"id":"original-sinz",
+"version":"0.4.0",
+"date":"2026-12-27T16:59:02Z",
+"exe":"Original Sinz.exe",
+"size":3269188008,
+"installed":3790771453,
+"files":[{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/original-sinz-0.4.0-locked-20261227165604/original-sinz-0.4.0.yuk.001",
+"size":1992294400,
+"sha256":"1846b5d27cce1fbb7be804804627ba5aec8423d9ce9bbc70d5346dd8fe629b78"},{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/original-sinz-0.4.0-locked-20261227165604/original-sinz-0.4.0.yuk.002",
+"size":1276893608,
+"sha256":"d2ddfe59ed991527e1585bb11960d6fb9d53470751e0f7bf779091332b4bf6d3"}],
+"name":"Original Sinz",
+"about":"Chris fights down through the circles of hell with a guitar.",
+"color":"#FF5252",
+"order":1,
+"notes":["Chris, the dead, the stone, the floors and the wood are all new, with much more detail and finer pixels.","\"Drifts Away\" plays on through the first circle, and a step or a strum no longer covers it.","Plug into an amp (E) and pick one of five new moves.","New moves: a jump on Space with a slam out of the air, a slide on the knees, a cut while you slide, and a big smash when you hold the swing.","Bodies you knock away crash into other monsters and walls. Parry a big monster, then tear it apart to get health back.","White flash: parry. Red flash: get away."],
+"locked":true,
+"page":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/original-sinz/page.yuk?v=20261227165604",
+"poster":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/original-sinz/poster.jpg?v=0.4.0b",
+"wide":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/original-sinz/wide.jpg?v=0.4.0b",
+"icon":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/original-sinz/icon.png?v=0.4.0b",
+"history":[{"version":"0.4.0",
+"title":"",
+"date":"2026-12-27T12:00:00Z",
+"notes":["Chris, the dead, the stone, the floors and the wood are all new, with much more detail and finer pixels.","\"Drifts Away\" plays on through the first circle, and a step or a strum no longer covers it.","Plug into an amp (E) and pick one of five new moves.","New moves: a jump on Space with a slam out of the air, a slide on the knees, a cut while you slide, and a big smash when you hold the swing.","Bodies you knock away crash into other monsters and walls. Parry a big monster, then tear it apart to get health back.","White flash: parry. Red flash: get away.","New monsters: ghosts that only sound or good timing can hurt, and the swollen dead that burst.","Monsters claw out of the floor, drop from above, get up again, break out of cover and leap out of the water. Some crawl on without legs.","Far more of the world breaks: arches, pillars, rocks, graves, boats and low walls. It stays broken.","Your health is on a guitar now, with new icons.","Left click swings, right click slams, Shift slides, the number pad changes guitars. In the settings, A applies a change.","Steam Controller support.","Better falling sound."]},{"version":"0.3.0",
+"title":"",
+"date":"2026-12-27T12:00:00Z",
+"notes":["New fire: every flame is simulated live, on the torches, the amps, the walls of fire at each fight and the ring of the power slam.","A new menu: six guitar strings, and the string under the word you pick burns.","New settings, pause, fight and boss screens in the same style, with new pixel letters.","A new loading screen: Chris falls past the nine circles of Hell while the game loads and finds the best video settings for your computer.","After the boss you fall on to the next circle. Circle 2, Lust, is not built yet, so the game tells you so and Limbo starts fresh."]},{"version":"0.2.0",
+"title":"",
+"date":"2026-12-27T12:00:00Z",
+"notes":["Original Sinz is now a hack and slash seen from above, in its own pixel look.","Circle 1, Limbo, is one large round level with 22 fights. Expect about 20 to 30 minutes.","Six kinds of the dead, and The Conductor of Silence waits in the middle. He talks.","After the boss the floor breaks, and everything falls with you.","Blood, bodies and your guitar tombstones stay where they are, also after you quit.","Two guitars: First Sin from the start, and The Widow in a case you smash open.","A new main menu: the logo bleeds on Chris while he plays \"Drifts Away\".","The game finds the best video settings for your computer while it loads.","Controllers work everywhere, with rumble.","Credits are in the menu and in NOTICE.md.","Circle 2, Lust, is not built yet. After you fall out of Limbo, the game tells you so and Limbo starts fresh."]}]}],
+"unlock":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/unlock.json",
+"launcher":{"version":"5.29",
+"url":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/57a6e3106803e5a76dfa6b17af09d1de1ef08cc1/YuK-Launcher.zip",
+"size":4908737,
+"sha256":"93d3fa5b1c4ccf49d72adf69018e635179421f45c7e27cab47a07c772b13b47d",
+"archive":true,
+"notes":["A key from Yukkerz opens the launcher and the games shared with you."]}}
