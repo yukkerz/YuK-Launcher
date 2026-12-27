@@ -49,6 +49,7 @@ Each stays under the license of its owner.
 - DirectStorage 1.3.0: Copyright Microsoft Corporation. Microsoft Software License Terms, text below. It includes GDeflate, copyright 2020-2022 NVIDIA Corporation & affiliates, Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
 - Visual C++ runtime: Copyright Microsoft Corporation
 - Mono, the runtime for the game's code, in the version made by Unity: MIT License, https://github.com/Unity-Technologies/mono
+- The glass of the walls is drawn with a changed copy of the Lit shader of Unity's High Definition Render Pipeline: Copyright Unity Technologies, Unity Companion License, https://unity.com/legal/licenses/unity-companion-license
 - Math functions of the musl C library, which Unity's Burst compiler can put into the game's own code (`lib_burst_generated.dll`): Copyright 2005-2019 Rich Felker and others, MIT License, text at the end
 - RadeonRays, Bullet Physics SDK and a Sobol sampler, inside Unity's render pipeline: license texts at the end
 
