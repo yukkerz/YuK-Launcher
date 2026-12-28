@@ -8,12 +8,16 @@ This game is provided "as is", without warranty of any kind. Use it at your own 
 
 ## Made for this game
 
-All models, machines, cards and squishies were made for this game. All sounds are made by its own code.
+All models, machines, cards and squishies were made for this game. All sound effects are made by its own code.
 
 ## Made by others
 
 - Font Dela Gothic One: Copyright 2020 The Dela Gothic Project Authors (https://github.com/syakuzen/DelaGothic). SIL Open Font License 1.1, text below.
 - Font Rubik: Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik). SIL Open Font License 1.1, text below.
+
+## Music
+
+Ten songs by HoliznaCC0 (https://freemusicarchive.org/music/holiznacc0), given to everyone under CC0 1.0 Universal, public domain (https://creativecommons.org/publicdomain/zero/1.0/): Clouds, Night Driving, Autumn, Puppy Love, "Poor, But Happy", Letting Go Of The Past, New Shoes, Dream Pop, Blue Skies, "Happy, but a little off". Files from the artist's collections on OpenGameArt: https://opengameart.org/content/happy-lo-fi-lofi-collection, https://opengameart.org/content/chill-beats-collection and https://opengameart.org/content/relaxing-instrumentals-collection. They stay free for everyone to use, also apart from this game.
 
 ## Engine
 
