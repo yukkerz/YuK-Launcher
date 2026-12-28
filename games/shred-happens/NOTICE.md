@@ -10,6 +10,10 @@ This game is provided "as is", without warranty of any kind. Use it at your own 
 
 All models, textures, sounds and music were made for this game.
 
+## Special thanks
+
+JASON! and Sean
+
 ## Made by others
 
 - Roboto and Droid Sans, which come with Unreal Engine: Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
