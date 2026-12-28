@@ -10,6 +10,10 @@ This game is provided "as is", without warranty of any kind. Use it at your own 
 
 All models, textures and labels were made for this game. All sounds are made by its own code.
 
+## Special thanks
+
+JASON!
+
 ## Made by others
 
 - Font Barlow and Barlow Condensed: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow). SIL Open Font License 1.1, text below.
