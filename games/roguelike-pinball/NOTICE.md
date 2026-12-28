@@ -8,6 +8,13 @@ This game is provided "as is", without warranty of any kind. Use it at your own 
 
 ## Made by others
 
+- Music, each piece turned down to the same loudness and faded into its own beginning:
+  - "Soaring" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+  - "Perspectives" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+  - "Moonlight Beach" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+  - "Odyssey" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+  - "Soporific" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+  - "Beauty Flow" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
 - Sounds under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), all three changed for this game:
   - "GAMEMisc-Blue Snowball Microphone, CU_Desktop Pinball, Plunger Pulls" by designerschoice (Nicholas Judy), https://freesound.org/people/designerschoice/sounds/808133/
   - "Pinball Launch" by SoapBoxRocket, https://freesound.org/people/SoapBoxRocket/sounds/798191/
@@ -16,6 +23,8 @@ This game is provided "as is", without warranty of any kind. Use it at your own 
 - Font Barlow and Barlow Condensed: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow). SIL Open Font License 1.1, text below.
 
 ## Every sound and song from outside this game
+
+The six pieces of music above are by Kevin MacLeod, from https://incompetech.com, downloaded on 2026-12-28.
 
 These three need a credit in the game (Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/). All three were altered.
 
