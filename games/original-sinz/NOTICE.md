@@ -20,9 +20,13 @@ This game is provided "as is", without warranty of any kind. Use it at your own 
 
 ## Sounds and music
 
-- Song "Drifts Away": by the band Original Sinz, from the album "Chords For Cures Volume 1 (2004-2009 Years)", https://chordsforcures.bandcamp.com/track/drifts-away. It plays in the menu and in the first circle, used with the owner's OK
+- "Burn The World Waltz" by Kevin MacLeod featuring Alexander Nakarada (https://incompetech.com), Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. Main menu
+- "Waltz Primordial" by Kevin MacLeod featuring Alexander Nakarada (https://incompetech.com), Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. Limbo
+- "Feral Angel Waltz" by Kevin MacLeod featuring Alexander Nakarada (https://incompetech.com), Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. Limbo
+- "Metalmania" by Kevin MacLeod (https://incompetech.com), Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. The Conductor of Silence
+- Changes made to these tracks: volume evened out, silence at the ends trimmed, the two of Limbo joined into one longer loop
 - Boss voices: generated for this game with Kokoro v1.0 by hexgrad (https://github.com/hexgrad/kokoro) through kokoro-onnx by thewh1teagle (https://github.com/thewh1teagle/kokoro-onnx), then altered. Kokoro is under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0), kokoro-onnx under the MIT License. Neither program is part of the game.
-- Every other sound, the guitar sounds too, and all level music: made for the game by its own code
+- Every other sound, the guitar sounds too: made for the game by its own code
 
 ## Engine
 
