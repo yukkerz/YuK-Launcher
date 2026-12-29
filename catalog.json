@@ -1067,5 +1067,14 @@
    "Ask to join a friend's game, in games that support it.",
    "Text fields are bigger and easier to read."
   ]
+ },
+ "mac": {
+  "version": "5.37",
+  "url": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/4262c7720441374a98c579033ad234110e2ac150/YuK-Launcher-mac.zip",
+  "size": 27567539,
+  "sha256": "6db321d145d8e48def4fa1c47d177d98c07e3308e7f067b2e4d71b97511ed445",
+  "notes": [
+   "The first launcher for Mac, with friends list and chat."
+  ]
  }
 }
