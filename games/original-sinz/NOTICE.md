@@ -8,7 +8,7 @@ This game is provided "as is", without warranty of any kind. Use it at your own 
 
 ## Special thanks
 
-JASON!
+Chris, Colton, Lauren, JASON!
 
 ## Made by others
 
