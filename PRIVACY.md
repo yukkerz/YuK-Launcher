@@ -7,6 +7,8 @@ YuK Launcher has no ads and no tracking. The friends list is optional. If you do
 ## What stays on your PC
 Your settings, play time, notes and the list of games you installed are saved in `%APPDATA%\YuK Launcher`. The key you enter to open the launcher is saved there too, encrypted for your Windows account. The key itself is never sent anywhere.
 
+On a Mac, the launcher keeps the same things in `Library/Application Support/YuK Launcher` in your home folder, the key in a file only your user account may read, not encrypted. To delete them, delete that folder. The Mac version never used Discord.
+
 ## GitHub
 The launcher gets its list of games, its updates and the games from GitHub. Like any website, GitHub sees your IP address when it does. [GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement) covers that.
 
