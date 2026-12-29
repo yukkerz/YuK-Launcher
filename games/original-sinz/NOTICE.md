@@ -6,10 +6,17 @@ You may download and use this game for free. You may not sell it, or reuse its c
 
 This game is provided "as is", without warranty of any kind. Use it at your own risk.
 
+## Special thanks
+
+JASON!
+
 ## Made by others
 
 - Textures and scanned objects: Poly Haven, CC0, https://polyhaven.com/license
 - Stones, floors, ground, bark, wood, books and paper of the five areas of Limbo: textures from Poly Haven (https://polyhaven.com) and ambientCG (https://ambientcg.com), CC0, repainted for this game. The Poly Haven ones are by Amal Kumar, Charlotte Baglioni, Dario Barresi, Dimitrios Savva, Guillaume Monsergent, Rico Cilliers, Rob Tuytel, Sơn Nguyễn and eye-candy.xyz
+- Marble, tiles, plaster, cloth and wood of the second circle, Lust: textures from Poly Haven and ambientCG, CC0, repainted for this game. The Poly Haven ones are by Amal Kumar, colormass, Jenelle van Heerden, Rico Cilliers and Rob Tuytel
+- Mud, planks, leather, linen, tiles, iron and rust of the third circle, Gluttony: textures from Poly Haven, CC0, repainted for this game, by Amal Kumar, colormass, Dimitrios Savva, Jenelle van Heerden, Matterfield, Rico Cilliers and Rob Tuytel
+- Stone, marble, vault iron, gold and leather of the fourth circle, Greed: textures from Poly Haven, CC0, repainted for this game, by Amal Kumar, Dario Barresi, Dimitrios Savva, Rico Cilliers and Rob Tuytel, and from ambientCG (https://ambientcg.com), CC0. The coins were made for this game
 - Base bodies: Human Base Meshes by Blender Studio, CC0, and MakeHuman community core assets, CC0
 - Some movements: "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217."
 - Font Barlow and Barlow Condensed: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow). SIL Open Font License 1.1, text below.
@@ -24,7 +31,17 @@ This game is provided "as is", without warranty of any kind. Use it at your own 
 - "Waltz Primordial" by Kevin MacLeod featuring Alexander Nakarada (https://incompetech.com), Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. Limbo
 - "Feral Angel Waltz" by Kevin MacLeod featuring Alexander Nakarada (https://incompetech.com), Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. Limbo
 - "Metalmania" by Kevin MacLeod (https://incompetech.com), Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. The Conductor of Silence
-- Changes made to these tracks: volume evened out, silence at the ends trimmed, the two of Limbo joined into one longer loop
+- "Ironbound" by Zander Noriega (https://opengameart.org/content/ironbound), Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/. Lust
+- "Stonemason" by Zander Noriega (https://opengameart.org/content/stonemason), Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/. Lust
+- "Heavy Boss Battle 2" by MintoDog (https://opengameart.org/content/heavy-boss-battle-2), CC0. The Storm Bride
+- "Dragged Through Hellfire (Abomination)" by Zander Noriega (https://opengameart.org/content/dragged-through-hellfire-abomination), Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. The opening
+- "The Reach Of Hunger" by Zander Noriega (https://opengameart.org/content/the-reach-of-hunger), Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/. Gluttony
+- "Dirt" by GTDStudio (https://opengameart.org/content/dirt-1), OGA-BY 3.0, https://opengameart.org/content/oga-by-30-faq. Gluttony
+- "Bestial Paragon Interface" by Zander Noriega (https://opengameart.org/content/bestial-paragon-interface), Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/. Cerberus
+- "Take the Lead" and "Gearhead" by Kevin MacLeod (https://incompetech.com), Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. Greed
+- "Monolith" by Tri-Tachyon (https://opengameart.org/content/heavy-metal-riffs-monolith), Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. Plutus
+- Changes made to these tracks: volume evened out, silence at the ends trimmed, some joined into longer loops, one cut and rearranged for the opening, the songs of Limbo split into drums, bass and guitar
+- The songs were split with Spleeter by Deezer (MIT license), https://github.com/deezer/spleeter
 - Boss voices: generated for this game with Kokoro v1.0 by hexgrad (https://github.com/hexgrad/kokoro) through kokoro-onnx by thewh1teagle (https://github.com/thewh1teagle/kokoro-onnx), then altered. Kokoro is under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0), kokoro-onnx under the MIT License. Neither program is part of the game.
 - Every other sound, the guitar sounds too: made for the game by its own code
 
@@ -34,6 +51,7 @@ Made with Unity. Unity and its logos are trademarks or registered trademarks of 
 
 Programs of others that lie beside the game:
 
+- Online play uses Epic Online Services by Epic Games, Inc. (`EOSSDK-Win64-Shipping.dll`): Copyright Epic Games, Inc. All rights reserved.
 - AMD FidelityFX Super Resolution (`amd_fidelityfx_loader_dx12.dll`, `amd_fidelityfx_upscaler_dx12.dll`): Copyright (C) Advanced Micro Devices, Inc. License text below.
 - NVIDIA DLSS (`nvngx_dlss.dll`, `NVUnityPlugin.dll`): Copyright NVIDIA Corporation, under NVIDIA's own license.
 - Microsoft DirectX 12 Agility SDK (`D3D12Core.dll`): Copyright Microsoft Corporation. Microsoft Software License Terms, https://www.nuget.org/packages/Microsoft.Direct3D.D3D12/1.619.5/License
