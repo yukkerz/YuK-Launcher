@@ -6,6 +6,10 @@ You may download and use this game for free. You may not sell it, or reuse its c
 
 This game is provided "as is", without warranty of any kind. Use it at your own risk.
 
+## Special thanks
+
+JASON!
+
 ## Made for this game
 
 All dreams, shapes, pictures, handwriting, texts, music and sounds were made for this game. The form of a dated dream diary in which each dream is drawn by a different hand was inspired by Hiroko Nishikawa's published dream diary. No text, picture, place or figure from it is used. This game is not affiliated with Hiroko Nishikawa or the diary's publishers.
