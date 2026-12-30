@@ -427,8 +427,8 @@
 "sha256":"71ca5292bb9d9397305e45c7f32557d95fd10bbbac87e9fb3cacf1948c04536b",
 "archive":true,
 "notes":["A whole new look: black and green, with a menu on the left.","Every game has its own page with its updates and pictures.","Chats open in their own windows, and you can invite friends into your game."]},
-"mac":{"version":"5.37",
-"url":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/4262c7720441374a98c579033ad234110e2ac150/YuK-Launcher-mac.zip",
-"size":27567539,
-"sha256":"6db321d145d8e48def4fa1c47d177d98c07e3308e7f067b2e4d71b97511ed445",
-"notes":["The first launcher for Mac, with friends list and chat."]}}
+"mac":{"version":"5.41",
+"url":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/738e54b77acc033d8c04e7abfd881168d1e30f4c/YuK-Launcher-mac.zip",
+"size":26680850,
+"sha256":"8ebc97904061b63fefb30094996001de3bfb17ecb2a97deda19b04b7209feba1",
+"notes":["A whole new look, chats in their own windows, and game invites."]}}
