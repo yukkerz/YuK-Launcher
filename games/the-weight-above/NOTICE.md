@@ -11,7 +11,16 @@ This game is provided "as is", without warranty of any kind. Use it at your own 
 - Photo-scanned surfaces, sky and photographs: Poly Haven, CC0, https://polyhaven.com/license
 - Additional sounds: Joseph SARDIN - BigSoundBank.com, CC0
 - Ocean recordings: NOAA PMEL Acoustics Program, https://www.pmel.noaa.gov/acoustics/
+- "Singing iceberg" recording: Christian Müller, Vera Schlindwein, Alfons Eckstaller, Heinrich Miller (2005), CC BY 3.0, https://creativecommons.org/licenses/by/3.0/, from https://commons.wikimedia.org/wiki/File:Singing_iceberg.oga. It was slowed down, filtered and mixed with other sounds
+- Seal and whale recordings: NOAA Fisheries and the National Park Service, Glacier Bay
+- Growling fish: Radford, Ghazali, Montgomery, Jeffs, CC0, https://doi.org/10.5061/dryad.m24n2
+- Killer whales: Rice, Myers, Olsen, Pilkington and others, CC0, https://doi.org/10.6076/D1VS3R
 - Spoken voices: made with Piper voices (norman, john, kristin, bryce, ljspeech) trained on public domain recordings, https://huggingface.co/rhasspy/piper-voices. Bryce Beattie made these voices, https://brycebeattie.com/files/tts/. License of the recordings of all five: public domain (LibriVox, the LJ Speech Dataset, and his own voice for bryce)
+- Seven of the voices on the recorders: made with the Piper voice en_GB-vctk-medium, trained on the CSTR VCTK Corpus (version 0.92) by Junichi Yamagishi, Christophe Veaux and Kirsten MacDonald, University of Edinburgh, The Centre for Speech Technology Research (CSTR), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, from https://datashare.ed.ac.uk/handle/10283/3443. The spoken lines were filtered and mixed with other sounds
+- One more voice on the recorders: made with the Piper voice en_GB-cori-high by Bryce Beattie, trained on public domain recordings (LibriVox)
+- Laughs, sighs and breaths: EmoGator, vocal bursts, by Fred W. Buhl, Apache License 2.0, https://github.com/fredbuhl/EmoGator. The clips were trimmed and filtered
+- A man's cough: "Man coughing" by stilgar, public domain, from https://commons.wikimedia.org/wiki/File:Man_coughing.ogg. It was trimmed and filtered
+- The body under the diving suit's cloth: Anny, Copyright (c) 2025 NAVER Corp., Apache License 2.0, https://github.com/naver/anny, built on shapes from MakeHuman, CC0, http://www.makehumancommunity.org. It was posed and covered by the suit
 - Roboto and Droid Sans, which come with Unreal Engine: Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
 - Font Barlow and Barlow Condensed: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow). SIL Open Font License 1.1, text below.
 
@@ -91,6 +100,9 @@ Licence: Creative Commons CC0 1.0 (public domain), https://bigsoundbank.com/lice
 - 1714: Wind from inside #1, https://bigsoundbank.com/-s1714.html
 - 0708: Little electric winch, https://bigsoundbank.com/-s0708.html
 - 1048: Gas fog horn #1, https://bigsoundbank.com/-s1048.html
+- 1267: Wooden drawer #1, https://bigsoundbank.com/-s1267.html
+- 0411: Spoon in a mug empty, https://bigsoundbank.com/-s0411.html
+- 3236: Pencil, signature #1, https://bigsoundbank.com/-s3236.html
 
 ### NOAA PMEL Acoustics Program
 
@@ -101,6 +113,17 @@ Public information of the United States government, may be distributed freely. A
 - https://www.pmel.noaa.gov/acoustics/whales/sounds/whalewav/nepblue24s10x.wav
 - https://www.pmel.noaa.gov/acoustics/multimedia/NETS_bluWhale.wav
 - https://www.pmel.noaa.gov/acoustics/multimedia/HB-ship-AMSNP.wav
+- Icequakes and icebergs ("Bloop", an iceberg scraping the seabed, an iceberg breaking), https://www.pmel.noaa.gov/acoustics/sounds_cryogenic.html
+
+### The voice of The Throat
+
+All of these were slowed down or sped up, filtered and mixed together for the game.
+
+- "Singing iceberg", Weddell Sea: Christian Müller, Vera Schlindwein, Alfons Eckstaller, Heinrich Miller (2005), doi:10.1594/PANGAEA.339110, licence Creative Commons CC BY 3.0, https://creativecommons.org/licenses/by/3.0/, https://commons.wikimedia.org/wiki/File:Singing_iceberg.oga
+- Harbor seal and right whale: NOAA Fisheries, work of the United States government, https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals
+- Harbor seal under water: National Park Service, Glacier Bay, work of the United States government, https://www.nps.gov/glba/learn/nature/soundclips.htm
+- Bluefin gurnard, a fish that growls: Radford, Ghazali, Montgomery, Jeffs, licence CC0 1.0, https://doi.org/10.5061/dryad.m24n2
+- Killer whales: Rice, Myers, Olsen, Pilkington and others, licence CC0 1.0, https://doi.org/10.6076/D1VS3R
 
 Every other sound was made for the game by its own code.
 
