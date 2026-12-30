@@ -20,6 +20,8 @@ Made with Unity. Unity and its logos are trademarks or registered trademarks of 
 
 Online play uses Epic Online Services by Epic Games, Inc.
 
+The game can show what you are dreaming in the Discord app, if you have it. Discord is a trademark of Discord Inc., which has no part in this game. No code from Discord is included.
+
 ## Parts that come with the engine
 
 Each stays under the license of its owner.
