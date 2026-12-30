@@ -8,7 +8,7 @@ This app is provided "as is", without warranty of any kind. Use it at your own r
 
 ## Made for this app
 
-The program was written for this launcher. Posters and icons come from the games themselves. The YUK planet logo was drawn for this launcher.
+The program was written for this launcher. Posters and icons come from the games themselves. The green Y and the UKKERZ lettering were drawn for this launcher.
 
 ## Made by others
 
