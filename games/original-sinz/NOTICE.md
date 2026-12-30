@@ -17,6 +17,7 @@ Chris, Colton, Lauren, JASON!
 - Marble, tiles, plaster, cloth and wood of the second circle, Lust: textures from Poly Haven and ambientCG, CC0, repainted for this game. The Poly Haven ones are by Amal Kumar, colormass, Jenelle van Heerden, Rico Cilliers and Rob Tuytel
 - Mud, planks, leather, linen, tiles, iron and rust of the third circle, Gluttony: textures from Poly Haven, CC0, repainted for this game, by Amal Kumar, colormass, Dimitrios Savva, Jenelle van Heerden, Matterfield, Rico Cilliers and Rob Tuytel
 - Stone, marble, vault iron, gold and leather of the fourth circle, Greed: textures from Poly Haven, CC0, repainted for this game, by Amal Kumar, Dario Barresi, Dimitrios Savva, Rico Cilliers and Rob Tuytel, and from ambientCG (https://ambientcg.com), CC0. The coins were made for this game
+- Mud, shingle, rotten planks, hot iron, black stone and rope of the fifth circle, Wrath: textures from Poly Haven, CC0, repainted for this game, by Amal Kumar, Dimitrios Savva, Rico Cilliers, Rob Tuytel and eye-candy.xyz, and from ambientCG (https://ambientcg.com), CC0
 - Base bodies: Human Base Meshes by Blender Studio, CC0, and MakeHuman community core assets, CC0
 - Some movements: "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217."
 - Font Barlow and Barlow Condensed: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow). SIL Open Font License 1.1, text below.
@@ -40,9 +41,13 @@ Chris, Colton, Lauren, JASON!
 - "Bestial Paragon Interface" by Zander Noriega (https://opengameart.org/content/bestial-paragon-interface), Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/. Cerberus
 - "Take the Lead" and "Gearhead" by Kevin MacLeod (https://incompetech.com), Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. Greed
 - "Monolith" by Tri-Tachyon (https://opengameart.org/content/heavy-metal-riffs-monolith), Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. Plutus
+- "The Wreck" by Zander Noriega (https://opengameart.org/content/the-wreck), Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/. Wrath
+- "The Recon Mission" by Zander Noriega (https://opengameart.org/content/the-recon-mission), Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/. Wrath
+- "Fight Them Until We Can't" by Zander Noriega (https://opengameart.org/content/fight-them-until-we-cant), Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/. The Three Furies
 - Changes made to these tracks: volume evened out, silence at the ends trimmed, some joined into longer loops, one cut and rearranged for the opening, the songs of Limbo split into drums, bass and guitar
 - The songs were split with Spleeter by Deezer (MIT license), https://github.com/deezer/spleeter
 - Boss voices: generated for this game with Kokoro v1.0 by hexgrad (https://github.com/hexgrad/kokoro) through kokoro-onnx by thewh1teagle (https://github.com/thewh1teagle/kokoro-onnx), then altered. Kokoro is under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0), kokoro-onnx under the MIT License. Neither program is part of the game.
+- Hog and pig sounds, made from recordings on Freesound, all Creative Commons Zero (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/): "Angry Pig Oinking" by Jofae (https://freesound.org/people/Jofae/sounds/352698/), "Pig Squealing" by TheAcidRomance (https://freesound.org/people/TheAcidRomance/sounds/260640/), "Pig - Snort 5", "Pig - Snort 8" and "Pig - Snort 9" by JarredGibb (https://freesound.org/people/JarredGibb/sounds/233162/, https://freesound.org/people/JarredGibb/sounds/233159/, https://freesound.org/people/JarredGibb/sounds/233158/), "A pig grunting, grumbling and falling asleep" by felix.blume (https://freesound.org/people/felix.blume/sounds/158746/). Cut, cleaned, pitched down, layered with a lower copy of themselves, with a little echo
 - Every other sound, the guitar sounds too: made for the game by its own code
 
 ## Engine
