@@ -143,6 +143,10 @@ Poly Haven, licence Creative Commons CC0 1.0 (public domain), https://polyhaven.
 - fransmanshoek_house (a photograph in the cabin), https://polyhaven.com/a/fransmanshoek_house
 - small_harbor_01 (a photograph in the cabin), https://polyhaven.com/a/small_harbor_01
 
+## Faces
+
+- The faces of the one on the seat and of the three in the photograph on the cabin wall: made with MetaHuman Creator, Epic Games, Inc., under the Unreal Engine license, https://www.metahuman.com/license. Changed for this game: hair and eyebrows are our own.
+
 ## Engine
 
 The Weight Above uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
