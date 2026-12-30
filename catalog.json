@@ -1,1080 +1,369 @@
-{
- "format": 1,
- "games": [
-  {
-   "id": "shred-happens",
-   "name": "Shred Happens",
-   "about": "The RAM shredding game, for you and a friend.",
-   "color": "#F2604F",
-   "order": 8,
-   "version": "1.0.284",
-   "date": "2026-12-29T17:23:25Z",
-   "exe": "Shred Happens.exe",
-   "size": 770851688,
-   "installed": 935136533,
-   "files": [
-    {
-     "url": "https://github.com/yukkerz/YuK-Launcher/releases/download/shred-happens-1.0.284-locked-20261229172135/shred-happens-1.0.284.yuk",
-     "size": 770851688,
-     "sha256": "d6954d146a60304f49347acd547a72ad2b4e9e08a2ae7e745adb5a8e4616b5ec"
-    }
-   ],
-   "notes": [
-    "Friends can ask in the YuK Launcher to join your game. \"Ann wants to join\" shows up small at the right edge, and the game goes on.",
-    "Say yes with Y or no with N, hold D-pad up or down on a controller, or click it while the menu is open.",
-    "After your yes, your friend goes straight into your game without typing a code.",
-    "If you are playing and a friend lets you in, the game asks before it leaves your own.",
-    "It works when the game is started from the YuK Launcher and you host a game. Codes still work as before.",
-    "Altman's vault has its missing pieces of wall now, on both sides of the round door. You could see the meadow there."
-   ],
-   "locked": true,
-   "page": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/shred-happens/page.yuk?v=20261229172135",
-   "poster": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/shred-happens/poster.jpg?v=1.0.284b",
-   "wide": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/shred-happens/wide.jpg?v=1.0.284b",
-   "icon": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/shred-happens/icon.png?v=1.0.284b",
-   "history": [
-    {
-     "version": "1.0.284",
-     "title": "Ask to join",
-     "date": "2026-12-29T12:00:00Z",
-     "notes": [
-      "Friends can ask in the YuK Launcher to join your game. \"Ann wants to join\" shows up small at the right edge, and the game goes on.",
-      "Say yes with Y or no with N, hold D-pad up or down on a controller, or click it while the menu is open.",
-      "After your yes, your friend goes straight into your game without typing a code.",
-      "If you are playing and a friend lets you in, the game asks before it leaves your own.",
-      "It works when the game is started from the YuK Launcher and you host a game. Codes still work as before."
-     ]
-    },
-    {
-     "version": "1.0.283",
-     "title": "The vault is closed",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "Altman's vault has its missing pieces of wall now, on both sides of the round door. You could see the meadow there.",
-      "The loudspeaker in the vault stands on one whole pole, in the corner beside the door."
-     ]
-    },
-    {
-     "version": "1.0.282",
-     "title": "Right for one to four players",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "Machines, robot helpers and loads adjust to the number of players, in both levels. Alone you get the most help in Server Hall, and four friends get the most in the GPU Factory.",
-      "It follows at once when a friend joins or leaves. A line on the screen says what changed, and nobody loses what they carry.",
-      "A level takes about as long for one player as for four, a bit over an hour if you know your way around.",
-      "A tow train that turns around close to a wall drives straight out again. It used to get held there.",
-      "The game has a new icon with both bosses."
-     ]
-    },
-    {
-     "version": "1.0.276",
-     "title": "Two million graphics cards",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "The GPU Factory holds twenty times as many graphics cards: 2,000,000 instead of 100,000. Every room is buried in them.",
-      "Cards have the size of real ones now, so you wade through heaps of them.",
-      "Everything you carry with holds more, up to 10,000 cards in the Big Bucket, and every machine and belt is faster, up to 800 cards a second.",
-      "The hot cards from the robot arms and the test room are giants, and each counts for 15.",
-      "A box from a shelf holds 60 cards, a rock in the mine 300, and Sir Render's cards count for 75 each.",
-      "Robot arms leave half of a belt free, so you can always put your own load on it.",
-      "No heap in Level 2 is too steep to walk or drive out of any more.",
-      "JASON! and Sean are in the credits now.",
-      "Prices and upgrades of Level 2 grew along. A saved game of Level 2 keeps its money, tools and the share you already cleared."
-     ]
-    },
-    {
-     "version": "1.0.268",
-     "title": "Last polish in Level 1",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "After the showdown the results stand on the right, so you can see Ram Altman walk away.",
-      "Bulldozy's blade sits lower, so you see more of the way.",
-      "The loudspeaker in the break room no longer hangs in front of a sign.",
-      "The clear pipe of Double Trouble stands beside its name.",
-      "No more gaps between the floor tiles, in both levels."
-     ]
-    },
-    {
-     "version": "1.0.263",
-     "title": "Tidying up",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "A curtain with the name of the level covers the first moments, and opens as soon as the picture runs smoothly.",
-      "The shop only suggests what is better than the tools you already have.",
-      "Money signs stay clear of the speech bubble, and small amounts are added up instead of lying on top of each other.",
-      "The loudspeaker at the front desk no longer hangs in front of the big sign.",
-      "In a power cut the lamps of the gold rush and the bulb of the generator are really off.",
-      "The labels in the trophy cabinet can be read."
-     ]
-    }
-   ],
-   "print": "8f17cf0de2d41945f745516a759230d69330d462102d61dd23803749024969b6",
-   "built": "2026-12-29T16:42:34Z"
-  },
-  {
-   "id": "original-sinz",
-   "version": "0.12.1",
-   "date": "2026-12-29T20:43:35Z",
-   "exe": "Original Sinz.exe",
-   "size": 4559256792,
-   "installed": 5271437451,
-   "files": [
-    {
-     "url": "https://github.com/yukkerz/YuK-Launcher/releases/download/original-sinz-0.12.1-locked-20261229203823/original-sinz-0.12.1.yuk.001",
-     "size": 1992294400,
-     "sha256": "3085af73bbbbf6a0f407bd2dcb862ff5fecf97abe0f142e8fd81691b0176c823"
-    },
-    {
-     "url": "https://github.com/yukkerz/YuK-Launcher/releases/download/original-sinz-0.12.1-locked-20261229203823/original-sinz-0.12.1.yuk.002",
-     "size": 1992294400,
-     "sha256": "80744cd2e4fe908c24b320ebbafe00e95c40d26c8d78541adbbc6f02b9bf4232"
-    },
-    {
-     "url": "https://github.com/yukkerz/YuK-Launcher/releases/download/original-sinz-0.12.1-locked-20261229203823/original-sinz-0.12.1.yuk.003",
-     "size": 574667992,
-     "sha256": "16b0b3403a1df73080b432265b87cd4ebba8043be14f6514b8339aae87f69e20"
-    }
-   ],
-   "name": "Hellstrung",
-   "about": "Chris fights down through the circles of hell with a guitar.",
-   "color": "#FF5252",
-   "order": 1,
-   "notes": [
-    "Join a friend from YuK Launcher: ask there, your friend gets a small question at the edge of the screen and says yes or no, and you are in. No code to type",
-    "Say yes or no without stopping the fight: Y and N, the View button and a press on the left stick, or a click",
-    "Everybody who plays together online needs the same version",
-    "New names in the special thanks: Chris, Colton, Lauren, JASON!",
-    "The fourth circle: Greed. A bank as large as a city, five places on a road of two and a half kilometers",
-    "Everything down here has a weight. Gold makes you slower and your blows harder, and you can throw it: the dead run after it"
-   ],
-   "locked": true,
-   "page": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/original-sinz/page.yuk?v=20261229203823",
-   "poster": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/original-sinz/poster.jpg?v=0.12.1b",
-   "wide": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/original-sinz/wide.jpg?v=0.12.1b",
-   "icon": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/original-sinz/icon.png?v=0.12.1b",
-   "history": [
-    {
-     "version": "0.12.1",
-     "title": "",
-     "date": "2026-12-29T12:00:00Z",
-     "notes": [
-      "Join a friend from YuK Launcher: ask there, your friend gets a small question at the edge of the screen and says yes or no, and you are in. No code to type",
-      "Say yes or no without stopping the fight: Y and N, the View button and a press on the left stick, or a click",
-      "Everybody who plays together online needs the same version",
-      "New names in the special thanks: Chris, Colton, Lauren, JASON!"
-     ]
-    },
-    {
-     "version": "0.12.0",
-     "title": "",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "The fourth circle: Greed. A bank as large as a city, five places on a road of two and a half kilometers",
-      "Everything down here has a weight. Gold makes you slower and your blows harder, and you can throw it: the dead run after it",
-      "Three contracts at the start, signed with blood. Each gives a great power and takes something for it. Nobody has to sign",
-      "Six new monsters: the Miser, the Spender who throws his own arms, the Debt Collector who comes for the heavy ones, the Pusher and his boulder, the Strongbox among the safes, the Gilded",
-      "Gates that open for weight, boulders across the road, pillars of coin that carry you away, presses that make coins out of whoever stands under them",
-      "The great dial: strike the wheel and the floor turns with you on it. Mind the green light",
-      "Red-hot rails over melted gold: hang on, and swing over before the iron burns through your strings",
-      "The Auctioneer sells the floor under your feet, piece by piece",
-      "A new boss: Plutus, the Hoard. Everything ever stolen lies on him, and a mast sticks in his back",
-      "A new guitar: The Wolf. Its chord bites one of them, shakes him and throws him at the others",
-      "Heavy Metal, a new move at the amps: your chord turns you to iron",
-      "Who has learned everything can buy a full solo at an amp for gold",
-      "The Fourth Head fetches: throw it an arm or a leg and it digs where it lands"
-     ]
-    },
-    {
-     "version": "0.11.0",
-     "title": "",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "The third circle: Gluttony. A drowned feast under freezing rain, five places on a road of two and a half kilometers",
-      "The dead here eat. They run for what lies on the ground, grow from it, and leave clean bones behind that stay",
-      "Six new monsters: the Maw Hound, the Bloater that bursts, the Waiter, the Mudlier in the mud, the Carver and the Tallow with his burning fat",
-      "The Hog King waits halfway, on a throne of leftovers",
-      "A new boss: Cerberus. Three heads, three ways to bite, one chain. Feed him the wrong thing and he chokes",
-      "A new guitar in a chest that breathes: The Ribcage. Its blows leave splinters, and a chord makes them all burst",
-      "String Hook: the strings pull you across pits, small monsters to you, and you to the big ones",
-      "The table of the banquet tips when one of its legs breaks, and everything on it slides off",
-      "The floor of the kitchen is a mill. It opens on a slow count, for you and for the dead",
-      "The Fourth Head: what is left of Cerberus hops after you, and where it finds a body it digs up a string for you",
-      "The game no longer listens to music from other programs. Its own songs and yours in the folder \"My songs\" play as before",
-      "The credits roll by, so every name is seen",
-      "Bosses and small helpers no longer lose parts of themselves when a circle is opened a second time"
-     ]
-    },
-    {
-     "version": "0.10.0",
-     "title": "",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "The second circle: Lust. A ruined city on the edge of a storm, a road of two and a half kilometers through five places",
-      "The storm blows across the road: wait for it, jump with it, and it carries you over the gaps",
-      "Six new monsters: grown together, skin on the wind, a flock of birds, the one behind the curtain, the one with the bell, the one with the ribbon",
-      "Minos, the judge, waits halfway through the first place. His tail lies around you and closes in",
-      "A new boss: the Storm Bride, in two forms",
-      "A new guitar with two necks, the Twin Neck: its power slam hits in front and behind",
-      "Feedback Jump: a second jump from the howl of the strings, learned from Minos",
-      "Torn curtains wrap the dead and carry them off, broken lamps set the cloth on fire, and limbs fly in the storm",
-      "How it all began: a new opening shows Chris's last concert and his fall to the gate of Hell. Any button skips it",
-      "Play and Start over let you begin in any circle you have reached",
-      "Friends online fall along into the next circle, nobody has to join again",
-      "Start over: this circle only, or the whole descent",
-      "Each circle has its own colors, music and air"
-     ]
-    },
-    {
-     "version": "0.9.1",
-     "title": "",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "Patrick, Colt and Lauren hold their weapons the way they really would. They walk like musicians, and take a fighting hold with the first blow.",
-      "Each of the three now has three moves of their own: a row of blows, a slam and their instrument.",
-      "Patrick, bass: two wide chops with both blades, the coffin dropped into the floor, and a low note that pulls monsters to him.",
-      "Colt, drums: right, left, right and a roll all around him, both clubs at once, and rings of fire drummed out of the floor.",
-      "Lauren, vocals: two long sweeps and a stab, a full circle with the whole stand, and a scream that stuns everything in front of her.",
-      "Their instruments are ready sooner than the lightning of Chris, because they are smaller.",
-      "The amps tell each of them what an upgrade does for their own moves.",
-      "Their own ways to get away: Patrick charges behind the coffin and shoves small monsters aside, Colt does a drum roll head over heels, Lauren whirls around her stand.",
-      "Their own jumps and parries, made from their instruments. Chris keeps his knee slide.",
-      "Whoever joins in the main menu falls out of the sky and lands beside Chris.",
-      "Start with friends, and all of you fall into Hell together in the loading screen.",
-      "Join in the middle of a game, on the same screen or online: everything stands still, the new one picks who they are, falls in beside Chris, and then it goes on.",
-      "Hell gets a little harder with each one who joins, and easier again when somebody leaves.",
-      "When Chris plugs into an amp, Patrick, Colt and Lauren each get a power-up of their own, picked by chance. They get them only there.",
-      "New power-ups for the three: a deeper low note, wider rings of fire, a wider scream and more.",
-      "Big shakes are felt in every controller again, not only in the first one."
-     ]
-    },
-    {
-     "version": "0.9.0",
-     "title": "",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "Online play: open a game and give your friends the six letters, or join with theirs. Up to four players, each on their own computer. No account and no login.",
-      "Friends can come in the middle of a game and go home when they want.",
-      "The song builds up as you fight: first the drums, then the bass, then the guitars.",
-      "Near death the song sinks under water, the world goes pale, and you hear your heart.",
-      "A perfect parry stops the song for a breath, and then it comes back hard.",
-      "Hell moves with the drums: the lamps, the blood, the stones and the dead.",
-      "With friends, every player is one instrument. When somebody goes down, the band loses it until they are up again.",
-      "Your own songs: put them in the folder \"My songs\" and the game plays and follows them.",
-      "The sound settings let you pick whose songs play and how much Hell moves with them.",
-      "When a wall or a roof hides a fighter, they show through in their own color."
-     ]
-    }
-   ],
-   "print": "8acb8783939979952424dbaf4a366529a603bf27324bcff7827ccb6e045a5c67",
-   "built": "2026-12-29T17:09:52Z",
-   "mac": {
-    "version": "0.12.0",
-    "date": "2026-12-29T13:51:19Z",
-    "exe": "Hellstrung.app",
-    "size": 4498344424,
-    "installed": 5167214317,
-    "files": [
-     {
-      "url": "https://github.com/yukkerz/YuK-Launcher/releases/download/original-sinz-mac-0.12.0-locked-20261229134737/original-sinz-mac-0.12.0.yuk.001",
-      "size": 1992294400,
-      "sha256": "a4506ec3a3a1e72a62ae5ede5d796148271291f448d41afd0de94fd77c6f71b1"
-     },
-     {
-      "url": "https://github.com/yukkerz/YuK-Launcher/releases/download/original-sinz-mac-0.12.0-locked-20261229134737/original-sinz-mac-0.12.0.yuk.002",
-      "size": 1992294400,
-      "sha256": "3559c3842c8e4718e3ebc2e4a8f1fec79bbb469727a469cb8b40a9de952d5d9a"
-     },
-     {
-      "url": "https://github.com/yukkerz/YuK-Launcher/releases/download/original-sinz-mac-0.12.0-locked-20261229134737/original-sinz-mac-0.12.0.yuk.003",
-      "size": 513755624,
-      "sha256": "c47d3425f69eb6a8fdfdfedb7fd12b59aaee0211a12693fb1ff87eec952fda3c"
-     }
-    ],
-    "print": "463e27a2a1f2122e70ee69d48b7a7b2cd34c05c50baab9855895b4285644b7b8",
-    "built": "2026-12-29T13:40:01Z"
-   }
-  },
-  {
-   "id": "taba-steamer",
-   "version": "0.5.0",
-   "date": "2026-12-28T21:45:14Z",
-   "exe": "Dumpling Pusher.exe",
-   "size": 299193576,
-   "installed": 456543171,
-   "files": [
-    {
-     "url": "https://github.com/yukkerz/YuK-Launcher/releases/download/taba-steamer-0.5.0-locked-20261228214453/taba-steamer-0.5.0.yuk",
-     "size": 299193576,
-     "sha256": "038b42cb46fef9eded52e3dfff8beb44e67d5d39c533e31daa0c2499188a824b"
-    }
-   ],
-   "name": "Dumpling Pusher",
-   "about": "A full-size coin pusher run by squishy dumplings. Push all nine cards over the edge before your coins run out.",
-   "color": "#FF6B4A",
-   "order": 12,
-   "notes": [
-    "Ten calm lofi songs by HoliznaCC0. Every machine starts with its own song, then the others play in a new order.",
-    "Songs fade into each other and are all equally loud.",
-    "Settings, Sound: shuffle all songs, keep one, pick another one, or go back to the old plucked tune.",
-    "Coins, gold and steel shine without ray tracing too. Each machine now reflects its own lamps and lit strips.",
-    "The lamp no longer hides the squishy's face on a card you win.",
-    "The right button names for PlayStation 4, PlayStation 5 and Steam controllers, next to Xbox and Nintendo."
-   ],
-   "locked": true,
-   "page": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/taba-steamer/page.yuk?v=20261228214453",
-   "poster": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/taba-steamer/poster.jpg?v=0.5.0b",
-   "wide": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/taba-steamer/wide.jpg?v=0.5.0b",
-   "icon": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/taba-steamer/icon.png?v=0.5.0b",
-   "history": [
-    {
-     "version": "0.5.0",
-     "title": "Chill music",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "Ten calm lofi songs by HoliznaCC0. Every machine starts with its own song, then the others play in a new order.",
-      "Songs fade into each other and are all equally loud.",
-      "Settings, Sound: shuffle all songs, keep one, pick another one, or go back to the old plucked tune."
-     ]
-    },
-    {
-     "version": "0.4.1",
-     "title": "Button names and a better Auto picture",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "Coins, gold and steel shine without ray tracing too. Each machine now reflects its own lamps and lit strips.",
-      "The lamp no longer hides the squishy's face on a card you win.",
-      "The right button names for PlayStation 4, PlayStation 5 and Steam controllers, next to Xbox and Nintendo.",
-      "A controller that Steam shows twice no longer counts every button double.",
-      "Auto picks with speeds measured on a real graphics card.",
-      "The help line no longer covers the coin counter or the tilt meter, and the last line on the Graphics page can be read."
-     ]
-    },
-    {
-     "version": "0.4.0",
-     "title": "Controller and automatic picture",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "Controller: small moves of the stick aim finely, and there is a dead zone setting.",
-      "Choose your own controller buttons in Settings, on the new Controller page.",
-      "Button names for Xbox, PlayStation and Nintendo controllers. The game picks them by itself, or you choose.",
-      "The help texts and the menus show the controller buttons while you play with one.",
-      "Tilt golden cards with a stick, and pick the spot to squish with the right stick.",
-      "The pause button also closes the pause menu. The game pauses when the controller disconnects.",
-      "Changing a key can be cancelled with the controller.",
-      "New picture quality choice: Auto. It picks the best picture for your computer and gets lighter by itself if the game stays slow in the first minutes. Change a quality setting yourself and Auto turns off.",
-      "Ray tracing is off until you turn it on. Settings you already had stay as they are."
-     ]
-    },
-    {
-     "version": "0.3.1",
-     "title": "DLSS and FSR",
-     "date": "2026-12-27T12:00:00Z",
-     "notes": [
-      "NVIDIA DLSS and AMD FSR are really switched on now. Before this version, choosing one of them ran Unity's own upscaler instead.",
-      "AMD FSR takes over by itself when DLSS isn't there. You can still choose either in Settings.",
-      "The frame counter also shows which upscaler is running."
-     ]
-    },
-    {
-     "version": "0.3.0",
-     "title": "Seven new ideas",
-     "date": "2026-12-27T12:00:00Z",
-     "notes": [
-      "Boss Bao: a giant grumpy bao lands on your coins. Bonk it off the edge before it falls asleep, and it bursts into prizes.",
-      "Squishy party: for half a minute your coins turn into squishies. Two of the same kind that touch become one bigger, rarer squishy.",
-      "Coin tower: a tower of coins builds up on the table and then comes down.",
-      "Shove the machine with Q, E and W, or the right mouse button. Shove too hard and it locks for 8 seconds.",
-      "Wipe the steam: the glass fogs up after a giant steamer opens. Wipe it and find three golden buns.",
-      "Secret golden cards: steam three copies of a card together, in My cards.",
-      "Hungry customers: a guest at the counter asks for something. Push it over the edge for a tip.",
-      "New in the menu: My cards and Credits.",
-      "The table starts calmer, so fewer coins fall by themselves.",
-      "The cat ears of two little guests on Space Cat don't float any more.",
-      "The game closes in a cleaner way."
-     ]
-    },
-    {
-     "version": "0.2.1",
-     "title": "Dumpling Pusher",
-     "date": "2026-12-26T12:00:00Z",
-     "notes": [
-      "The game has a new name: Dumpling Pusher. Your saved game comes along."
-     ]
-    }
-   ],
-   "print": "91d5118aad0891e39f0543c34b6c9ecc880f974e6bce27f16158fe1304e5ab62",
-   "built": "2026-12-28T21:17:13Z"
-  },
-  {
-   "id": "roguelike-pinball",
-   "version": "0.7.1.2",
-   "date": "2026-12-29T20:53:13Z",
-   "exe": "Tilt Worlds.exe",
-   "size": 193685800,
-   "installed": 312210485,
-   "files": [
-    {
-     "url": "https://github.com/yukkerz/YuK-Launcher/releases/download/roguelike-pinball-0.7.1.2-locked-20261229205058/roguelike-pinball-0.7.1.2.yuk",
-     "size": 193685800,
-     "sha256": "f587500ce272ef8197ae3fb5abb79ed4969d3859fd7f4c1b772c0f189567471b"
-    }
-   ],
-   "name": "Tilt Worlds",
-   "about": "A single-player pinball roguelike through five worlds: water, beach, space, volcano and neon city.",
-   "color": "#3FD0C4",
-   "order": 10,
-   "notes": [
-    "A little less work for the processor on every table: flat lines and sockets on the board no longer cast a shadow that nobody could see.",
-    "A new last world: the sky. Five tables above the clouds, each at its own time of day, take the place of the neon city.",
-    "Rainbow's End: shoot through the flocks of swallows until it rains, burst the big drops, then ride the rainbow.",
-    "Wild Geese: wake the sleeping geese, catch up with them in the air and find their nest.",
-    "Floating Islands: bump islands together under their waterfalls and shake the apples off the great tree.",
-    "Thunderhead: hit the glowing tree before the lightning does, and ride the tornado. A thunderstorm with lightning goes on in the clouds far below; the setting \"Shake and flashes\" calms it down."
-   ],
-   "locked": true,
-   "page": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/roguelike-pinball/page.yuk?v=20261229205058",
-   "poster": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/roguelike-pinball/poster.jpg?v=0.7.1.2b",
-   "wide": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/roguelike-pinball/wide.jpg?v=0.7.1.2b",
-   "icon": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/roguelike-pinball/icon.png?v=0.7.1.2b",
-   "history": [
-    {
-     "version": "0.7.1.2",
-     "title": "",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "A little less work for the processor on every table: flat lines and sockets on the board no longer cast a shadow that nobody could see."
-     ]
-    },
-    {
-     "version": "0.7.0",
-     "title": "",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "A new last world: the sky. Five tables above the clouds, each at its own time of day, take the place of the neon city.",
-      "Rainbow's End: shoot through the flocks of swallows until it rains, burst the big drops, then ride the rainbow.",
-      "Wild Geese: wake the sleeping geese, catch up with them in the air and find their nest.",
-      "Floating Islands: bump islands together under their waterfalls and shake the apples off the great tree.",
-      "Thunderhead: hit the glowing tree before the lightning does, and ride the tornado. A thunderstorm with lightning goes on in the clouds far below; the setting \"Shake and flashes\" calms it down.",
-      "The North Wind, the new last boss, is a face of blue ice. It blows the ball about, draws it into its mouth and storms over the table.",
-      "Realistic clouds drift around and below the tables, from small scraps to huge towers, each at its own slow pace. A fast ball pushes the near ones aside.",
-      "Flocks, leaves, petals and snowflakes on the tables scatter when the ball rolls through them.",
-      "Geese, owls, swallows and a stork live up there."
-     ]
-    },
-    {
-     "version": "0.6.2",
-     "title": "",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "The ball stirs up its world wherever it rolls: ripples, foam and sand on the beach, stardust that swirls aside in space, and lava that cracks open and glows in the volcano, with embers and ash. The lava lake below glows along, and rocks in space make way for a fast ball.",
-      "The ball is easier to see in the volcano and on The Star Eater."
-     ]
-    },
-    {
-     "version": "0.6.1",
-     "title": "",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "New music: calm pieces without words, one for the menu and one for each world. They fade into each other, and a world's music goes on where it stopped.",
-      "The rising notes of a chain fit the music of each world."
-     ]
-    },
-    {
-     "version": "0.6.0",
-     "title": "",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "Small creatures live on every table: garden eels, crabs, robots, salamanders and cats. They watch the ball, duck when it rushes past, and wake up when it comes close. Wake all of them for a bonus.",
-      "The world around the table notices the game: fish and crabs flee from a fast ball, jellyfish light up, gulls climb, rocks drift off, lava spits, and the signs of the city flash.",
-      "Busier tables: a second ball comes when a table changes, and when you catch three prizes in an event. Both are safe for the first 15 seconds.",
-      "An event about once a minute: silver fish, a gust with parasols, a meteor shower, an eruption, or drones that drop parcels.",
-      "Chain reactions: every fifth hit runs on to its neighbors, and each of them pays.",
-      "The pads beside the lower flippers light up after a few hits and throw the ball to the top.",
-      "Something new that moves on all 25 tables, from toy knights and tin ducks to a comet, a mine cart and a claw machine.",
-      "The first tables ask for more points, because there is more to hit."
-     ]
-    },
-    {
-     "version": "0.5.6",
-     "title": "",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "The cards you choose from after a table are new: a picture on every card, and all words fit and can be read.",
-      "Automatic picture: the game chooses the settings for your computer, watches the first minutes, and makes the picture lighter if it runs too slowly. Turn it on or off in the settings. Anything you chose yourself stays.",
-      "Beach and water worlds: less work for the graphics card, most of all on the beach."
-     ]
-    }
-   ],
-   "print": "f84a2053f13700f3cee229fb7fcf94b6b637d551757d12f042cf2999eca752ee",
-   "built": "2026-12-29T00:08:51Z"
-  },
-  {
-   "id": "weapon-crafter",
-   "version": "0.2.0",
-   "date": "2026-12-27T17:11:05Z",
-   "exe": "Second Hand Arms.exe",
-   "size": 1620994856,
-   "installed": 1848634902,
-   "files": [
-    {
-     "url": "https://github.com/yukkerz/YuK-Launcher/releases/download/weapon-crafter-0.2.0-locked-20261227170954/weapon-crafter-0.2.0.yuk",
-     "size": 1620994856,
-     "sha256": "a498d01d032239c82c44bc913ea20e58e1ccdcb1180859595478deae84593509"
-    }
-   ],
-   "name": "Second Hand Arms",
-   "about": "A used gun shop. Buy, haggle, mend and sell from behind the bars.",
-   "color": "#E0B25C",
-   "order": 6,
-   "notes": [
-    "The game is now called Second Hand Arms. Your saves and settings carry over.",
-    "New arms and hands. They can't bend the wrong way any more, and they hold the gun, the magazine and the tools.",
-    "You look at what your hands do, so the gun stays in view while you turn, load and work it.",
-    "Loading rounds by hand is held like in real life and no longer gets stuck.",
-    "At the bench both hands do the work: one holds the gun, the other the screwdriver, wrench, brush or cloth.",
-    "When you turn a gun in your hands and one arm gets to its end, the other hand takes over more often."
-   ],
-   "locked": true,
-   "page": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/weapon-crafter/page.yuk?v=20261227170954",
-   "poster": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/weapon-crafter/poster.jpg?v=0.2.0b",
-   "wide": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/weapon-crafter/wide.jpg?v=0.2.0b",
-   "icon": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/weapon-crafter/icon.png?v=0.2.0b",
-   "history": [
-    {
-     "version": "0.2.0",
-     "title": "Second Hand Arms",
-     "date": "2026-12-27T12:00:00Z",
-     "notes": [
-      "The game is now called Second Hand Arms. Your saves and settings carry over.",
-      "New arms and hands. They can't bend the wrong way any more, and they hold the gun, the magazine and the tools.",
-      "You look at what your hands do, so the gun stays in view while you turn, load and work it.",
-      "Loading rounds by hand is held like in real life and no longer gets stuck.",
-      "At the bench both hands do the work: one holds the gun, the other the screwdriver, wrench, brush or cloth.",
-      "When you turn a gun in your hands and one arm gets to its end, the other hand takes over more often.",
-      "A part you pull off the gun no longer snaps back in on its own.",
-      "DLSS and AMD FSR now really run. You choose between them in the settings.",
-      "The paper in your hand shows a red mark in the middle of your last group.",
-      "Softer evening light at the shop window.",
-      "A credits screen names everyone whose work is in the game.",
-      "The game closes cleanly and gives the memory of the video card back."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "print-happens",
-   "version": "0.15.0",
-   "date": "2026-12-29T21:56:10Z",
-   "exe": "Print Happens.exe",
-   "size": 1110437368,
-   "installed": 1366127312,
-   "files": [
-    {
-     "url": "https://github.com/yukkerz/YuK-Launcher/releases/download/print-happens-0.15.0-locked-20261229215522/print-happens-0.15.0.yuk",
-     "size": 1110437368,
-     "sha256": "1db80491142525268e45efcc12c94927172ca6891e1fb716d0df110610acf771"
-    }
-   ],
-   "name": "Print Happens",
-   "about": "Run a 3D printing business, from one room up to a factory.",
-   "color": "#A08BFF",
-   "order": 3,
-   "notes": [
-    "Printers can now get into trouble in the middle of a long print: the nozzle clogs, or the spool gets tangled. You hear it, the signal light flashes, and a sign shows how long you have",
-    "Save it in the first minute and the print is perfect and pays 5% extra. In the half minute after that you can still save it, but it keeps a small flaw and pays 8% less. A flaw never costs you stars",
-    "Two ways to save it by hand: heat the nozzle and pull it clean while the print stays on the plate, or lift the loose loops off the spool, slowly",
-    "Half of the bad luck of long prints turns into trouble you can save, so somebody who saves every second one loses no more prints than before. An old hot end clogs more often, a nearly empty spool tang",
-    "Never in a new shop's first five prints, never in prints under two minutes, and only one printer at a time",
-    "Friends can save a print too. \"Prints can fail or get into trouble\" in the settings switches all of it off, and with jobs by hand switched off one press fixes it"
-   ],
-   "locked": true,
-   "page": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/print-happens/page.yuk?v=20261229215522",
-   "poster": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/print-happens/poster.jpg?v=0.15.0b",
-   "wide": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/print-happens/wide.jpg?v=0.15.0b",
-   "icon": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/print-happens/icon.png?v=0.15.0b",
-   "history": [
-    {
-     "version": "0.15.0",
-     "title": "Save the print",
-     "date": "2026-12-29T12:00:00Z",
-     "notes": [
-      "Printers can now get into trouble in the middle of a long print: the nozzle clogs, or the spool gets tangled. You hear it, the signal light flashes, and a sign shows how long you have",
-      "Save it in the first minute and the print is perfect and pays 5% extra. In the half minute after that you can still save it, but it keeps a small flaw and pays 8% less. A flaw never costs you stars",
-      "Two ways to save it by hand: heat the nozzle and pull it clean while the print stays on the plate, or lift the loose loops off the spool, slowly",
-      "Half of the bad luck of long prints turns into trouble you can save, so somebody who saves every second one loses no more prints than before. An old hot end clogs more often, a nearly empty spool tangles more often",
-      "Never in a new shop's first five prints, never in prints under two minutes, and only one printer at a time",
-      "Friends can save a print too. \"Prints can fail or get into trouble\" in the settings switches all of it off, and with jobs by hand switched off one press fixes it",
-      "A printer in trouble wakes you up from a nap",
-      "Friends need this version too to play with you",
-      "New and only tried in the game's own tests so far, so tell us if the times and the pay feel right"
-     ]
-    },
-    {
-     "version": "0.14.1",
-     "title": "Ask to join",
-     "date": "2026-12-29T12:00:00Z",
-     "notes": [
-      "Friends can ask to join your shop from YuK Launcher. While your shop is open to friends over the internet, a small question comes up at the edge of the screen, and you answer with yes or no",
-      "Y and N answer it, or up and down on the D-pad. In a menu you can click it",
-      "When a friend says yes to you, the game goes straight to their shop. If you are in a shop, it asks you first, and yours is saved",
-      "Plays together with version 0.14.0"
-     ]
-    },
-    {
-     "version": "0.14.0",
-     "title": "Snacks and nozzles",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "Eight more things to print and sell: a taco, a ten ton anvil, a sleeping fox, a crab, a chicken with eggs, a game pad, a volcano pencil cup and a camera",
-      "A snack machine in the big hall. Two dollars a try, and sometimes it eats your money",
-      "An air compressor and a hand truck in the back room, a giant spool in the hall and a delivery scooter on the street",
-      "Friends need this version too to play with you"
-     ]
-    },
-    {
-     "version": "0.13.1",
-     "title": "JASON!",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "JASON! now stands big at the very top of the credits",
-      "The bins of printer poop and the boxes in the big hall are lighter for your computer",
-      "Plays together with version 0.13.0"
-     ]
-    },
-    {
-     "version": "0.13.0",
-     "title": "Nice things and fuller rooms",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "Five new things to buy for your shop: a grandfather clock that shows the shop's time, a train set that runs, a pinball table to look at, a turning mirror ball and a big plant",
-      "The back room has a shelf of failed prints, a new sign and a lamp made of spools",
-      "The big hall has a crane under the roof, banners, a pellet silo and a table for breaks",
-      "The flower stall's white stripes no longer glow",
-      "Everybody needs version 0.13.0 to play together",
-      "New and only tried in the game's own tests so far, so tell us what feels off"
-     ]
-    },
-    {
-     "version": "0.12.0",
-     "title": "More to print, more on the street",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "Six new small things to print: a donut, an avocado, an owl, a teddy, a shark and a T. rex",
-      "Three new big ones for the pedestal: a chess knight, a giraffe and a totem pole. Small printers can make them in pieces",
-      "New on the street: a phone booth, a flower stall, a news kiosk and a dog waiting outside the shop",
-      "A street clock that shows the shop's time on both sides",
-      "The clock on the print room wall no longer runs backwards",
-      "Everybody needs version 0.12.0 to play together",
-      "New and only tried in the game's own tests so far, so tell us what feels off"
-     ]
-    }
-   ],
-   "print": "5fe896c9f1816584237a6825906e8b6ac4e2b783bc3f5123be476b9578f857df",
-   "built": "2026-12-29T21:14:50Z"
-  },
-  {
-   "id": "the-weight-above",
-   "version": "0.1.2",
-   "date": "2026-12-28T18:20:05Z",
-   "exe": "The Weight Above.exe",
-   "size": 2069028504,
-   "installed": 2229396386,
-   "files": [
-    {
-     "url": "https://github.com/yukkerz/YuK-Launcher/releases/download/the-weight-above-0.1.2-locked-20261228181652/the-weight-above-0.1.2.yuk.001",
-     "size": 1992294400,
-     "sha256": "9ed51488b6384b3eb411c170c26f47fd855af288293432cbe00bd7c1bd198f46"
-    },
-    {
-     "url": "https://github.com/yukkerz/YuK-Launcher/releases/download/the-weight-above-0.1.2-locked-20261228181652/the-weight-above-0.1.2.yuk.002",
-     "size": 76734104,
-     "sha256": "bc2e53f94aafe4c89ca29ce56f70374485a4aa8f62ad9d95137d36aae3280858"
-    }
-   ],
-   "print": "e16131f6f9558002ffe79eac9b76b22b2b2fc204754b31579b07a9c6fc7fc82f",
-   "built": "2026-12-28T17:37:22Z",
-   "name": "The Weight Above",
-   "about": "Deep sea horror in Wexcombe Station, beside a crashed alien ship.",
-   "color": "#5CC3D6",
-   "order": 5,
-   "notes": [
-    "New players start with \"Auto\": the game picks the picture quality for the graphics card and the screen.",
-    "In the first minutes of play Auto makes the picture a little lighter if it runs slowly.",
-    "\"Auto\" is in Settings under Display. Changing a picture setting turns it off. Settings you already have stay as they are.",
-    "The game now starts from \"The Weight Above.exe\" and has its own icon.",
-    "\"How to play\" has a Credits part that names everyone whose sounds, voices, pictures, textures and fonts are in the game. The full list with the licenses is in NOTICE.md beside the game.",
-    "The main menu says \"A Yukkerz game\"."
-   ],
-   "locked": true,
-   "page": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/the-weight-above/page.yuk?v=20261228181652",
-   "poster": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/the-weight-above/poster.jpg?v=0.1.2b",
-   "wide": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/the-weight-above/wide.jpg?v=0.1.2b",
-   "icon": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/the-weight-above/icon.png?v=0.1.2b",
-   "history": [
-    {
-     "version": "0.1.2",
-     "title": "Picture settings that suit your computer",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "New players start with \"Auto\": the game picks the picture quality for the graphics card and the screen.",
-      "In the first minutes of play Auto makes the picture a little lighter if it runs slowly.",
-      "\"Auto\" is in Settings under Display. Changing a picture setting turns it off. Settings you already have stay as they are."
-     ]
-    },
-    {
-     "version": "0.1.1",
-     "title": "Credits and a proper name",
-     "date": "2026-12-27T12:00:00Z",
-     "notes": [
-      "The game now starts from \"The Weight Above.exe\" and has its own icon.",
-      "\"How to play\" has a Credits part that names everyone whose sounds, voices, pictures, textures and fonts are in the game. The full list with the licenses is in NOTICE.md beside the game.",
-      "The main menu says \"A Yukkerz game\"."
-     ]
-    },
-    {
-     "version": "0.1.0",
-     "title": "The Weight Above in Unreal Engine",
-     "date": "2026-12-26T12:00:00Z",
-     "notes": [
-      "The whole story to play through: seven days on the ocean floor and three endings.",
-      "It starts on a research platform in the middle of the ocean, with a long ride down in a closed steel pod.",
-      "A new ship on the seabed, with a pulse that is not a heartbeat.",
-      "The deck, the sky, the sea, the station and its equipment are made anew, and only real deep-sea animals live down there.",
-      "Sounds come from where things are, and are muffled in the suit and in the pod.",
-      "Three quality levels, up to 4K."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "brothers-tofu",
-   "version": "0.11.1",
-   "date": "2026-12-29T16:47:57Z",
-   "exe": "BrothersTofu.exe",
-   "size": 1184647080,
-   "installed": 1996658223,
-   "files": [
-    {
-     "url": "https://github.com/yukkerz/YuK-Launcher/releases/download/brothers-tofu-0.11.1-locked-20261229164718/brothers-tofu-0.11.1.yuk",
-     "size": 1184647080,
-     "sha256": "de8df9121f167ffa608b9a7b18b9df680950a95146157b1dfb318a1381b4baf2"
-    }
-   ],
-   "print": "215e0ee7105db8894da1f146ce9e958d4557326a15302f8dde8976137e5fb1de",
-   "built": "2026-12-29T16:27:29Z",
-   "name": "Brothers Tofu",
-   "about": "Two brothers deliver tofu down a mountain pass and build a Silvia S13 to drift at night.",
-   "color": "#4BA3F0",
-   "order": 4,
-   "notes": [
-    "Friends can ask in YuK Launcher to join your shop. You answer yes or no in the game, and they come straight in",
-    "When a friend lets you in while you are playing, your game asks first and saves before you go",
-    "The old garage in the factory town is for sale. Once the neighbors talk well about your repairs, you can buy it from Mr. Hirano",
-    "Clean it up yourself: a new fuse, junk to carry out, floors to sweep, rusty shutters to free and boards to pull off the window",
-    "Two places for customers' cars in the garage, and the one in your yard at home stays",
-    "A two-post lift from Yuki's Tuner Shop, for the first place in the garage. It lifts a car as high as your head"
-   ],
-   "locked": true,
-   "page": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/brothers-tofu/page.yuk?v=20261229164718",
-   "poster": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/brothers-tofu/poster.jpg?v=0.11.1b",
-   "wide": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/brothers-tofu/wide.jpg?v=0.11.1b",
-   "icon": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/brothers-tofu/icon.png?v=0.11.1b",
-   "history": [
-    {
-     "version": "0.11.1",
-     "title": "Friends at the door",
-     "date": "2026-12-29T12:00:00Z",
-     "notes": [
-      "Friends can ask in YuK Launcher to join your shop. You answer yes or no in the game, and they come straight in",
-      "When a friend lets you in while you are playing, your game asks first and saves before you go"
-     ]
-    },
-    {
-     "version": "0.11.0",
-     "title": "Your own garage",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "The old garage in the factory town is for sale. Once the neighbors talk well about your repairs, you can buy it from Mr. Hirano",
-      "Clean it up yourself: a new fuse, junk to carry out, floors to sweep, rusty shutters to free and boards to pull off the window",
-      "Two places for customers' cars in the garage, and the one in your yard at home stays",
-      "A two-post lift from Yuki's Tuner Shop, for the first place in the garage. It lifts a car as high as your head",
-      "Three new jobs that need the lift: a new muffler, an oil change and a new handbrake cable",
-      "A tire machine and a balancer: pull worn tires off, put new ones on and balance the wheels",
-      "Customers' cars can be looked at from below: exhaust, tank, rear axle, oil pan and cables are all there"
-     ]
-    },
-    {
-     "version": "0.10.0",
-     "title": "The next valley, and cars to repair",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "The road goes on past the hot springs: across a new bridge, through a factory town, along the river and through a tunnel back to the lake. The whole map is one big loop now",
-      "The factory town has a spinning mill, streets with small shops, a machine shop, a canteen and a diner. An old garage there stands closed",
-      "A second gas station by the river, with race fuel. Emi runs it",
-      "New customers for tofu: the mill canteen and the river diner",
-      "Tetsuo at the machine shop sends out crankshafts, motor blocks and brakes, and orders parts himself",
-      "You can hear the river, and the tunnel is dark and quiet: switch your lamps on",
-      "New paper map and new small map",
-      "Repairs for customers: from day 8 on, once you have made a few part deliveries, neighbors leave a car in your yard with a note under the windshield. It says what the car does, not what is broken",
-      "Find the fault yourself: turn the key and listen, press the brake pedal, push down on a corner, turn a wheel by hand, look under the car, open the hood",
-      "Ten kinds of jobs with real bolts: brakes, battery, spark plugs, hoses, shocks, headlight bulbs and more. New parts are at the parts store",
-      "Good work gets around and pays better. A wrong part or a loose bolt brings the car back two days later, and then you work for nothing",
-      "Two brothers can work on the same car",
-      "Less work for the processor in the towns and on the roads"
-     ]
-    },
-    {
-     "version": "0.9.0",
-     "title": "Special delivery",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "Car part deliveries with the kei truck, from the third day on. The tuner shop, the junkyard, the tire shop and the paint shop send doors, motors, wheels and more to each other and to people all over the valley",
-      "Strap the load down. Loose parts slide around and can fall off the truck, and scratched parts pay less. You can pick them up again",
-      "Heavy parts make the truck slower and let it lean more",
-      "Rush orders pay more when you are on time",
-      "Small parts also fit in the trunk of the Silvara",
-      "Good work for Sota earns you a friend's price on parts you still need",
-      "Six new parts for the kei truck at Yuki's Tuner Shop: lowering springs, a lift kit, deep-dish wheels, a front lip, a roof visor and roof lamps for the night",
-      "Playing together: hand the tofu, a box, a part or the gas can straight to your brother, or take it from him",
-      "Playing together: the day ends when both of you go to sleep. One in bed no longer brings the other one home from the road",
-      "Your brother walks properly now, also sideways and backwards, and sits in the seat with his hands on the wheel",
-      "Automatic picture settings: the game picks what your computer can show smoothly and makes the picture lighter while you play if it has to. Settings you chose yourself stay as they are"
-     ]
-    },
-    {
-     "version": "0.8.0",
-     "title": "Fill it up",
-     "date": "2026-12-27T12:00:00Z",
-     "notes": [
-      "Both cars burn gas and can run empty. The tanks no longer fill up by themselves overnight",
-      "The gas station at the edge of the lake town works: take a nozzle, fill the car, hang the nozzle up again. You pay by the liter",
-      "Race fuel for the Silvara: more power, less knock, a cooler motor",
-      "Buy a gas can and take 10 liters with you",
-      "Out of gas on the road? Call Kenji from the seat and he brings you 5 liters",
-      "New traffic: 14 everyday cars, vans and trucks, with a taxi, a small bus and an off-roader with skis on the roof",
-      "You can see the people inside them: a driver in every car, and often passengers",
-      "The first start picks the picture settings that fit your computer. Settings you saved stay as they are",
-      "On a 4K screen the first start also turns on AMD FSR Upscaling, for more frames a second",
-      "Ray tracing stays off until you turn it on. If you played an older version, it is switched off once: you can turn it on again in the settings"
-     ]
-    },
-    {
-     "version": "0.7.0",
-     "title": "Clutch and gearbox",
-     "date": "2026-12-27T12:00:00Z",
-     "notes": [
-      "AMD FSR Upscaling in the graphics settings",
-      "The clutch goes together piece by piece: pilot bearing, flywheel, clutch disc, pressure plate",
-      "The transmission gets its release bearing, its shift lever and fresh oil",
-      "The clutch disc wears out by itself, so a new disc is enough when the clutch slips"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "first-streetlight",
-   "version": "0.18.0",
-   "date": "2026-12-29T13:46:53Z",
-   "exe": "First Streetlight.exe",
-   "size": 204176104,
-   "installed": 412790677,
-   "files": [
-    {
-     "url": "https://github.com/yukkerz/YuK-Launcher/releases/download/first-streetlight-0.18.0-locked-20261229134640/first-streetlight-0.18.0.yuk",
-     "size": 204176104,
-     "sha256": "d4172195619d81426651da30ad29b98ce089bb7c263321f032311a4e414cf530"
-    }
-   ],
-   "print": "d7027cd601c86059384a1d5c35890ca9431822ba49a0151d5aa4b4dceb0a52fe",
-   "built": "2026-12-29T13:20:19Z",
-   "name": "First Streetlight",
-   "about": "A city builder that starts from one street lamp.",
-   "color": "#FF9A3D",
-   "order": 7,
-   "notes": [
-    "Police stations, fire stations, clinics, hospitals, schools and colleges now come in all eight building styles and match their district. No two alike stand side by side.",
-    "Police stations have cells. After a year of notice, full cells mean more crime.",
-    "New: a police center with a prison wing and a walled yard, a children's hospital, a university hospital that also teaches and speeds up research, and harbor police on the shore.",
-    "Every one of them comes in three sizes. Click it to upgrade just that one.",
-    "City stats count all of it, with cells, beds and places to learn.",
-    "A new start: the city lies in late dusk until the first street light comes on."
-   ],
-   "locked": true,
-   "page": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/first-streetlight/page.yuk?v=20261229134640",
-   "poster": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/first-streetlight/poster.jpg?v=0.18.0b",
-   "wide": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/first-streetlight/wide.jpg?v=0.18.0b",
-   "icon": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/first-streetlight/icon.png?v=0.18.0b",
-   "history": [
-    {
-     "version": "0.18.0",
-     "title": "More city buildings",
-     "date": "2026-12-29T12:00:00Z",
-     "notes": [
-      "Police stations, fire stations, clinics, hospitals, schools and colleges now come in all eight building styles and match their district. No two alike stand side by side.",
-      "Police stations have cells. After a year of notice, full cells mean more crime.",
-      "New: a police center with a prison wing and a walled yard, a children's hospital, a university hospital that also teaches and speeds up research, and harbor police on the shore.",
-      "Every one of them comes in three sizes. Click it to upgrade just that one.",
-      "City stats count all of it, with cells, beds and places to learn.",
-      "A new start: the city lies in late dusk until the first street light comes on.",
-      "Cars, peeps, trains and boats hardly ever pop in or out in front of you now. They come and go through doors, garages, out of view, or through tunnels at the edge of the map. Builders and visitors still leave at once when a building is finished or torn down.",
-      "Repaired: in every city, the streets around one spot stayed without cars and peeps. Now they have traffic, too.",
-      "Parked ambulances, police cars and buses stand on paving, with a way to the street.",
-      "Power poles keep out of the driveways of city buildings.",
-      "Your cities open as they were. Their old stations keep their look and get cells.",
-      "Playing together: you both need version 0.18.0.",
-      "The Windows version has not been tested on a PC yet."
-     ]
-    },
-    {
-     "version": "0.17.0",
-     "title": "Wildlife and nature",
-     "date": "2026-12-28T12:00:00Z",
-     "notes": [
-      "25 kinds of trees that fit the land: palms, olive and orange trees on warm coasts, birches and firs up north. Leafy trees change color and stand bare in winter, and cherry trees bloom in spring.",
-      "Meadows, reeds, water lilies and mushrooms.",
-      "Plant them yourself with the new Nature menu, one by one or by dragging. They never block a building.",
-      "39 kinds of animals, each at its own time of day and year: birds that land on roofs, wires and water, squirrels, foxes, hedgehogs, frogs, turtles, seals, dolphins, butterflies and fireflies.",
-      "The wildlife book notes every kind you have seen.",
-      "Large, connected green areas bring more kinds. Dirt and noise drive them away.",
-      "Nature reserves protect a wood. Bird houses and bee hives help birds and bees.",
-      "Woods cool the homes near them and hold back rain. City stats and two new maps show all of it.",
-      "Repaired: AMD FSR 1 never ran before. Now it does, so Medium and Low are sharper.",
-      "Repaired: shadows on Low. Until now, \"Low\" drew none at all. \"Surfaces up close\" also has a real Low now, which needs less memory.",
-      "Repaired: headlights no longer go out when you pause at night.",
-      "If a big city runs slowly and you never picked a quality, the game first draws fewer peeps and cars far away. All of them still live in the city.",
-      "Repaired: the picture no longer stops for a moment when winter begins or when a new city is saved for the first time.",
-      "On Medium, the longest stop while you fly over a huge city is about half as long as before.",
-      "Ferns, flowers and fuller trees near the camera take more work. On High, forests up close run up to about 18% slower than in 0.16.0, still at about 75 pictures a second on an M3 Pro in 4K. A huge city is about 4% slower on High and 7% on Medium. On High, a flight over it has a few more short stops than before: about 4 instead of 2 in half a minute, the longest up to 0.07 seconds.",
-      "Your cities open as they were, and get the new trees as well.",
-      "Playing together: you both need version 0.17.0.",
-      "The Windows version has not been tested on a PC yet."
-     ]
-    },
-    {
-     "version": "0.16.0",
-     "title": "Spruce up the city",
-     "date": "2026-12-27T12:00:00Z",
-     "notes": [
-      "A dancing fountain on the water, in three sizes. At night it is lit in many colors.",
-      "Big letters on the hillside with the name of your city, or with words of your own.",
-      "A drone stage. Drones draw pictures in the night sky: start a show yourself every few months, and on the city's birthday there is one for free.",
-      "A statue of the mayor. It turns to gold when 100,000 peeps live in your city.",
-      "A hedge maze, a skate park, an ice rink that is for roller skates in summer, and streets full of blossom trees.",
-      "Paper lanterns rise on your city's birthday, and northern lights shine on clear winter nights.",
-      "In some summers a giant rubber duck visits a city with a seaport.",
-      "Artists paint the walls of a district, and every district can have its own look.",
-      "Search for a number, look at long graphs, and put two numbers or two years side by side.",
-      "One click shows on the map where a number comes from.",
-      "Homes are green, shops blue and factories yellow, and a new map view shows all of them.",
-      "An area fills exactly the tiles you draw.",
-      "Parking lots get chargers, and then a second floor with a ramp.",
-      "Every bus and tram stop can be upgraded: first lights and a board that says when the next one comes, then a glass hall. More peeps walk to it, and the wait feels shorter.",
-      "If you like, upgrade everything of one kind at once. You see the whole price first.",
-      "\"Upscaling\" in Settings: the game draws fewer dots, which is faster. AMD FSR 1 was meant to make them sharp again, but by mistake it never ran in this version. Version 0.17.0 repairs that.",
-      "\"Less motion\" keeps fountains, lights and drones still, too.",
-      "Buses at the end of their line turn round where there is room, no longer between two shelters.",
-      "The save of every January is much quicker. Only the first one after you start the game still makes the picture stop for a very short moment.",
-      "Your cities open as they were.",
-      "Playing together: you both need version 0.16.0.",
-      "The Windows version has not been tested on a PC yet."
-     ]
-    },
-    {
-     "version": "0.15.0",
-     "title": "Big buildings, eight styles and places to park",
-     "date": "2026-12-27T12:00:00Z",
-     "notes": [
-      "New neighborhoods grow in a style of their own: old brick, porches, seaside, stepped towers, lodges, modern, lofts or green. In City hall you can pick the style of a district yourself.",
-      "Every style has 40 different homes, 40 shops and 40 factories in each size, 6,720 new models in all. The same model never stands beside, behind or across the street from itself.",
-      "Shops show what they are: 28 kinds, with their own signs, windows and roofs, and gas stations.",
-      "Your cities keep the buildings they have. Only where two of the same touched, one of them changes.",
-      "Market hall, great library, observatory, city museum, grand mall, concert hall, great aquarium, glass garden, grand hotel, grand central station, convention center and twin skyscrapers.",
-      "The grand bridge, for a city that is big enough: build a straight road over water, 6 to 40 tiles long, and click it.",
-      "A parking road with meters on both sides, two tiles wide. You set the price in the budget.",
-      "Parking lots and garages for places where many peeps come by car. They fill up before a match at the stadium and empty after it. 32 lots and 36 garages, all different.",
-      "Every number of your city in one window with nine themes, from peeps and money to nature and records. Press Shift+K. The city writes its numbers down every month from now on.",
-      "Click a line of the budget to see it for every year.",
-      "Click \"Credits\" on the start screen or in Settings: they roll over the city at night, and one street lamp after another goes on. All license texts are there, too.",
-      "\"Less motion\" in Settings keeps the start screen still and shows the credits as a list.",
-      "Avenues have real trees in the middle, and street lamps go dark where there is no power.",
-      "Bus and tram lines say how often somebody comes by.",
-      "Trains give a crossing free sooner, trucks and peeps let each other pass, and long rows of waiting cars clear up better.",
-      "Streets sound like what they are: tables outside by day, squares and bars in the evening, and a wide avenue where many cars drive.",
-      "When you quit, the game is gone after about a second, and your city is saved before that.",
-      "Playing together: you both need version 0.15.0.",
-      "The Windows version has not been tested on a PC yet."
-     ]
-    },
-    {
-     "version": "0.14.1",
-     "title": "Whole walls, and Windows again",
-     "date": "2026-12-26T12:00:00Z",
-     "notes": [
-      "Some tall buildings that stand on two legs like a gate showed white pieces and a second set of windows in their lower part. Their walls are whole again. All 1,520 models were gone through, and a few smaller spots of this kind are gone, too: windows behind doors, behind signs and in corners.",
-      "There is a version for Windows again, with everything that is new since 0.12.1.",
-      "Playing together: you both need version 0.14.1. A Mac and a PC can play with each other."
-     ]
-    },
-    {
-     "version": "0.14.0",
-     "title": "The main road, and slim menus",
-     "date": "2026-12-26T12:00:00Z",
-     "notes": [
-      "Every new map has a main road from edge to edge, each time in another place, with bridges over the water. It is an avenue from the start.",
-      "It belongs to the land: you can't build on it, widen it or take it away, and nobody has a front door on it. Lead your own streets off it wherever you like.",
-      "Moving trucks and deliveries come over it. A new town grows once a street joins it to the main road. The game shows you how, and warns you when a part of the town is cut off.",
-      "Your cities from before stay exactly as they are, and so does the big city.",
-      "The bars at the top and at the bottom are thin now, and show more of your city. The bar at the bottom grows when you point at it. Names stay on the buttons, and Settings still has the size.",
-      "Street lights, your cities and the settings for day and night have their place in them, too.",
-      "The game begins in the dark. One street lamp goes on, then the next one down the road, and so the light runs from lamp to lamp until the whole city shines. The last click lights the logo.",
-      "Any key skips it. The next starts show a short version, and Settings turns it off.",
-      "While Discord is open, your friends there see the days, the money and the peeps of your city, and nothing else. Settings has the switch.",
-      "The app, its folder and its saves are now called First Streetlight, too. Your cities and settings from before come along by themselves at the first start. They are copied: the old ones stay where they are, and the old version still plays them.",
-      "Cars, trucks, buses, trams and trains no longer drive through each other or through peeps. They wait until their whole way through a crossing is free. Buses and trams stop at red, too.",
-      "Trucks and buses turn round only where there is room for it, and there are more kinds and colors of cars on the road at the same time.",
-      "In spring, about one in four leafy trees blossoms, and needle trees stay green.",
-      "Playing together: you both need version 0.14.0."
-     ]
-    }
-   ],
-   "mac": {
-    "version": "0.18.0",
-    "date": "2026-12-29T13:46:20Z",
-    "exe": "First Streetlight.app",
-    "size": 196502648,
-    "installed": 393893806,
-    "files": [
-     {
-      "url": "https://github.com/yukkerz/YuK-Launcher/releases/download/first-streetlight-mac-0.18.0-locked-20261229134611/first-streetlight-mac-0.18.0.yuk",
-      "size": 196502648,
-      "sha256": "26aa5dddc545be6d7e9dcfe6a2c43d66c915e8c4ff1a89737ca52ae09ffc6c06"
-     }
-    ],
-    "print": "7c615cf18308e46c85bb65a8f432f2a3a101c5bc0ca52c57ed80123f4c40d1ca",
-    "built": "2026-12-29T13:37:29Z"
-   }
-  }
- ],
- "unlock": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/unlock.json",
- "launcher": {
-  "version": "5.37",
-  "url": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/7b98adc0d750c2962e555f7850b52b7867d3c167/YuK-Launcher.zip",
-  "size": 535189,
-  "sha256": "cb8043e1a42df5e0289992108aa331c980a93a8b6d3e63e15bebac1ea09eb63f",
-  "archive": true,
-  "notes": [
-   "The launcher has its own friends list and chat now. Discord is gone.",
-   "Ask to join a friend's game, in games that support it.",
-   "Text fields are bigger and easier to read."
-  ]
- },
- "mac": {
-  "version": "5.37",
-  "url": "https://raw.githubusercontent.com/yukkerz/YuK-Launcher/4262c7720441374a98c579033ad234110e2ac150/YuK-Launcher-mac.zip",
-  "size": 27567539,
-  "sha256": "6db321d145d8e48def4fa1c47d177d98c07e3308e7f067b2e4d71b97511ed445",
-  "notes": [
-   "The first launcher for Mac, with friends list and chat."
-  ]
- }
-}
+{"format":1,
+"games":[{"id":"shred-happens",
+"name":"Shred Happens",
+"about":"The RAM shredding game, for you and a friend.",
+"color":"#F2604F",
+"order":8,
+"version":"1.0.284",
+"date":"2026-12-29T17:23:25Z",
+"exe":"Shred Happens.exe",
+"size":770851688,
+"installed":935136533,
+"files":[{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/shred-happens-1.0.284-locked-20261229172135/shred-happens-1.0.284.yuk",
+"size":770851688,
+"sha256":"d6954d146a60304f49347acd547a72ad2b4e9e08a2ae7e745adb5a8e4616b5ec"}],
+"notes":["Friends can ask in the YuK Launcher to join your game. \"Ann wants to join\" shows up small at the right edge, and the game goes on.","Say yes with Y or no with N, hold D-pad up or down on a controller, or click it while the menu is open.","After your yes, your friend goes straight into your game without typing a code.","If you are playing and a friend lets you in, the game asks before it leaves your own.","It works when the game is started from the YuK Launcher and you host a game. Codes still work as before.","Altman's vault has its missing pieces of wall now, on both sides of the round door. You could see the meadow there."],
+"locked":true,
+"page":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/shred-happens/page.yuk?v=20261229172135",
+"poster":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/shred-happens/poster.jpg?v=1.0.284b",
+"wide":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/shred-happens/wide.jpg?v=1.0.284b",
+"icon":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/shred-happens/icon.png?v=1.0.284b",
+"history":[{"version":"1.0.284",
+"title":"Ask to join",
+"date":"2026-12-29T12:00:00Z",
+"notes":["Friends can ask in the YuK Launcher to join your game. \"Ann wants to join\" shows up small at the right edge, and the game goes on.","Say yes with Y or no with N, hold D-pad up or down on a controller, or click it while the menu is open.","After your yes, your friend goes straight into your game without typing a code.","If you are playing and a friend lets you in, the game asks before it leaves your own.","It works when the game is started from the YuK Launcher and you host a game. Codes still work as before."]},{"version":"1.0.283",
+"title":"The vault is closed",
+"date":"2026-12-28T12:00:00Z",
+"notes":["Altman's vault has its missing pieces of wall now, on both sides of the round door. You could see the meadow there.","The loudspeaker in the vault stands on one whole pole, in the corner beside the door."]},{"version":"1.0.282",
+"title":"Right for one to four players",
+"date":"2026-12-28T12:00:00Z",
+"notes":["Machines, robot helpers and loads adjust to the number of players, in both levels. Alone you get the most help in Server Hall, and four friends get the most in the GPU Factory.","It follows at once when a friend joins or leaves. A line on the screen says what changed, and nobody loses what they carry.","A level takes about as long for one player as for four, a bit over an hour if you know your way around.","A tow train that turns around close to a wall drives straight out again. It used to get held there.","The game has a new icon with both bosses."]},{"version":"1.0.276",
+"title":"Two million graphics cards",
+"date":"2026-12-28T12:00:00Z",
+"notes":["The GPU Factory holds twenty times as many graphics cards: 2,000,000 instead of 100,000. Every room is buried in them.","Cards have the size of real ones now, so you wade through heaps of them.","Everything you carry with holds more, up to 10,000 cards in the Big Bucket, and every machine and belt is faster, up to 800 cards a second.","The hot cards from the robot arms and the test room are giants, and each counts for 15.","A box from a shelf holds 60 cards, a rock in the mine 300, and Sir Render's cards count for 75 each.","Robot arms leave half of a belt free, so you can always put your own load on it.","No heap in Level 2 is too steep to walk or drive out of any more.","JASON! and Sean are in the credits now.","Prices and upgrades of Level 2 grew along. A saved game of Level 2 keeps its money, tools and the share you already cleared."]},{"version":"1.0.268",
+"title":"Last polish in Level 1",
+"date":"2026-12-28T12:00:00Z",
+"notes":["After the showdown the results stand on the right, so you can see Ram Altman walk away.","Bulldozy's blade sits lower, so you see more of the way.","The loudspeaker in the break room no longer hangs in front of a sign.","The clear pipe of Double Trouble stands beside its name.","No more gaps between the floor tiles, in both levels."]},{"version":"1.0.263",
+"title":"Tidying up",
+"date":"2026-12-28T12:00:00Z",
+"notes":["A curtain with the name of the level covers the first moments, and opens as soon as the picture runs smoothly.","The shop only suggests what is better than the tools you already have.","Money signs stay clear of the speech bubble, and small amounts are added up instead of lying on top of each other.","The loudspeaker at the front desk no longer hangs in front of the big sign.","In a power cut the lamps of the gold rush and the bulb of the generator are really off.","The labels in the trophy cabinet can be read."]}],
+"print":"8f17cf0de2d41945f745516a759230d69330d462102d61dd23803749024969b6",
+"built":"2026-12-29T16:42:34Z"},{"id":"original-sinz",
+"version":"0.12.1",
+"date":"2026-12-29T20:43:35Z",
+"exe":"Original Sinz.exe",
+"size":4559256792,
+"installed":5271437451,
+"files":[{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/original-sinz-0.12.1-locked-20261229203823/original-sinz-0.12.1.yuk.001",
+"size":1992294400,
+"sha256":"3085af73bbbbf6a0f407bd2dcb862ff5fecf97abe0f142e8fd81691b0176c823"},{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/original-sinz-0.12.1-locked-20261229203823/original-sinz-0.12.1.yuk.002",
+"size":1992294400,
+"sha256":"80744cd2e4fe908c24b320ebbafe00e95c40d26c8d78541adbbc6f02b9bf4232"},{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/original-sinz-0.12.1-locked-20261229203823/original-sinz-0.12.1.yuk.003",
+"size":574667992,
+"sha256":"16b0b3403a1df73080b432265b87cd4ebba8043be14f6514b8339aae87f69e20"}],
+"name":"Hellstrung",
+"about":"Chris fights down through the circles of hell with a guitar.",
+"color":"#FF5252",
+"order":1,
+"notes":["Join a friend from YuK Launcher: ask there, your friend gets a small question at the edge of the screen and says yes or no, and you are in. No code to type","Say yes or no without stopping the fight: Y and N, the View button and a press on the left stick, or a click","Everybody who plays together online needs the same version","New names in the special thanks: Chris, Colton, Lauren, JASON!","The fourth circle: Greed. A bank as large as a city, five places on a road of two and a half kilometers","Everything down here has a weight. Gold makes you slower and your blows harder, and you can throw it: the dead run after it"],
+"locked":true,
+"page":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/original-sinz/page.yuk?v=20261229203823",
+"poster":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/original-sinz/poster.jpg?v=0.12.1b",
+"wide":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/original-sinz/wide.jpg?v=0.12.1b",
+"icon":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/original-sinz/icon.png?v=0.12.1b",
+"history":[{"version":"0.12.1",
+"title":"",
+"date":"2026-12-29T12:00:00Z",
+"notes":["Join a friend from YuK Launcher: ask there, your friend gets a small question at the edge of the screen and says yes or no, and you are in. No code to type","Say yes or no without stopping the fight: Y and N, the View button and a press on the left stick, or a click","Everybody who plays together online needs the same version","New names in the special thanks: Chris, Colton, Lauren, JASON!"]},{"version":"0.12.0",
+"title":"",
+"date":"2026-12-28T12:00:00Z",
+"notes":["The fourth circle: Greed. A bank as large as a city, five places on a road of two and a half kilometers","Everything down here has a weight. Gold makes you slower and your blows harder, and you can throw it: the dead run after it","Three contracts at the start, signed with blood. Each gives a great power and takes something for it. Nobody has to sign","Six new monsters: the Miser, the Spender who throws his own arms, the Debt Collector who comes for the heavy ones, the Pusher and his boulder, the Strongbox among the safes, the Gilded","Gates that open for weight, boulders across the road, pillars of coin that carry you away, presses that make coins out of whoever stands under them","The great dial: strike the wheel and the floor turns with you on it. Mind the green light","Red-hot rails over melted gold: hang on, and swing over before the iron burns through your strings","The Auctioneer sells the floor under your feet, piece by piece","A new boss: Plutus, the Hoard. Everything ever stolen lies on him, and a mast sticks in his back","A new guitar: The Wolf. Its chord bites one of them, shakes him and throws him at the others","Heavy Metal, a new move at the amps: your chord turns you to iron","Who has learned everything can buy a full solo at an amp for gold","The Fourth Head fetches: throw it an arm or a leg and it digs where it lands"]},{"version":"0.11.0",
+"title":"",
+"date":"2026-12-28T12:00:00Z",
+"notes":["The third circle: Gluttony. A drowned feast under freezing rain, five places on a road of two and a half kilometers","The dead here eat. They run for what lies on the ground, grow from it, and leave clean bones behind that stay","Six new monsters: the Maw Hound, the Bloater that bursts, the Waiter, the Mudlier in the mud, the Carver and the Tallow with his burning fat","The Hog King waits halfway, on a throne of leftovers","A new boss: Cerberus. Three heads, three ways to bite, one chain. Feed him the wrong thing and he chokes","A new guitar in a chest that breathes: The Ribcage. Its blows leave splinters, and a chord makes them all burst","String Hook: the strings pull you across pits, small monsters to you, and you to the big ones","The table of the banquet tips when one of its legs breaks, and everything on it slides off","The floor of the kitchen is a mill. It opens on a slow count, for you and for the dead","The Fourth Head: what is left of Cerberus hops after you, and where it finds a body it digs up a string for you","The game no longer listens to music from other programs. Its own songs and yours in the folder \"My songs\" play as before","The credits roll by, so every name is seen","Bosses and small helpers no longer lose parts of themselves when a circle is opened a second time"]},{"version":"0.10.0",
+"title":"",
+"date":"2026-12-28T12:00:00Z",
+"notes":["The second circle: Lust. A ruined city on the edge of a storm, a road of two and a half kilometers through five places","The storm blows across the road: wait for it, jump with it, and it carries you over the gaps","Six new monsters: grown together, skin on the wind, a flock of birds, the one behind the curtain, the one with the bell, the one with the ribbon","Minos, the judge, waits halfway through the first place. His tail lies around you and closes in","A new boss: the Storm Bride, in two forms","A new guitar with two necks, the Twin Neck: its power slam hits in front and behind","Feedback Jump: a second jump from the howl of the strings, learned from Minos","Torn curtains wrap the dead and carry them off, broken lamps set the cloth on fire, and limbs fly in the storm","How it all began: a new opening shows Chris's last concert and his fall to the gate of Hell. Any button skips it","Play and Start over let you begin in any circle you have reached","Friends online fall along into the next circle, nobody has to join again","Start over: this circle only, or the whole descent","Each circle has its own colors, music and air"]},{"version":"0.9.1",
+"title":"",
+"date":"2026-12-28T12:00:00Z",
+"notes":["Patrick, Colt and Lauren hold their weapons the way they really would. They walk like musicians, and take a fighting hold with the first blow.","Each of the three now has three moves of their own: a row of blows, a slam and their instrument.","Patrick, bass: two wide chops with both blades, the coffin dropped into the floor, and a low note that pulls monsters to him.","Colt, drums: right, left, right and a roll all around him, both clubs at once, and rings of fire drummed out of the floor.","Lauren, vocals: two long sweeps and a stab, a full circle with the whole stand, and a scream that stuns everything in front of her.","Their instruments are ready sooner than the lightning of Chris, because they are smaller.","The amps tell each of them what an upgrade does for their own moves.","Their own ways to get away: Patrick charges behind the coffin and shoves small monsters aside, Colt does a drum roll head over heels, Lauren whirls around her stand.","Their own jumps and parries, made from their instruments. Chris keeps his knee slide.","Whoever joins in the main menu falls out of the sky and lands beside Chris.","Start with friends, and all of you fall into Hell together in the loading screen.","Join in the middle of a game, on the same screen or online: everything stands still, the new one picks who they are, falls in beside Chris, and then it goes on.","Hell gets a little harder with each one who joins, and easier again when somebody leaves.","When Chris plugs into an amp, Patrick, Colt and Lauren each get a power-up of their own, picked by chance. They get them only there.","New power-ups for the three: a deeper low note, wider rings of fire, a wider scream and more.","Big shakes are felt in every controller again, not only in the first one."]},{"version":"0.9.0",
+"title":"",
+"date":"2026-12-28T12:00:00Z",
+"notes":["Online play: open a game and give your friends the six letters, or join with theirs. Up to four players, each on their own computer. No account and no login.","Friends can come in the middle of a game and go home when they want.","The song builds up as you fight: first the drums, then the bass, then the guitars.","Near death the song sinks under water, the world goes pale, and you hear your heart.","A perfect parry stops the song for a breath, and then it comes back hard.","Hell moves with the drums: the lamps, the blood, the stones and the dead.","With friends, every player is one instrument. When somebody goes down, the band loses it until they are up again.","Your own songs: put them in the folder \"My songs\" and the game plays and follows them.","The sound settings let you pick whose songs play and how much Hell moves with them.","When a wall or a roof hides a fighter, they show through in their own color."]}],
+"print":"8acb8783939979952424dbaf4a366529a603bf27324bcff7827ccb6e045a5c67",
+"built":"2026-12-29T17:09:52Z",
+"mac":{"version":"0.12.0",
+"date":"2026-12-29T13:51:19Z",
+"exe":"Hellstrung.app",
+"size":4498344424,
+"installed":5167214317,
+"files":[{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/original-sinz-mac-0.12.0-locked-20261229134737/original-sinz-mac-0.12.0.yuk.001",
+"size":1992294400,
+"sha256":"a4506ec3a3a1e72a62ae5ede5d796148271291f448d41afd0de94fd77c6f71b1"},{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/original-sinz-mac-0.12.0-locked-20261229134737/original-sinz-mac-0.12.0.yuk.002",
+"size":1992294400,
+"sha256":"3559c3842c8e4718e3ebc2e4a8f1fec79bbb469727a469cb8b40a9de952d5d9a"},{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/original-sinz-mac-0.12.0-locked-20261229134737/original-sinz-mac-0.12.0.yuk.003",
+"size":513755624,
+"sha256":"c47d3425f69eb6a8fdfdfedb7fd12b59aaee0211a12693fb1ff87eec952fda3c"}],
+"print":"463e27a2a1f2122e70ee69d48b7a7b2cd34c05c50baab9855895b4285644b7b8",
+"built":"2026-12-29T13:40:01Z"}},{"id":"taba-steamer",
+"version":"0.5.0",
+"date":"2026-12-28T21:45:14Z",
+"exe":"Dumpling Pusher.exe",
+"size":299193576,
+"installed":456543171,
+"files":[{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/taba-steamer-0.5.0-locked-20261228214453/taba-steamer-0.5.0.yuk",
+"size":299193576,
+"sha256":"038b42cb46fef9eded52e3dfff8beb44e67d5d39c533e31daa0c2499188a824b"}],
+"name":"Dumpling Pusher",
+"about":"A full-size coin pusher run by squishy dumplings. Push all nine cards over the edge before your coins run out.",
+"color":"#FF6B4A",
+"order":12,
+"notes":["Ten calm lofi songs by HoliznaCC0. Every machine starts with its own song, then the others play in a new order.","Songs fade into each other and are all equally loud.","Settings, Sound: shuffle all songs, keep one, pick another one, or go back to the old plucked tune.","Coins, gold and steel shine without ray tracing too. Each machine now reflects its own lamps and lit strips.","The lamp no longer hides the squishy's face on a card you win.","The right button names for PlayStation 4, PlayStation 5 and Steam controllers, next to Xbox and Nintendo."],
+"locked":true,
+"page":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/taba-steamer/page.yuk?v=20261228214453",
+"poster":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/taba-steamer/poster.jpg?v=0.5.0b",
+"wide":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/taba-steamer/wide.jpg?v=0.5.0b",
+"icon":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/taba-steamer/icon.png?v=0.5.0b",
+"history":[{"version":"0.5.0",
+"title":"Chill music",
+"date":"2026-12-28T12:00:00Z",
+"notes":["Ten calm lofi songs by HoliznaCC0. Every machine starts with its own song, then the others play in a new order.","Songs fade into each other and are all equally loud.","Settings, Sound: shuffle all songs, keep one, pick another one, or go back to the old plucked tune."]},{"version":"0.4.1",
+"title":"Button names and a better Auto picture",
+"date":"2026-12-28T12:00:00Z",
+"notes":["Coins, gold and steel shine without ray tracing too. Each machine now reflects its own lamps and lit strips.","The lamp no longer hides the squishy's face on a card you win.","The right button names for PlayStation 4, PlayStation 5 and Steam controllers, next to Xbox and Nintendo.","A controller that Steam shows twice no longer counts every button double.","Auto picks with speeds measured on a real graphics card.","The help line no longer covers the coin counter or the tilt meter, and the last line on the Graphics page can be read."]},{"version":"0.4.0",
+"title":"Controller and automatic picture",
+"date":"2026-12-28T12:00:00Z",
+"notes":["Controller: small moves of the stick aim finely, and there is a dead zone setting.","Choose your own controller buttons in Settings, on the new Controller page.","Button names for Xbox, PlayStation and Nintendo controllers. The game picks them by itself, or you choose.","The help texts and the menus show the controller buttons while you play with one.","Tilt golden cards with a stick, and pick the spot to squish with the right stick.","The pause button also closes the pause menu. The game pauses when the controller disconnects.","Changing a key can be cancelled with the controller.","New picture quality choice: Auto. It picks the best picture for your computer and gets lighter by itself if the game stays slow in the first minutes. Change a quality setting yourself and Auto turns off.","Ray tracing is off until you turn it on. Settings you already had stay as they are."]},{"version":"0.3.1",
+"title":"DLSS and FSR",
+"date":"2026-12-27T12:00:00Z",
+"notes":["NVIDIA DLSS and AMD FSR are really switched on now. Before this version, choosing one of them ran Unity's own upscaler instead.","AMD FSR takes over by itself when DLSS isn't there. You can still choose either in Settings.","The frame counter also shows which upscaler is running."]},{"version":"0.3.0",
+"title":"Seven new ideas",
+"date":"2026-12-27T12:00:00Z",
+"notes":["Boss Bao: a giant grumpy bao lands on your coins. Bonk it off the edge before it falls asleep, and it bursts into prizes.","Squishy party: for half a minute your coins turn into squishies. Two of the same kind that touch become one bigger, rarer squishy.","Coin tower: a tower of coins builds up on the table and then comes down.","Shove the machine with Q, E and W, or the right mouse button. Shove too hard and it locks for 8 seconds.","Wipe the steam: the glass fogs up after a giant steamer opens. Wipe it and find three golden buns.","Secret golden cards: steam three copies of a card together, in My cards.","Hungry customers: a guest at the counter asks for something. Push it over the edge for a tip.","New in the menu: My cards and Credits.","The table starts calmer, so fewer coins fall by themselves.","The cat ears of two little guests on Space Cat don't float any more.","The game closes in a cleaner way."]},{"version":"0.2.1",
+"title":"Dumpling Pusher",
+"date":"2026-12-26T12:00:00Z",
+"notes":["The game has a new name: Dumpling Pusher. Your saved game comes along."]}],
+"print":"91d5118aad0891e39f0543c34b6c9ecc880f974e6bce27f16158fe1304e5ab62",
+"built":"2026-12-28T21:17:13Z"},{"id":"roguelike-pinball",
+"version":"0.7.1.2",
+"date":"2026-12-29T20:53:13Z",
+"exe":"Tilt Worlds.exe",
+"size":193685800,
+"installed":312210485,
+"files":[{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/roguelike-pinball-0.7.1.2-locked-20261229205058/roguelike-pinball-0.7.1.2.yuk",
+"size":193685800,
+"sha256":"f587500ce272ef8197ae3fb5abb79ed4969d3859fd7f4c1b772c0f189567471b"}],
+"name":"Tilt Worlds",
+"about":"A single-player pinball roguelike through five worlds: water, beach, space, volcano and neon city.",
+"color":"#3FD0C4",
+"order":10,
+"notes":["A little less work for the processor on every table: flat lines and sockets on the board no longer cast a shadow that nobody could see.","A new last world: the sky. Five tables above the clouds, each at its own time of day, take the place of the neon city.","Rainbow's End: shoot through the flocks of swallows until it rains, burst the big drops, then ride the rainbow.","Wild Geese: wake the sleeping geese, catch up with them in the air and find their nest.","Floating Islands: bump islands together under their waterfalls and shake the apples off the great tree.","Thunderhead: hit the glowing tree before the lightning does, and ride the tornado. A thunderstorm with lightning goes on in the clouds far below; the setting \"Shake and flashes\" calms it down."],
+"locked":true,
+"page":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/roguelike-pinball/page.yuk?v=20261229205058",
+"poster":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/roguelike-pinball/poster.jpg?v=0.7.1.2b",
+"wide":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/roguelike-pinball/wide.jpg?v=0.7.1.2b",
+"icon":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/roguelike-pinball/icon.png?v=0.7.1.2b",
+"history":[{"version":"0.7.1.2",
+"title":"",
+"date":"2026-12-28T12:00:00Z",
+"notes":["A little less work for the processor on every table: flat lines and sockets on the board no longer cast a shadow that nobody could see."]},{"version":"0.7.0",
+"title":"",
+"date":"2026-12-28T12:00:00Z",
+"notes":["A new last world: the sky. Five tables above the clouds, each at its own time of day, take the place of the neon city.","Rainbow's End: shoot through the flocks of swallows until it rains, burst the big drops, then ride the rainbow.","Wild Geese: wake the sleeping geese, catch up with them in the air and find their nest.","Floating Islands: bump islands together under their waterfalls and shake the apples off the great tree.","Thunderhead: hit the glowing tree before the lightning does, and ride the tornado. A thunderstorm with lightning goes on in the clouds far below; the setting \"Shake and flashes\" calms it down.","The North Wind, the new last boss, is a face of blue ice. It blows the ball about, draws it into its mouth and storms over the table.","Realistic clouds drift around and below the tables, from small scraps to huge towers, each at its own slow pace. A fast ball pushes the near ones aside.","Flocks, leaves, petals and snowflakes on the tables scatter when the ball rolls through them.","Geese, owls, swallows and a stork live up there."]},{"version":"0.6.2",
+"title":"",
+"date":"2026-12-28T12:00:00Z",
+"notes":["The ball stirs up its world wherever it rolls: ripples, foam and sand on the beach, stardust that swirls aside in space, and lava that cracks open and glows in the volcano, with embers and ash. The lava lake below glows along, and rocks in space make way for a fast ball.","The ball is easier to see in the volcano and on The Star Eater."]},{"version":"0.6.1",
+"title":"",
+"date":"2026-12-28T12:00:00Z",
+"notes":["New music: calm pieces without words, one for the menu and one for each world. They fade into each other, and a world's music goes on where it stopped.","The rising notes of a chain fit the music of each world."]},{"version":"0.6.0",
+"title":"",
+"date":"2026-12-28T12:00:00Z",
+"notes":["Small creatures live on every table: garden eels, crabs, robots, salamanders and cats. They watch the ball, duck when it rushes past, and wake up when it comes close. Wake all of them for a bonus.","The world around the table notices the game: fish and crabs flee from a fast ball, jellyfish light up, gulls climb, rocks drift off, lava spits, and the signs of the city flash.","Busier tables: a second ball comes when a table changes, and when you catch three prizes in an event. Both are safe for the first 15 seconds.","An event about once a minute: silver fish, a gust with parasols, a meteor shower, an eruption, or drones that drop parcels.","Chain reactions: every fifth hit runs on to its neighbors, and each of them pays.","The pads beside the lower flippers light up after a few hits and throw the ball to the top.","Something new that moves on all 25 tables, from toy knights and tin ducks to a comet, a mine cart and a claw machine.","The first tables ask for more points, because there is more to hit."]},{"version":"0.5.6",
+"title":"",
+"date":"2026-12-28T12:00:00Z",
+"notes":["The cards you choose from after a table are new: a picture on every card, and all words fit and can be read.","Automatic picture: the game chooses the settings for your computer, watches the first minutes, and makes the picture lighter if it runs too slowly. Turn it on or off in the settings. Anything you chose yourself stays.","Beach and water worlds: less work for the graphics card, most of all on the beach."]}],
+"print":"f84a2053f13700f3cee229fb7fcf94b6b637d551757d12f042cf2999eca752ee",
+"built":"2026-12-29T00:08:51Z"},{"id":"weapon-crafter",
+"version":"0.2.0",
+"date":"2026-12-27T17:11:05Z",
+"exe":"Second Hand Arms.exe",
+"size":1620994856,
+"installed":1848634902,
+"files":[{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/weapon-crafter-0.2.0-locked-20261227170954/weapon-crafter-0.2.0.yuk",
+"size":1620994856,
+"sha256":"a498d01d032239c82c44bc913ea20e58e1ccdcb1180859595478deae84593509"}],
+"name":"Second Hand Arms",
+"about":"A used gun shop. Buy, haggle, mend and sell from behind the bars.",
+"color":"#E0B25C",
+"order":6,
+"notes":["The game is now called Second Hand Arms. Your saves and settings carry over.","New arms and hands. They can't bend the wrong way any more, and they hold the gun, the magazine and the tools.","You look at what your hands do, so the gun stays in view while you turn, load and work it.","Loading rounds by hand is held like in real life and no longer gets stuck.","At the bench both hands do the work: one holds the gun, the other the screwdriver, wrench, brush or cloth.","When you turn a gun in your hands and one arm gets to its end, the other hand takes over more often."],
+"locked":true,
+"page":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/weapon-crafter/page.yuk?v=20261227170954",
+"poster":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/weapon-crafter/poster.jpg?v=0.2.0b",
+"wide":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/weapon-crafter/wide.jpg?v=0.2.0b",
+"icon":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/weapon-crafter/icon.png?v=0.2.0b",
+"history":[{"version":"0.2.0",
+"title":"Second Hand Arms",
+"date":"2026-12-27T12:00:00Z",
+"notes":["The game is now called Second Hand Arms. Your saves and settings carry over.","New arms and hands. They can't bend the wrong way any more, and they hold the gun, the magazine and the tools.","You look at what your hands do, so the gun stays in view while you turn, load and work it.","Loading rounds by hand is held like in real life and no longer gets stuck.","At the bench both hands do the work: one holds the gun, the other the screwdriver, wrench, brush or cloth.","When you turn a gun in your hands and one arm gets to its end, the other hand takes over more often.","A part you pull off the gun no longer snaps back in on its own.","DLSS and AMD FSR now really run. You choose between them in the settings.","The paper in your hand shows a red mark in the middle of your last group.","Softer evening light at the shop window.","A credits screen names everyone whose work is in the game.","The game closes cleanly and gives the memory of the video card back."]}]},{"id":"print-happens",
+"version":"0.15.1",
+"date":"2026-12-30T00:49:51Z",
+"exe":"Print Happens.exe",
+"size":1111092248,
+"installed":1367081612,
+"files":[{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/print-happens-0.15.1-locked-20261230004856/print-happens-0.15.1.yuk",
+"size":1111092248,
+"sha256":"bc07deab084e9f25ebf988c416d9417c172d3fe8fe9af1d8b80d79ab3e54fc7b"}],
+"name":"Print Happens",
+"about":"Run a 3D printing business, from one room up to a factory.",
+"color":"#A08BFF",
+"order":3,
+"notes":["Changing your look no longer turns you pink","Doorways no longer flicker, and doors no longer cut into walls and frames","Packing is simpler: drag the print into the box, fill it with peanuts, the rest goes by itself","In jobs by hand the labels sit on their things, and clicks land where you point","Swapping a hot end is now one click for each step: screws out, old one off, new one in, screws tight","The postal store really is closed from 8 PM to 8 AM now. A drop box beside its door takes your parcels day and night"],
+"locked":true,
+"page":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/print-happens/page.yuk?v=20261230004856",
+"poster":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/print-happens/poster.jpg?v=0.15.1b",
+"wide":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/print-happens/wide.jpg?v=0.15.1b",
+"icon":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/print-happens/icon.png?v=0.15.1b",
+"history":[{"version":"0.15.1",
+"title":"Doors, boxes and beards",
+"date":"2026-12-29T12:00:00Z",
+"notes":["Changing your look no longer turns you pink","Doorways no longer flicker, and doors no longer cut into walls and frames","Packing is simpler: drag the print into the box, fill it with peanuts, the rest goes by itself","In jobs by hand the labels sit on their things, and clicks land where you point","Swapping a hot end is now one click for each step: screws out, old one off, new one in, screws tight","The postal store really is closed from 8 PM to 8 AM now. A drop box beside its door takes your parcels day and night","Bigger poop bins: buy one at a printer's screen, 12 scoops for $40, then 24 for $120, so you empty it less often","Friends need this version too to play with you"]},{"version":"0.15.0",
+"title":"Save the print",
+"date":"2026-12-29T12:00:00Z",
+"notes":["Printers can now get into trouble in the middle of a long print: the nozzle clogs, or the spool gets tangled. You hear it, the signal light flashes, and a sign shows how long you have","Save it in the first minute and the print is perfect and pays 5% extra. In the half minute after that you can still save it, but it keeps a small flaw and pays 8% less. A flaw never costs you stars","Two ways to save it by hand: heat the nozzle and pull it clean while the print stays on the plate, or lift the loose loops off the spool, slowly","Half of the bad luck of long prints turns into trouble you can save, so somebody who saves every second one loses no more prints than before. An old hot end clogs more often, a nearly empty spool tangles more often","Never in a new shop's first five prints, never in prints under two minutes, and only one printer at a time","Friends can save a print too. \"Prints can fail or get into trouble\" in the settings switches all of it off, and with jobs by hand switched off one press fixes it","A printer in trouble wakes you up from a nap","Friends need this version too to play with you","New and only tried in the game's own tests so far, so tell us if the times and the pay feel right"]},{"version":"0.14.1",
+"title":"Ask to join",
+"date":"2026-12-29T12:00:00Z",
+"notes":["Friends can ask to join your shop from YuK Launcher. While your shop is open to friends over the internet, a small question comes up at the edge of the screen, and you answer with yes or no","Y and N answer it, or up and down on the D-pad. In a menu you can click it","When a friend says yes to you, the game goes straight to their shop. If you are in a shop, it asks you first, and yours is saved","Plays together with version 0.14.0"]},{"version":"0.14.0",
+"title":"Snacks and nozzles",
+"date":"2026-12-28T12:00:00Z",
+"notes":["Eight more things to print and sell: a taco, a ten ton anvil, a sleeping fox, a crab, a chicken with eggs, a game pad, a volcano pencil cup and a camera","A snack machine in the big hall. Two dollars a try, and sometimes it eats your money","An air compressor and a hand truck in the back room, a giant spool in the hall and a delivery scooter on the street","Friends need this version too to play with you"]},{"version":"0.13.1",
+"title":"JASON!",
+"date":"2026-12-28T12:00:00Z",
+"notes":["JASON! now stands big at the very top of the credits","The bins of printer poop and the boxes in the big hall are lighter for your computer","Plays together with version 0.13.0"]},{"version":"0.13.0",
+"title":"Nice things and fuller rooms",
+"date":"2026-12-28T12:00:00Z",
+"notes":["Five new things to buy for your shop: a grandfather clock that shows the shop's time, a train set that runs, a pinball table to look at, a turning mirror ball and a big plant","The back room has a shelf of failed prints, a new sign and a lamp made of spools","The big hall has a crane under the roof, banners, a pellet silo and a table for breaks","The flower stall's white stripes no longer glow","Everybody needs version 0.13.0 to play together","New and only tried in the game's own tests so far, so tell us what feels off"]}],
+"print":"e1e01c28d90dd712e11e129b0807be8ad52c172c437d04277ef8cee1a4ae8c87",
+"built":"2026-12-30T00:17:44Z"},{"id":"the-weight-above",
+"version":"0.1.2",
+"date":"2026-12-28T18:20:05Z",
+"exe":"The Weight Above.exe",
+"size":2069028504,
+"installed":2229396386,
+"files":[{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/the-weight-above-0.1.2-locked-20261228181652/the-weight-above-0.1.2.yuk.001",
+"size":1992294400,
+"sha256":"9ed51488b6384b3eb411c170c26f47fd855af288293432cbe00bd7c1bd198f46"},{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/the-weight-above-0.1.2-locked-20261228181652/the-weight-above-0.1.2.yuk.002",
+"size":76734104,
+"sha256":"bc2e53f94aafe4c89ca29ce56f70374485a4aa8f62ad9d95137d36aae3280858"}],
+"print":"e16131f6f9558002ffe79eac9b76b22b2b2fc204754b31579b07a9c6fc7fc82f",
+"built":"2026-12-28T17:37:22Z",
+"name":"The Weight Above",
+"about":"Deep sea horror in Wexcombe Station, beside a crashed alien ship.",
+"color":"#5CC3D6",
+"order":5,
+"notes":["New players start with \"Auto\": the game picks the picture quality for the graphics card and the screen.","In the first minutes of play Auto makes the picture a little lighter if it runs slowly.","\"Auto\" is in Settings under Display. Changing a picture setting turns it off. Settings you already have stay as they are.","The game now starts from \"The Weight Above.exe\" and has its own icon.","\"How to play\" has a Credits part that names everyone whose sounds, voices, pictures, textures and fonts are in the game. The full list with the licenses is in NOTICE.md beside the game.","The main menu says \"A Yukkerz game\"."],
+"locked":true,
+"page":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/the-weight-above/page.yuk?v=20261228181652",
+"poster":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/the-weight-above/poster.jpg?v=0.1.2b",
+"wide":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/the-weight-above/wide.jpg?v=0.1.2b",
+"icon":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/the-weight-above/icon.png?v=0.1.2b",
+"history":[{"version":"0.1.2",
+"title":"Picture settings that suit your computer",
+"date":"2026-12-28T12:00:00Z",
+"notes":["New players start with \"Auto\": the game picks the picture quality for the graphics card and the screen.","In the first minutes of play Auto makes the picture a little lighter if it runs slowly.","\"Auto\" is in Settings under Display. Changing a picture setting turns it off. Settings you already have stay as they are."]},{"version":"0.1.1",
+"title":"Credits and a proper name",
+"date":"2026-12-27T12:00:00Z",
+"notes":["The game now starts from \"The Weight Above.exe\" and has its own icon.","\"How to play\" has a Credits part that names everyone whose sounds, voices, pictures, textures and fonts are in the game. The full list with the licenses is in NOTICE.md beside the game.","The main menu says \"A Yukkerz game\"."]},{"version":"0.1.0",
+"title":"The Weight Above in Unreal Engine",
+"date":"2026-12-26T12:00:00Z",
+"notes":["The whole story to play through: seven days on the ocean floor and three endings.","It starts on a research platform in the middle of the ocean, with a long ride down in a closed steel pod.","A new ship on the seabed, with a pulse that is not a heartbeat.","The deck, the sky, the sea, the station and its equipment are made anew, and only real deep-sea animals live down there.","Sounds come from where things are, and are muffled in the suit and in the pod.","Three quality levels, up to 4K."]}]},{"id":"brothers-tofu",
+"version":"0.11.1",
+"date":"2026-12-29T16:47:57Z",
+"exe":"BrothersTofu.exe",
+"size":1184647080,
+"installed":1996658223,
+"files":[{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/brothers-tofu-0.11.1-locked-20261229164718/brothers-tofu-0.11.1.yuk",
+"size":1184647080,
+"sha256":"de8df9121f167ffa608b9a7b18b9df680950a95146157b1dfb318a1381b4baf2"}],
+"print":"215e0ee7105db8894da1f146ce9e958d4557326a15302f8dde8976137e5fb1de",
+"built":"2026-12-29T16:27:29Z",
+"name":"Brothers Tofu",
+"about":"Two brothers deliver tofu down a mountain pass and build a Silvia S13 to drift at night.",
+"color":"#4BA3F0",
+"order":4,
+"notes":["Friends can ask in YuK Launcher to join your shop. You answer yes or no in the game, and they come straight in","When a friend lets you in while you are playing, your game asks first and saves before you go","The old garage in the factory town is for sale. Once the neighbors talk well about your repairs, you can buy it from Mr. Hirano","Clean it up yourself: a new fuse, junk to carry out, floors to sweep, rusty shutters to free and boards to pull off the window","Two places for customers' cars in the garage, and the one in your yard at home stays","A two-post lift from Yuki's Tuner Shop, for the first place in the garage. It lifts a car as high as your head"],
+"locked":true,
+"page":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/brothers-tofu/page.yuk?v=20261229164718",
+"poster":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/brothers-tofu/poster.jpg?v=0.11.1b",
+"wide":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/brothers-tofu/wide.jpg?v=0.11.1b",
+"icon":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/brothers-tofu/icon.png?v=0.11.1b",
+"history":[{"version":"0.11.1",
+"title":"Friends at the door",
+"date":"2026-12-29T12:00:00Z",
+"notes":["Friends can ask in YuK Launcher to join your shop. You answer yes or no in the game, and they come straight in","When a friend lets you in while you are playing, your game asks first and saves before you go"]},{"version":"0.11.0",
+"title":"Your own garage",
+"date":"2026-12-28T12:00:00Z",
+"notes":["The old garage in the factory town is for sale. Once the neighbors talk well about your repairs, you can buy it from Mr. Hirano","Clean it up yourself: a new fuse, junk to carry out, floors to sweep, rusty shutters to free and boards to pull off the window","Two places for customers' cars in the garage, and the one in your yard at home stays","A two-post lift from Yuki's Tuner Shop, for the first place in the garage. It lifts a car as high as your head","Three new jobs that need the lift: a new muffler, an oil change and a new handbrake cable","A tire machine and a balancer: pull worn tires off, put new ones on and balance the wheels","Customers' cars can be looked at from below: exhaust, tank, rear axle, oil pan and cables are all there"]},{"version":"0.10.0",
+"title":"The next valley, and cars to repair",
+"date":"2026-12-28T12:00:00Z",
+"notes":["The road goes on past the hot springs: across a new bridge, through a factory town, along the river and through a tunnel back to the lake. The whole map is one big loop now","The factory town has a spinning mill, streets with small shops, a machine shop, a canteen and a diner. An old garage there stands closed","A second gas station by the river, with race fuel. Emi runs it","New customers for tofu: the mill canteen and the river diner","Tetsuo at the machine shop sends out crankshafts, motor blocks and brakes, and orders parts himself","You can hear the river, and the tunnel is dark and quiet: switch your lamps on","New paper map and new small map","Repairs for customers: from day 8 on, once you have made a few part deliveries, neighbors leave a car in your yard with a note under the windshield. It says what the car does, not what is broken","Find the fault yourself: turn the key and listen, press the brake pedal, push down on a corner, turn a wheel by hand, look under the car, open the hood","Ten kinds of jobs with real bolts: brakes, battery, spark plugs, hoses, shocks, headlight bulbs and more. New parts are at the parts store","Good work gets around and pays better. A wrong part or a loose bolt brings the car back two days later, and then you work for nothing","Two brothers can work on the same car","Less work for the processor in the towns and on the roads"]},{"version":"0.9.0",
+"title":"Special delivery",
+"date":"2026-12-28T12:00:00Z",
+"notes":["Car part deliveries with the kei truck, from the third day on. The tuner shop, the junkyard, the tire shop and the paint shop send doors, motors, wheels and more to each other and to people all over the valley","Strap the load down. Loose parts slide around and can fall off the truck, and scratched parts pay less. You can pick them up again","Heavy parts make the truck slower and let it lean more","Rush orders pay more when you are on time","Small parts also fit in the trunk of the Silvara","Good work for Sota earns you a friend's price on parts you still need","Six new parts for the kei truck at Yuki's Tuner Shop: lowering springs, a lift kit, deep-dish wheels, a front lip, a roof visor and roof lamps for the night","Playing together: hand the tofu, a box, a part or the gas can straight to your brother, or take it from him","Playing together: the day ends when both of you go to sleep. One in bed no longer brings the other one home from the road","Your brother walks properly now, also sideways and backwards, and sits in the seat with his hands on the wheel","Automatic picture settings: the game picks what your computer can show smoothly and makes the picture lighter while you play if it has to. Settings you chose yourself stay as they are"]},{"version":"0.8.0",
+"title":"Fill it up",
+"date":"2026-12-27T12:00:00Z",
+"notes":["Both cars burn gas and can run empty. The tanks no longer fill up by themselves overnight","The gas station at the edge of the lake town works: take a nozzle, fill the car, hang the nozzle up again. You pay by the liter","Race fuel for the Silvara: more power, less knock, a cooler motor","Buy a gas can and take 10 liters with you","Out of gas on the road? Call Kenji from the seat and he brings you 5 liters","New traffic: 14 everyday cars, vans and trucks, with a taxi, a small bus and an off-roader with skis on the roof","You can see the people inside them: a driver in every car, and often passengers","The first start picks the picture settings that fit your computer. Settings you saved stay as they are","On a 4K screen the first start also turns on AMD FSR Upscaling, for more frames a second","Ray tracing stays off until you turn it on. If you played an older version, it is switched off once: you can turn it on again in the settings"]},{"version":"0.7.0",
+"title":"Clutch and gearbox",
+"date":"2026-12-27T12:00:00Z",
+"notes":["AMD FSR Upscaling in the graphics settings","The clutch goes together piece by piece: pilot bearing, flywheel, clutch disc, pressure plate","The transmission gets its release bearing, its shift lever and fresh oil","The clutch disc wears out by itself, so a new disc is enough when the clutch slips"]}]},{"id":"first-streetlight",
+"version":"0.18.0",
+"date":"2026-12-29T13:46:53Z",
+"exe":"First Streetlight.exe",
+"size":204176104,
+"installed":412790677,
+"files":[{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/first-streetlight-0.18.0-locked-20261229134640/first-streetlight-0.18.0.yuk",
+"size":204176104,
+"sha256":"d4172195619d81426651da30ad29b98ce089bb7c263321f032311a4e414cf530"}],
+"print":"d7027cd601c86059384a1d5c35890ca9431822ba49a0151d5aa4b4dceb0a52fe",
+"built":"2026-12-29T13:20:19Z",
+"name":"First Streetlight",
+"about":"A city builder that starts from one street lamp.",
+"color":"#FF9A3D",
+"order":7,
+"notes":["Police stations, fire stations, clinics, hospitals, schools and colleges now come in all eight building styles and match their district. No two alike stand side by side.","Police stations have cells. After a year of notice, full cells mean more crime.","New: a police center with a prison wing and a walled yard, a children's hospital, a university hospital that also teaches and speeds up research, and harbor police on the shore.","Every one of them comes in three sizes. Click it to upgrade just that one.","City stats count all of it, with cells, beds and places to learn.","A new start: the city lies in late dusk until the first street light comes on."],
+"locked":true,
+"page":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/first-streetlight/page.yuk?v=20261229134640",
+"poster":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/first-streetlight/poster.jpg?v=0.18.0b",
+"wide":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/first-streetlight/wide.jpg?v=0.18.0b",
+"icon":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/games/first-streetlight/icon.png?v=0.18.0b",
+"history":[{"version":"0.18.0",
+"title":"More city buildings",
+"date":"2026-12-29T12:00:00Z",
+"notes":["Police stations, fire stations, clinics, hospitals, schools and colleges now come in all eight building styles and match their district. No two alike stand side by side.","Police stations have cells. After a year of notice, full cells mean more crime.","New: a police center with a prison wing and a walled yard, a children's hospital, a university hospital that also teaches and speeds up research, and harbor police on the shore.","Every one of them comes in three sizes. Click it to upgrade just that one.","City stats count all of it, with cells, beds and places to learn.","A new start: the city lies in late dusk until the first street light comes on.","Cars, peeps, trains and boats hardly ever pop in or out in front of you now. They come and go through doors, garages, out of view, or through tunnels at the edge of the map. Builders and visitors still leave at once when a building is finished or torn down.","Repaired: in every city, the streets around one spot stayed without cars and peeps. Now they have traffic, too.","Parked ambulances, police cars and buses stand on paving, with a way to the street.","Power poles keep out of the driveways of city buildings.","Your cities open as they were. Their old stations keep their look and get cells.","Playing together: you both need version 0.18.0.","The Windows version has not been tested on a PC yet."]},{"version":"0.17.0",
+"title":"Wildlife and nature",
+"date":"2026-12-28T12:00:00Z",
+"notes":["25 kinds of trees that fit the land: palms, olive and orange trees on warm coasts, birches and firs up north. Leafy trees change color and stand bare in winter, and cherry trees bloom in spring.","Meadows, reeds, water lilies and mushrooms.","Plant them yourself with the new Nature menu, one by one or by dragging. They never block a building.","39 kinds of animals, each at its own time of day and year: birds that land on roofs, wires and water, squirrels, foxes, hedgehogs, frogs, turtles, seals, dolphins, butterflies and fireflies.","The wildlife book notes every kind you have seen.","Large, connected green areas bring more kinds. Dirt and noise drive them away.","Nature reserves protect a wood. Bird houses and bee hives help birds and bees.","Woods cool the homes near them and hold back rain. City stats and two new maps show all of it.","Repaired: AMD FSR 1 never ran before. Now it does, so Medium and Low are sharper.","Repaired: shadows on Low. Until now, \"Low\" drew none at all. \"Surfaces up close\" also has a real Low now, which needs less memory.","Repaired: headlights no longer go out when you pause at night.","If a big city runs slowly and you never picked a quality, the game first draws fewer peeps and cars far away. All of them still live in the city.","Repaired: the picture no longer stops for a moment when winter begins or when a new city is saved for the first time.","On Medium, the longest stop while you fly over a huge city is about half as long as before.","Ferns, flowers and fuller trees near the camera take more work. On High, forests up close run up to about 18% slower than in 0.16.0, still at about 75 pictures a second on an M3 Pro in 4K. A huge city is about 4% slower on High and 7% on Medium. On High, a flight over it has a few more short stops than before: about 4 instead of 2 in half a minute, the longest up to 0.07 seconds.","Your cities open as they were, and get the new trees as well.","Playing together: you both need version 0.17.0.","The Windows version has not been tested on a PC yet."]},{"version":"0.16.0",
+"title":"Spruce up the city",
+"date":"2026-12-27T12:00:00Z",
+"notes":["A dancing fountain on the water, in three sizes. At night it is lit in many colors.","Big letters on the hillside with the name of your city, or with words of your own.","A drone stage. Drones draw pictures in the night sky: start a show yourself every few months, and on the city's birthday there is one for free.","A statue of the mayor. It turns to gold when 100,000 peeps live in your city.","A hedge maze, a skate park, an ice rink that is for roller skates in summer, and streets full of blossom trees.","Paper lanterns rise on your city's birthday, and northern lights shine on clear winter nights.","In some summers a giant rubber duck visits a city with a seaport.","Artists paint the walls of a district, and every district can have its own look.","Search for a number, look at long graphs, and put two numbers or two years side by side.","One click shows on the map where a number comes from.","Homes are green, shops blue and factories yellow, and a new map view shows all of them.","An area fills exactly the tiles you draw.","Parking lots get chargers, and then a second floor with a ramp.","Every bus and tram stop can be upgraded: first lights and a board that says when the next one comes, then a glass hall. More peeps walk to it, and the wait feels shorter.","If you like, upgrade everything of one kind at once. You see the whole price first.","\"Upscaling\" in Settings: the game draws fewer dots, which is faster. AMD FSR 1 was meant to make them sharp again, but by mistake it never ran in this version. Version 0.17.0 repairs that.","\"Less motion\" keeps fountains, lights and drones still, too.","Buses at the end of their line turn round where there is room, no longer between two shelters.","The save of every January is much quicker. Only the first one after you start the game still makes the picture stop for a very short moment.","Your cities open as they were.","Playing together: you both need version 0.16.0.","The Windows version has not been tested on a PC yet."]},{"version":"0.15.0",
+"title":"Big buildings, eight styles and places to park",
+"date":"2026-12-27T12:00:00Z",
+"notes":["New neighborhoods grow in a style of their own: old brick, porches, seaside, stepped towers, lodges, modern, lofts or green. In City hall you can pick the style of a district yourself.","Every style has 40 different homes, 40 shops and 40 factories in each size, 6,720 new models in all. The same model never stands beside, behind or across the street from itself.","Shops show what they are: 28 kinds, with their own signs, windows and roofs, and gas stations.","Your cities keep the buildings they have. Only where two of the same touched, one of them changes.","Market hall, great library, observatory, city museum, grand mall, concert hall, great aquarium, glass garden, grand hotel, grand central station, convention center and twin skyscrapers.","The grand bridge, for a city that is big enough: build a straight road over water, 6 to 40 tiles long, and click it.","A parking road with meters on both sides, two tiles wide. You set the price in the budget.","Parking lots and garages for places where many peeps come by car. They fill up before a match at the stadium and empty after it. 32 lots and 36 garages, all different.","Every number of your city in one window with nine themes, from peeps and money to nature and records. Press Shift+K. The city writes its numbers down every month from now on.","Click a line of the budget to see it for every year.","Click \"Credits\" on the start screen or in Settings: they roll over the city at night, and one street lamp after another goes on. All license texts are there, too.","\"Less motion\" in Settings keeps the start screen still and shows the credits as a list.","Avenues have real trees in the middle, and street lamps go dark where there is no power.","Bus and tram lines say how often somebody comes by.","Trains give a crossing free sooner, trucks and peeps let each other pass, and long rows of waiting cars clear up better.","Streets sound like what they are: tables outside by day, squares and bars in the evening, and a wide avenue where many cars drive.","When you quit, the game is gone after about a second, and your city is saved before that.","Playing together: you both need version 0.15.0.","The Windows version has not been tested on a PC yet."]},{"version":"0.14.1",
+"title":"Whole walls, and Windows again",
+"date":"2026-12-26T12:00:00Z",
+"notes":["Some tall buildings that stand on two legs like a gate showed white pieces and a second set of windows in their lower part. Their walls are whole again. All 1,520 models were gone through, and a few smaller spots of this kind are gone, too: windows behind doors, behind signs and in corners.","There is a version for Windows again, with everything that is new since 0.12.1.","Playing together: you both need version 0.14.1. A Mac and a PC can play with each other."]},{"version":"0.14.0",
+"title":"The main road, and slim menus",
+"date":"2026-12-26T12:00:00Z",
+"notes":["Every new map has a main road from edge to edge, each time in another place, with bridges over the water. It is an avenue from the start.","It belongs to the land: you can't build on it, widen it or take it away, and nobody has a front door on it. Lead your own streets off it wherever you like.","Moving trucks and deliveries come over it. A new town grows once a street joins it to the main road. The game shows you how, and warns you when a part of the town is cut off.","Your cities from before stay exactly as they are, and so does the big city.","The bars at the top and at the bottom are thin now, and show more of your city. The bar at the bottom grows when you point at it. Names stay on the buttons, and Settings still has the size.","Street lights, your cities and the settings for day and night have their place in them, too.","The game begins in the dark. One street lamp goes on, then the next one down the road, and so the light runs from lamp to lamp until the whole city shines. The last click lights the logo.","Any key skips it. The next starts show a short version, and Settings turns it off.","While Discord is open, your friends there see the days, the money and the peeps of your city, and nothing else. Settings has the switch.","The app, its folder and its saves are now called First Streetlight, too. Your cities and settings from before come along by themselves at the first start. They are copied: the old ones stay where they are, and the old version still plays them.","Cars, trucks, buses, trams and trains no longer drive through each other or through peeps. They wait until their whole way through a crossing is free. Buses and trams stop at red, too.","Trucks and buses turn round only where there is room for it, and there are more kinds and colors of cars on the road at the same time.","In spring, about one in four leafy trees blossoms, and needle trees stay green.","Playing together: you both need version 0.14.0."]}],
+"mac":{"version":"0.18.0",
+"date":"2026-12-29T13:46:20Z",
+"exe":"First Streetlight.app",
+"size":196502648,
+"installed":393893806,
+"files":[{"url":"https://github.com/yukkerz/YuK-Launcher/releases/download/first-streetlight-mac-0.18.0-locked-20261229134611/first-streetlight-mac-0.18.0.yuk",
+"size":196502648,
+"sha256":"26aa5dddc545be6d7e9dcfe6a2c43d66c915e8c4ff1a89737ca52ae09ffc6c06"}],
+"print":"7c615cf18308e46c85bb65a8f432f2a3a101c5bc0ca52c57ed80123f4c40d1ca",
+"built":"2026-12-29T13:37:29Z"}}],
+"unlock":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/main/unlock.json",
+"launcher":{"version":"5.37",
+"url":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/7b98adc0d750c2962e555f7850b52b7867d3c167/YuK-Launcher.zip",
+"size":535189,
+"sha256":"cb8043e1a42df5e0289992108aa331c980a93a8b6d3e63e15bebac1ea09eb63f",
+"archive":true,
+"notes":["The launcher has its own friends list and chat now. Discord is gone.","Ask to join a friend's game, in games that support it.","Text fields are bigger and easier to read."]},
+"mac":{"version":"5.37",
+"url":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/4262c7720441374a98c579033ad234110e2ac150/YuK-Launcher-mac.zip",
+"size":27567539,
+"sha256":"6db321d145d8e48def4fa1c47d177d98c07e3308e7f067b2e4d71b97511ed445",
+"notes":["The first launcher for Mac, with friends list and chat."]}}
