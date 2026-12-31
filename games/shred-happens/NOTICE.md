@@ -34,7 +34,6 @@ Each stays under the license of its owner.
 - DirectX 12, DirectML, XAudio 2 and Visual C++ runtime: Copyright Microsoft Corporation
 - ONNX Runtime: Copyright (c) Microsoft Corporation, MIT License, https://github.com/microsoft/onnxruntime/blob/main/LICENSE
 - oneTBB: Apache License 2.0, https://github.com/uxlfoundation/oneTBB/blob/master/LICENSE.txt
-- NVIDIA Aftermath: Copyright NVIDIA Corporation
 - Ogg and Vorbis by the Xiph.org Foundation, MsQuic by Microsoft: license texts below
 
 ## Names and brands
