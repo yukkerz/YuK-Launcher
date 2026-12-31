@@ -9,6 +9,7 @@ This game is provided "as is", without warranty of any kind. Use it at your own 
 ## Made by others
 
 - Photo-scanned surfaces, sky and photographs: Poly Haven, CC0, https://polyhaven.com/license
+- Sea animals, whale skeleton and corals: 24 models by several makers, CC BY 4.0 and CC0, each listed below under "Sea animals and what lies on the sea floor"
 - Additional sounds: Joseph SARDIN - BigSoundBank.com, CC0
 - Ocean recordings: NOAA PMEL Acoustics Program, https://www.pmel.noaa.gov/acoustics/
 - "Singing iceberg" recording: Christian Müller, Vera Schlindwein, Alfons Eckstaller, Heinrich Miller (2005), CC BY 3.0, https://creativecommons.org/licenses/by/3.0/, from https://commons.wikimedia.org/wiki/File:Singing_iceberg.oga. It was slowed down, filtered and mixed with other sounds
@@ -104,6 +105,15 @@ Licence: Creative Commons CC0 1.0 (public domain), https://bigsoundbank.com/lice
 - 0411: Spoon in a mug empty, https://bigsoundbank.com/-s0411.html
 - 3236: Pencil, signature #1, https://bigsoundbank.com/-s3236.html
 
+### Freesound
+
+Licence: Creative Commons CC0 1.0 (public domain), https://creativecommons.org/publicdomain/zero/1.0/. Cut, filtered and made to loop for this game.
+
+- "Room Tone, Sci Fi, Large Hall" by Kinoton, https://freesound.org/s/353159/
+- "Deep Sea Ambience" by jhumbucker, https://freesound.org/s/193822/
+- "Underwater Ambience.wav" by Tim_Verberne, https://freesound.org/s/482167/
+- "Stereotypical sinking submarine sound (NO REVERB)" by Ubehag, https://freesound.org/s/232021/
+
 ### NOAA PMEL Acoustics Program
 
 Public information of the United States government, may be distributed freely. Asks to be named: "Ocean recordings: NOAA PMEL Acoustics Program, https://www.pmel.noaa.gov/acoustics/".
@@ -126,6 +136,37 @@ All of these were slowed down or sped up, filtered and mixed together for the ga
 - Killer whales: Rice, Myers, Olsen, Pilkington and others, licence CC0 1.0, https://doi.org/10.6076/D1VS3R
 
 Every other sound was made for the game by its own code.
+
+## Sea animals and what lies on the sea floor
+
+All from https://sketchfab.com. Each was changed for this game: turned, resized, some with fewer triangles, and given its movement and its light here.
+
+- Sperm whale: "Animated Sperm Whale" by Anees Animates, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, from https://sketchfab.com/3d-models/animated-sperm-whale-3076676b30294c119ec2065c3bf3dc47
+- Great white shark: "White Pointer" by VFX Stevenz, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, from https://sketchfab.com/3d-models/white-pointer-8e429052939a4677861d0d550a0e27cd
+- Bottlenose dolphin: "Dolphin" by Alex_Pfe, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, from https://sketchfab.com/3d-models/dolphin-c24dc835a6aa4d3c827450513525cdb8
+- Flatback sea turtle: "Model 53A - Flatback Sea Turtle" by DigitalLife3D, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, from https://sketchfab.com/3d-models/model-53a-flatback-sea-turtle-442372b7f02b4730882d41d959726156
+- Ocean sunfish: "MOLA" by Naturalis, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, from https://sketchfab.com/3d-models/mola-12e81c689fe245818e9a32149d62a0cf
+- Yellowfin tuna: "CC0 キハダ 🐟 Yellowfin Tuna, Thunnus albacares" by ffish.asia / floraZia.com, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/, from https://sketchfab.com/3d-models/cc0-yellowfin-tuna-thunnus-albacares-d4eeea976932414d91fc786ce6cec547
+- Sardine: "CC0 マイワシ 🐟 Sardine, Sardinops melanostictus" by ffish.asia / floraZia.com, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/, from https://sketchfab.com/3d-models/cc0-sardine-sardinops-melanostictus-c62e1491ce5144358bacb09b9b539177
+- Grenadier (rattail): "CC0 ヘリダラ 🐟 Amami Grenadier, C. marginatus" by ffish.asia / floraZia.com, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/, from https://sketchfab.com/3d-models/cc0-amami-grenadier-c-marginatus-608ceff39222456fbbcd9f0237e67ac7
+- Anglerfish: "Anglerfish" by by.antihrist, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, from https://sketchfab.com/3d-models/anglerfish-d9e0752fca9e40aa8761f5b09fa92929
+- Siphonophore: "Marrus/Deep-Sea Jellyfish (Siphonophora)" by n-, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, from https://sketchfab.com/3d-models/marrusdeep-sea-jellyfish-siphonophora-4a9d9b8553b14ccda32033cbb6c2c9b7
+- Crown jellyfish: "Crown Jellyfish (Coronatae)" by n-, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, from https://sketchfab.com/3d-models/crown-jellyfish-coronatae-4f357e90c1eb4813927fd5bd98041bea
+- Comb jelly: "Comb Jellyfish" by n-, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, from https://sketchfab.com/3d-models/comb-jellyfish-baf5d972e1874f9db95fe6bb415c2e37
+- Humpback whale: "High-Poly Humbpack Whale" by K9239, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, from https://sketchfab.com/3d-models/high-poly-humbpack-whale-5a6a09f1c27e4d0f890f2a30c10d7a81
+- Blue shark: "CC0 ヨシキリザメ 🦈 ♀ Blue Shark, Prionace glauca" by ffish.asia / floraZia.com, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/, from https://sketchfab.com/3d-models/cc0-blue-shark-prionace-glauca-f2af470413744d109c5e1d6fad8fe992
+- Hammerhead shark: "CC0 シロシュモクザメ 🦈 ♂ Smooth Hammerhead Shark" by ffish.asia / floraZia.com, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/, from https://sketchfab.com/3d-models/cc0-smooth-hammerhead-shark-3d1e1898e87c4187bbf3e6a264a9f933
+- Frilled shark: "Animated Frilled Shark" by Anees Animates, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, from https://sketchfab.com/3d-models/animated-frilled-shark-2b7eba3fc9aa4cdc8f62d5c2c20c6419
+- Deep-sea pack: goblin shark, gulper eel, viperfish, anglerfish: "Deep Sea Monsters Pack - 4 Rigged Animated Fish" by Mr Abraham, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, from https://sketchfab.com/3d-models/deep-sea-monsters-pack-4-rigged-animated-fish-a255e831214845e98070d687456eb09b
+- Glass octopus: "Glass octopus" by Andrey, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, from https://sketchfab.com/3d-models/glass-octopus-0238634d283a4cff9a0029eaf74dfe58
+- Flying squid: "CC0 スルメイカ Japanese Flying Squid, T. pacificus" by ffish.asia / floraZia.com, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/, from https://sketchfab.com/3d-models/cc0-japanese-flying-squid-t-pacificus-5f0688cb4ab64a398784118130987a15
+- Giant isopod: "CC0 オオグソクムシ Giant Isopod, B. doederleinii" by ffish.asia / floraZia.com, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/, from https://sketchfab.com/3d-models/cc0-giant-isopod-b-doederleinii-3979c291d1f9454c90851efe291eab60
+- Deepwater carrier crab: "CC0 オオホモラ 🦀 ♂ Japanese Deepwater Carrier Crab" by ffish.asia / floraZia.com, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/, from https://sketchfab.com/3d-models/cc0-japanese-deepwater-carrier-crab-21e18d173ee9401b8e99aee65b3174e6
+- Brittle star: "CC0 ウデフリクモヒトデ Brittle Star, O. lopendrina" by ffish.asia / floraZia.com, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/, from https://sketchfab.com/3d-models/cc0-brittle-star-o-lopendrina-62fa903f21d84754a1cf8cd95f235488
+- Whale skeleton on the sea floor: "Whale Fall at the Davidson Octopus Gardens" by MBARI, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, from https://sketchfab.com/3d-models/whale-fall-at-the-davidson-octopus-gardens-1f3e23b319734019a3d5f251ea43975a
+- Deep-sea corals: "Deep-sea corals" by MBARI, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, from https://sketchfab.com/3d-models/deep-sea-corals-344a3591be974ba8a089f3c443ffdf8a
+
+The author(s) acknowledge the Digital Life project and the Department of Biodiversity, Conservation and Attractions' North West Shelf Flatback Turtle Conservation Program for creation of the 3D flatback turtle model.
 
 ## Every surface and picture from outside this game
 
@@ -166,7 +207,6 @@ Each stays under the license of its owner. The license texts are in LICENSES.txt
 - ITT API: Intel Corporation, BSD
 - Intel Graphics Extensions: Intel Corporation, MIT
 - AMD GPU Services (AGS): Advanced Micro Devices, Inc., MIT
-- Aftermath SDK: NVIDIA Corporation, NVIDIA terms
 - NVAPI: NVIDIA Corporation, MIT
 - Ogg: Xiph.org Foundation, BSD
 - Vorbis: Xiph.org Foundation, BSD
