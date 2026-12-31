@@ -28,6 +28,7 @@ Chris, Colton, Lauren, JASON!
 
 ## Sounds and music
 
+- The band song: written for this game.
 - "Burn The World Waltz" by Kevin MacLeod featuring Alexander Nakarada (https://incompetech.com), Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. Main menu
 - "Waltz Primordial" by Kevin MacLeod featuring Alexander Nakarada (https://incompetech.com), Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. Limbo
 - "Feral Angel Waltz" by Kevin MacLeod featuring Alexander Nakarada (https://incompetech.com), Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. Limbo
@@ -58,7 +59,6 @@ Programs of others that lie beside the game:
 
 - Online play uses Epic Online Services by Epic Games, Inc. (`EOSSDK-Win64-Shipping.dll`): Copyright Epic Games, Inc. All rights reserved.
 - AMD FidelityFX Super Resolution (`amd_fidelityfx_loader_dx12.dll`, `amd_fidelityfx_upscaler_dx12.dll`): Copyright (C) Advanced Micro Devices, Inc. License text below.
-- NVIDIA DLSS (`nvngx_dlss.dll`, `NVUnityPlugin.dll`): Copyright NVIDIA Corporation, under NVIDIA's own license.
 - Microsoft DirectX 12 Agility SDK (`D3D12Core.dll`): Copyright Microsoft Corporation. Microsoft Software License Terms, https://www.nuget.org/packages/Microsoft.Direct3D.D3D12/1.619.5/License
 - Microsoft DirectStorage 1.3.0 (`dstorage.dll`, `dstoragecore.dll`): Copyright Microsoft Corporation. Microsoft Software License Terms, text below. It includes GDeflate, copyright 2020-2022 NVIDIA Corporation & affiliates, Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
 - Microsoft Visual C++ runtime (`msvcp140*.dll`, `vcruntime140*.dll`, `concrt140.dll`): Copyright Microsoft Corporation
@@ -69,7 +69,7 @@ Microsoft's files that come with this game (`dstorage.dll`, `dstoragecore.dll` a
 
 AMD, FidelityFX and Radeon are trademarks of Advanced Micro Devices, Inc. DirectX is a trademark of Microsoft.
 
-NVIDIA, the NVIDIA logo and DLSS are trademarks or registered trademarks of NVIDIA Corporation. Windows is a trademark of Microsoft. PlayStation, Xbox, Nintendo Switch, Steam and Discord are trademarks of their owners.
+Windows is a trademark of Microsoft. PlayStation, Xbox, Nintendo Switch, Steam and Discord are trademarks of their owners.
 
 Bodies and models were shaped in Blender.
 
