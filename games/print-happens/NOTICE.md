@@ -28,7 +28,7 @@ Online play uses Epic Online Services by Epic Games, Inc.
 
 Each stays under the license of its owner.
 
-- NVIDIA DLSS (NVIDIA RTX™): Copyright 2018-2024 NVIDIA Corporation. NVIDIA, NVIDIA RTX and DLSS are trademarks or registered trademarks of NVIDIA Corporation. NVIDIA RTX SDKs License, https://github.com/NVIDIA/DLSS/blob/main/LICENSE.txt
+- Unity's High Definition Render Pipeline, which also does the ray tracing: Copyright 2020 Unity Technologies ApS. Unity Companion License, https://unity.com/legal/licenses/unity-companion-license
 - AMD FidelityFX Super Resolution: Copyright (C) 2026 Advanced Micro Devices, Inc. License text below.
 - DirectX 12 (Agility SDK): Copyright Microsoft Corporation. Microsoft Software License Terms, https://www.nuget.org/packages/Microsoft.Direct3D.D3D12/1.619.5/License
 - DirectStorage 1.3.0: Copyright Microsoft Corporation. Microsoft Software License Terms, text below. It includes GDeflate, copyright 2020-2022 NVIDIA Corporation & affiliates, Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
@@ -37,8 +37,6 @@ Each stays under the license of its owner.
 - RadeonRays, Bullet Physics SDK and a Sobol sampler, inside Unity's render pipeline: license texts below
 
 Microsoft's files that come with this game (`dstorage.dll`, `dstoragecore.dll` and `D3D12Core.dll`) are for use with this game only. By using the game you agree to Microsoft's license terms for them, linked above or printed below. You may not take them apart, change them or share them by themselves.
-
-NVIDIA's file that comes with this game (`nvngx_dlss.dll`) is for use with this game only. By using the game you agree to NVIDIA's license terms for it, linked above. You may not take it apart, change it, remove its notices or share it by itself. NVIDIA does not sponsor or endorse this game.
 
 ## Names and brands
 
