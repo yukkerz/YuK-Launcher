@@ -462,8 +462,8 @@
 "sha256":"977bda4761c9b3fcc76b1658ea648d2a38a7204cf6dc130d4ad7183d3c327a52",
 "archive":true,
 "notes":["Every game's page now tells you what the game is about, without giving too much away."]},
-"mac":{"version":"5.49",
-"url":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/79bd811d3f035f7fb6b4d0acbe61924eb047ecaf/YuK-Launcher-mac.zip",
-"size":26740746,
-"sha256":"4243041af6966a3fe45d884925ddef66ae6756cc350cb83b26b651f38f271254",
-"notes":["New pages for news, your library, favorites, downloads and settings.","You can pause a download and go on later.","The chat windows have a cleaner look."]}}
+"mac":{"version":"5.50",
+"url":"https://raw.githubusercontent.com/yukkerz/YuK-Launcher/e07973b7b9760eca374db5fe77e38d75eca51e7e/YuK-Launcher-mac.zip",
+"size":26741340,
+"sha256":"e7d0b1f6645c3d7bad0522b6e41ccecc396fd36fdae6e04945ca44d4b8606619",
+"notes":["Every game's page now tells you what the game is about, without giving too much away."]}}
