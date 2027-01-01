@@ -1,8 +1,8 @@
 # YuK Launcher: privacy
 
-Last changed: 29 December 2026
+Last changed: 31 December 2026
 
-YuK Launcher has no ads and no tracking. The friends list is optional. If you don't join it, nothing about you is sent to the launcher's maker.
+YuK Launcher has no ads and no tracking. The friends list and feedback are optional. If you use neither, nothing about you is sent to the launcher's maker.
 
 ## What stays on your PC
 Your settings, play time, notes and the list of games you installed are saved in `%APPDATA%\YuK Launcher`. The key you enter to open the launcher is saved there too, encrypted for your Windows account. The key itself is never sent anywhere.
@@ -11,6 +11,15 @@ On a Mac, the launcher keeps the same things in `Library/Application Support/YuK
 
 ## GitHub
 The launcher gets its list of games, its updates and the games from GitHub. Like any website, GitHub sees your IP address when it does. [GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement) covers that.
+
+## Feedback, only if you send some
+**Feedback** in the launcher sends what you write to Yukkerz, and to nobody else. You don't have to join the friends list for it. These go along, and are kept with Google Firebase like a chat message:
+
+- your text, the kind you picked, and when you sent it
+- a number the launcher works out from your key, so Yukkerz sees whose key it came from, and a password worked out from it too. Your key can't be worked out from them
+- if you leave the check mark on: the launcher's version, your system's version, the size of the window and the screen, the launcher's size setting and the page you were on. The window shows you exactly what is sent
+
+The message is deleted from the service like a chat message, see “How long” below for how long that takes. Yukkerz's launcher keeps its own copy. Ask Yukkerz if you want it deleted.
 
 ## Friends list and chat, only if you join
 The launcher has its own friends list, for people who have a key. It is off until you type a name and click **Join**. From then on these are kept with Google Firebase, a service of Google that Yukkerz uses for this:
